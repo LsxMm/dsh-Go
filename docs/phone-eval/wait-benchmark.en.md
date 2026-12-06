@@ -8,7 +8,7 @@ The same 25 scenarios, model scripts, device event queues and goal assertions ru
 
 ## Source and reproduction
 
-The main-branch record originally executed Core, [RuntimeWaiter](../../app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/runtime/RuntimeWaiter.kt) and the simulated driver from `afd383e1ec63e472d8a24a00fcadea0745350c82`. Re-execution with fixed a76cbcdc production sources produced the same counters. Fresh pre-dispatch observations and preserved collection loading allowances retain the corrections from `08d2e7bcfcd19285e8caf189b5df64e4f56a85c6`. The adapter calls the actual [ActionObservations / CollectionWaitPolicy](../../app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/a11y/ScreenObservation.kt). Baseline actions and collection preserve the waiting semantics of `04aab0ac3010f69118dc5e4fcdb83ea30426a253`; launch uses the current Core waiting seam on both sides. Tables at the historical commit retain their original version meaning.
+The main-branch record originally executed Core, [RuntimeWaiter](../../app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/runtime/RuntimeWaiter.kt) and the simulated driver from `afd383e1ec63e472d8a24a00fcadea0745350c82`. Re-execution with fixed a76cbcdc production sources produced the same counters. Fresh pre-dispatch observations and preserved collection loading allowances retain the corrections from `08d2e7bcfcd19285e8caf189b5df64e4f56a85c6`. The adapter calls the actual [ActionObservations / CollectionWaitPolicy](../../app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/a11y/ScreenObservation.kt). Baseline actions and collection preserve the waiting semantics of `04aab0ac3010f69118dc5e4fcdb83ea30426a253`; launch uses the current Core waiting seam on both sides. Tables at the historical commit retain their original version meaning.
 
 `ScriptedPhoneDriver` still replaces Android device interfaces. This baseline refresh does not modify the production waiter. Each runtime `read` goes through the original capture seam, and its final capture is reused for the action result or next collection iteration. Global keys have no pre-dispatch capture, so a previously published screen cannot establish an action response. Launch uses real `PhoneCore.SystemApi`, then Core calls `awaitRuntime`, which invokes the production waiter through the simulated driver instead of using `env.sleep`. Launch uses `fixedFallback` to retain the first-wait boundary when no actual new tree is observed; an early event and quiet interval cannot substitute for a changed page.
 
@@ -17,8 +17,8 @@ With the normal Android JVM toolchain:
 ```bash
 cd app/android
 gradle :app:testArm64DebugUnitTest \
-  --tests 'io.github.ccch1mneyyy.dsh_app.phone.benchmark.PhoneDeviceBenchmarkTest' \
-  --tests 'io.github.ccch1mneyyy.dsh_app.phone.benchmark.PhoneWaitBenchmarkTest' \
+  --tests 'io.github.social.dsh_app.phone.benchmark.PhoneDeviceBenchmarkTest' \
+  --tests 'io.github.social.dsh_app.phone.benchmark.PhoneWaitBenchmarkTest' \
   -x :app:compileFlutterBuildArm64Debug
 ```
 

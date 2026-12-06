@@ -100,7 +100,7 @@
 ```bash
 cd app/android
 gradle :app:testArm64DebugUnitTest \
-  --tests 'io.github.ccch1mneyyy.dsh_app.phone.benchmark.*' \
+  --tests 'io.github.social.dsh_app.phone.benchmark.*' \
   -x :app:compileFlutterBuildArm64Debug
 cd ../..
 ```

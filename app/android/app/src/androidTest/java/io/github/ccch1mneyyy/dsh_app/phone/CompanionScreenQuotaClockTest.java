@@ -1,4 +1,4 @@
-package io.github.ccch1mneyyy.dsh_app.phone;
+package io.github.social.dsh_app.phone;
 
 import android.content.Context;
 import android.content.ContextWrapper;

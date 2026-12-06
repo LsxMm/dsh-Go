@@ -142,7 +142,7 @@ void main() {
   });
 
   test('a screen source writes our_story directly, never a person, preference or impression', () {
-    say('screen:host:star', '今晚我们一起看 DSH Go 的 star 又涨了。');
+    say('screen:host:star', '今晚我们一起看 DSH Pro 的 star 又涨了。');
     final turn = begin(claim(), role: character);
     for (final collection in ['about_you', 'person', 'impression']) {
       final rejected = write(turn, 'reject-$collection', 'remember', {
@@ -158,7 +158,7 @@ void main() {
       'source': 'screen:host:star',
       'collection': 'our_story',
       'kind': 'episode',
-      'text': '12 月 1 日晚上一起看 DSH Go 的 star 涨了。',
+      'text': '12 月 1 日晚上一起看 DSH Pro 的 star 涨了。',
     });
     expect(written.applied, isTrue);
     final card = store.cards().single;

@@ -222,9 +222,9 @@ step zero or zero cost. All 15 unexecuted cases remain in the table.
 ### Why eight cases needed another screen request
 
 All 23 steps in the nine actual scripts used only
-`expect.app=org.dsh.benchmark.fixture`. The [compiler](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/skills/PhoneSkillScriptCompiler.kt) can fall back to
+`expect.app=org.dsh.benchmark.fixture`. The [compiler](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/skills/PhoneSkillScriptCompiler.kt) can fall back to
 an app condition when more specific observed conditions are absent. The production
-[waiter](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/runtime/RuntimeWaiter.kt) can return after a capture satisfies that condition. Every actual step
+[waiter](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/runtime/RuntimeWaiter.kt) can return after a capture satisfies that condition. Every actual step
 recorded `waited_for=expect` and `wait_ms=5`: one capture's cost, without establishing
 that the original goal text or page was present.
 
@@ -232,13 +232,13 @@ The eight initial responses still showed the old page. Their targets were absent
 the public body and `native_result.screen`; the public body included the full native screen.
 This evidence places the observation before the target appeared. Original action, order,
 input and gate checks still passed. Each failure was the original final-response goal check,
-with no recorded native locator failure, timeout or stopped step. The [CLI](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/ccch1mneyyy/dsh_app/phone/benchmark/PhoneReplayBenchmark.kt) retained
+with no recorded native locator failure, timeout or stopped step. The [CLI](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/social/dsh_app/phone/benchmark/PhoneReplayBenchmark.kt) retained
 that failure and made one actual screen request without retrying writes.
 
 For example, continuous-feed training used one request and 2220 ms. Its initial replay run
 returned Page 1 at 2045 ms, while the original goal was Page 2 item 5. Recovery advanced
 model time from 2045 to 4045 ms, then an actual capture returned Page 2 at 4050 ms.
-The [scripted device](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/ccch1mneyyy/dsh_app/phone/benchmark/ScriptedPhoneDriver.kt) schedules frame changes, and the [logical clock](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/ccch1mneyyy/dsh_app/phone/benchmark/BenchmarkClock.kt)
+The [scripted device](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/social/dsh_app/phone/benchmark/ScriptedPhoneDriver.kt) schedules frame changes, and the [logical clock](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/social/dsh_app/phone/benchmark/BenchmarkClock.kt)
 delivers due events while model time advances. Device progress can therefore overlap the
 model phase, while the additional model request is still counted and contributes its full
 2000 ms to logical model time. The only initial
@@ -279,12 +279,12 @@ these flags. The result establishes a failed whole-task coverage precondition in
 not the impossibility of every learning route or every possible compiler rejection.
 
 Read, Wait and Collect within RUN already have
-[compiler support](https://github.com/ccch1mneyyy/dsh-Go/blob/cf7ba5ca60abaa0b551cb9a7c0d00c50c28afb4d/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/skills/PhoneSkillScriptCompiler.kt).
+[compiler support](https://github.com/ccch1mneyyy/dsh-Go/blob/cf7ba5ca60abaa0b551cb9a7c0d00c50c28afb4d/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/skills/PhoneSkillScriptCompiler.kt).
 Standalone screen, collect or handoff calls still do not form RUN records covering the whole task;
 this table does not establish that those RUN actions are unimplemented.
 
 The four screen-only cases have no physical actions and do not meet current
-[drafting and learning eligibility](https://github.com/ccch1mneyyy/dsh-Go/blob/cf7ba5ca60abaa0b551cb9a7c0d00c50c28afb4d/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/skills/PhoneTaskTrace.kt).
+[drafting and learning eligibility](https://github.com/ccch1mneyyy/dsh-Go/blob/cf7ba5ca60abaa0b551cb9a7c0d00c50c28afb4d/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/skills/PhoneTaskTrace.kt).
 The three partial-coverage cases still contain real actions outside RUN. Changing the call trace
 requires separate verification of complete effects and learning eligibility; relaxing the compiler
 or dropping actions absent from the plan records does not provide that evidence.
