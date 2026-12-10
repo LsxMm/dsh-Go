@@ -174,7 +174,7 @@ void main() {
     events!.onReady();
     await _settle(tester, 8);
 
-    expect(find.text('哇，看到你给 DSH Go 点亮的那颗星星啦！有你在前面打光，深海一点都不黑了。'), findsOneWidget);
+    expect(find.text('哇，看到你给 DSH Pro 点亮的那颗星星啦！有你在前面打光，深海一点都不黑了。'), findsOneWidget);
     expect(container.read(easterEggProvider).pendingStargazerEcho, isFalse);
 
     await tester.pumpWidget(const SizedBox());

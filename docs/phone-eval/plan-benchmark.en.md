@@ -121,8 +121,8 @@ With the normal Android JVM environment:
 ```bash
 cd app/android
 gradle :app:testArm64DebugUnitTest \
-  --tests 'io.github.ccch1mneyyy.dsh_app.phone.benchmark.*' \
-  --tests 'io.github.ccch1mneyyy.dsh_app.phone.runtime.RuntimeWaiterTest' \
+  --tests 'io.github.social.dsh_app.phone.benchmark.*' \
+  --tests 'io.github.social.dsh_app.phone.runtime.RuntimeWaiterTest' \
   -x :app:compileFlutterBuildArm64Debug
 cd ../..
 ```

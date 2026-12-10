@@ -121,8 +121,8 @@ E = \sum_{r\in R} \mathrm{think}_r + \sum_{a\in A}\mathrm{dispatch}_a + 5C + W +
 ```bash
 cd app/android
 gradle :app:testArm64DebugUnitTest \
-  --tests 'io.github.ccch1mneyyy.dsh_app.phone.benchmark.*' \
-  --tests 'io.github.ccch1mneyyy.dsh_app.phone.runtime.RuntimeWaiterTest' \
+  --tests 'io.github.social.dsh_app.phone.benchmark.*' \
+  --tests 'io.github.social.dsh_app.phone.runtime.RuntimeWaiterTest' \
   -x :app:compileFlutterBuildArm64Debug
 cd ../..
 ```

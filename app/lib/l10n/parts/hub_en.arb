@@ -39,7 +39,7 @@
   "hubSettingsFullAccessBody": "AI won’t ask before running commands or changing files.",
   "hubSettingsStorageTitle": "Let AI access phone files?",
   "hubSettingsStorageAllow": "Allow access",
-  "hubSettingsStorageDenied": "Storage access wasn’t granted. Allow “All files access” for DSH Go in system settings, then try again.",
+  "hubSettingsStorageDenied": "Storage access wasn’t granted. Allow “All files access” for DSH Pro in system settings, then try again.",
   "hubSettingsRestartRequired": "Takes effect after restarting the engine",
   "hubSettingsRestartNow": "Restart now",
   "hubSettingsInterface": "Interface",
@@ -146,8 +146,8 @@
   "hubTableTintFillHint": "Alternating rows, easier to scan long tables",
   "hubTableTintFollowHint": "Header tint only, body follows the reply",
   "hubTableTintNoneHint": "Grid lines only, the lightest",
-  "hubAbout": "About DSH Go",
-  "hubAboutAuthor": "Original author of DSH Go",
+  "hubAbout": "About DSH Pro",
+  "hubAboutAuthor": "Original author of DSH Pro",
   "hubAboutWebsite": "Personal website",
   "hubAboutBilibili": "Bilibili profile",
   "hubAboutX": "X profile",
@@ -207,7 +207,7 @@
   },
   "easterEggTicketEyebrow": "DEEP-SEA SONAR · HIDDEN CHANNEL",
   "easterEggTicketTitle": "You found the door under the chimney",
-  "easterEggTicketBody": "Thanks for tapping all the way down here. DSH Go is a little flying fish swimming inside your phone—may it help turn your wildest ideas into reality.",
+  "easterEggTicketBody": "Thanks for tapping all the way down here. DSH Pro is a little flying fish swimming inside your phone—may it help turn your wildest ideas into reality.",
   "easterEggTicketFirstEcho": "First echo",
   "easterEggTicketHull": "Hull",
   "easterEggTicketBadges": "Keepsakes",
@@ -229,7 +229,7 @@
   "easterEggBadgeVoyagerDesc": "Visited the chimneys.ai shore or linked a distant host",
   "easterEggBadgeVoyagerHint": "Clue: Visit chimneys.ai above, or add a remote host",
   "stargazerBadgeTitle": "Stargazer",
-  "stargazerBadgeDesc": "Lit a star for DSH Go on GitHub · Engraved for @{login}",
+  "stargazerBadgeDesc": "Lit a star for DSH Pro on GitHub · Engraved for @{login}",
   "@stargazerBadgeDesc": {
     "placeholders": {
       "login": {
@@ -237,7 +237,7 @@
       }
     }
   },
-  "stargazerBadgeHint": "Clue: Star DSH Go on GitHub and verify on the About page to forge this gilded medal",
+  "stargazerBadgeHint": "Clue: Star DSH Pro on GitHub and verify on the About page to forge this gilded medal",
   "stargazerInviteEyebrow": "STARGAZER · KEEPSAKE MEDAL",
   "stargazerInviteTitle": "Stargazer Pixel Tag",
   "stargazerInviteBody": "Star on GitHub to inlay the gold star & stamp the back",
@@ -261,7 +261,7 @@
     }
   },
   "stargazerConnectAndVerify": "Connect GitHub & verify",
-  "stargazerOpenRepo": "Star DSH Go on GitHub",
+  "stargazerOpenRepo": "Star DSH Pro on GitHub",
   "stargazerChecking": "Checking GitHub star status for @{login}…",
   "@stargazerChecking": {
     "placeholders": {

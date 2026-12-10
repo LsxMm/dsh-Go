@@ -227,20 +227,20 @@ S27的8次恢复请求各新增2000 ms主模型时间。S27设备等待账归零
 ### S27为什么8题需要再读一次屏幕
 
 原始9份编译脚本的23个步骤均只有 `expect.app=org.dsh.benchmark.fixture`。
-[编译器](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/skills/PhoneSkillScriptCompiler.kt)在缺少更具体已观察条件时可以回退到应用条件；
-[真实等待器](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/runtime/RuntimeWaiter.kt)在捕获满足该条件后即可返回。
+[编译器](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/skills/PhoneSkillScriptCompiler.kt)在缺少更具体已观察条件时可以回退到应用条件；
+[真实等待器](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/runtime/RuntimeWaiter.kt)在捕获满足该条件后即可返回。
 本次每一步实际记录 `waited_for=expect`、`wait_ms=5`；这5 ms是捕获成本，
 不能证明原题要求的文字或页面已经出现。
 
 8个首次未达标回包仍是旧页面，目标在公开正文和 `native_result.screen` 中都缺失。
 公开正文完整包含该原生屏幕，证据指向观察时点尚早。原动作、顺序、输入和门禁检查仍通过；
 失败项是原最终响应的目标检查，没有记录原生定位失败、超时或中止步骤。
-[CLI](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/ccch1mneyyy/dsh_app/phone/benchmark/PhoneReplayBenchmark.kt)保留这次失败，另发一条真实 `screen`，不重发写操作。
+[CLI](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/social/dsh_app/phone/benchmark/PhoneReplayBenchmark.kt)保留这次失败，另发一条真实 `screen`，不重发写操作。
 
 例如continuous-feed的训练为1次请求、2220 ms；第二遍首个run在2045 ms返回Page 1，
 原目标是Page 2 item 5。恢复请求的模型区间为2045→4045 ms，实际读屏在4050 ms返回Page 2。
-[脚本设备](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/ccch1mneyyy/dsh_app/phone/benchmark/ScriptedPhoneDriver.kt)将帧变化排入事件队列，
-[逻辑钟](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/ccch1mneyyy/dsh_app/phone/benchmark/BenchmarkClock.kt)在模型时间推进时执行到期事件。
+[脚本设备](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/social/dsh_app/phone/benchmark/ScriptedPhoneDriver.kt)将帧变化排入事件队列，
+[逻辑钟](https://github.com/ccch1mneyyy/dsh-Go/blob/13b88e263015d07680d4d3d4c5759c7851f5f4a7/app/android/app/src/test/kotlin/io/github/social/dsh_app/phone/benchmark/BenchmarkClock.kt)在模型时间推进时执行到期事件。
 因此设备变化可以与模型阶段重叠，额外主请求仍完整计数，并计入2000 ms模型逻辑时间。
 唯一首次通过的toggle-setting原夹具设置 `readyMs=0`，首次回包已经显示开关开启。
 
@@ -270,12 +270,12 @@ S32产物的23步脚本包含17个 `exists`、3个参数化 `text_equals`、2个
 和1个应用兜底条件。continuous-feed的滚动等待实测为85 ms，首次2125 ms回包已含
 Page 2 item 5；S27同一步仅等5 ms便返回Page 1，之后另读一次屏幕才通过。
 
-源码接缝位于[成功步观察](https://github.com/ccch1mneyyy/dsh-Go/blob/44c82bb7062bf7b544c671de2e5c2d92b4039835/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/runtime/PhoneInterpreter.kt)、
-[后置事实提取](https://github.com/ccch1mneyyy/dsh-Go/blob/44c82bb7062bf7b544c671de2e5c2d92b4039835/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/skills/PhoneSkillPostconditions.kt)
-和[脚本编译](https://github.com/ccch1mneyyy/dsh-Go/blob/44c82bb7062bf7b544c671de2e5c2d92b4039835/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/skills/PhoneSkillScriptCompiler.kt)：
+源码接缝位于[成功步观察](https://github.com/ccch1mneyyy/dsh-Go/blob/44c82bb7062bf7b544c671de2e5c2d92b4039835/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/runtime/PhoneInterpreter.kt)、
+[后置事实提取](https://github.com/ccch1mneyyy/dsh-Go/blob/44c82bb7062bf7b544c671de2e5c2d92b4039835/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/skills/PhoneSkillPostconditions.kt)
+和[脚本编译](https://github.com/ccch1mneyyy/dsh-Go/blob/44c82bb7062bf7b544c671de2e5c2d92b4039835/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/skills/PhoneSkillScriptCompiler.kt)：
 解释器从已取得的派发前帧与成功后的实际帧记录候选事实，Core保留任务归属与来源检查，
 编译器保留显式expect并投影可保存的观察条件。等待仍由原有运行时执行；观察事实不进入公开回包。
-[测量驱动](https://github.com/ccch1mneyyy/dsh-Go/blob/44c82bb7062bf7b544c671de2e5c2d92b4039835/app/android/app/src/test/kotlin/io/github/ccch1mneyyy/dsh_app/phone/benchmark/ScriptedPhoneDriver.kt)
+[测量驱动](https://github.com/ccch1mneyyy/dsh-Go/blob/44c82bb7062bf7b544c671de2e5c2d92b4039835/app/android/app/src/test/kotlin/io/github/social/dsh_app/phone/benchmark/ScriptedPhoneDriver.kt)
 转发已有派发帧，使真实Core链路能取得该事实；计数、目标断言和至多一次公开读屏的恢复策略保持原口径。
 本次观察只支持上述固定轨迹及训练实参的结果，不证明所有新参数、后台应用或其他帧结构均可泛化。
 
@@ -304,11 +304,11 @@ open、key/tap或scroll。actions是整份任务记录的动作计数，不是�
 这些结果说明本次整任务覆盖条件未满足，不表示已经穷尽所有学习方式或编译拒绝条件。
 
 RUN中的Read、Wait和Collect已有
-[编译支持](https://github.com/ccch1mneyyy/dsh-Go/blob/cf7ba5ca60abaa0b551cb9a7c0d00c50c28afb4d/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/skills/PhoneSkillScriptCompiler.kt)。
+[编译支持](https://github.com/ccch1mneyyy/dsh-Go/blob/cf7ba5ca60abaa0b551cb9a7c0d00c50c28afb4d/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/skills/PhoneSkillScriptCompiler.kt)。
 独立screen、collect或handoff调用仍不构成覆盖整题的RUN记录，不能据本表判断这些RUN动作尚未实现。
 
 4个纯读屏场景没有物理动作，不满足现行
-[起草与学习资格](https://github.com/ccch1mneyyy/dsh-Go/blob/cf7ba5ca60abaa0b551cb9a7c0d00c50c28afb4d/app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/skills/PhoneTaskTrace.kt)；
+[起草与学习资格](https://github.com/ccch1mneyyy/dsh-Go/blob/cf7ba5ca60abaa0b551cb9a7c0d00c50c28afb4d/app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/skills/PhoneTaskTrace.kt)；
 3个片段场景仍含RUN外的真实动作。改写调用轨迹需要另行验证完整效果与学习条件，
 不能仅放宽编译器或丢掉未被计划记录覆盖的动作。
 

@@ -137,7 +137,7 @@
   "porchFailVisit": "She turned back halfway; try again a little later",
   "porchPairWaiting": "Sent to {fish}",
   "@porchPairWaiting": {"placeholders": {"fish": {"type": "String"}}},
-  "porchPairWaitingBody": "They'll answer next time they open DSH Go, then show up under Neighbors",
+  "porchPairWaitingBody": "They'll answer next time they open DSH Pro, then show up under Neighbors",
   "porchPairRefused": "That didn't go through",
   "porchPairRefusedInvalid": "They didn't recognize this code — ask your friend for a new one",
   "porchPairScanAgain": "Scan another",

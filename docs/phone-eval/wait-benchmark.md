@@ -8,7 +8,7 @@
 
 ## 源码与可重复入口
 
-主线记录最初执行 `afd383e1ec63e472d8a24a00fcadea0745350c82` 中的 Core、[RuntimeWaiter](../../app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/runtime/RuntimeWaiter.kt) 与模拟驱动；本次固定 a76cbcdc 的生产源码重新执行后得到相同计数。派发前新观察基线和列表加载窗口延续 `08d2e7bcfcd19285e8caf189b5df64e4f56a85c6` 的修正。适配器实际调用 [ActionObservations / CollectionWaitPolicy](../../app/android/app/src/main/kotlin/io/github/ccch1mneyyy/dsh_app/phone/a11y/ScreenObservation.kt)。动作与收集的旧策略保留 `04aab0ac3010f69118dc5e4fcdb83ea30426a253` 的等待语义；两侧启动均使用当前 Core 的等待接缝。历史提交中的旧表保留原版本含义。
+主线记录最初执行 `afd383e1ec63e472d8a24a00fcadea0745350c82` 中的 Core、[RuntimeWaiter](../../app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/runtime/RuntimeWaiter.kt) 与模拟驱动；本次固定 a76cbcdc 的生产源码重新执行后得到相同计数。派发前新观察基线和列表加载窗口延续 `08d2e7bcfcd19285e8caf189b5df64e4f56a85c6` 的修正。适配器实际调用 [ActionObservations / CollectionWaitPolicy](../../app/android/app/src/main/kotlin/io/github/social/dsh_app/phone/a11y/ScreenObservation.kt)。动作与收集的旧策略保留 `04aab0ac3010f69118dc5e4fcdb83ea30426a253` 的等待语义；两侧启动均使用当前 Core 的等待接缝。历史提交中的旧表保留原版本含义。
 
 `ScriptedPhoneDriver` 仍替代 Android 设备层；本次基线更新没有修改生产等待器。其新适配把每次 `read` 接到原来的捕获入口，保留最后一次捕获供动作结果或下一轮收集使用。全局按键没有派发前捕获，不能借用旧屏作为动作响应的证据；启动场景走真实 `PhoneCore.SystemApi`，由 Core 调用 `awaitRuntime`，模拟驱动再调用生产等待器，不再经过 `env.sleep`。启动的 `fixedFallback` 保留未观察到实际新树时的首次等待边界，不以早到事件和安静间隔代替页面变化。
 
@@ -17,8 +17,8 @@
 ```bash
 cd app/android
 gradle :app:testArm64DebugUnitTest \
-  --tests 'io.github.ccch1mneyyy.dsh_app.phone.benchmark.PhoneDeviceBenchmarkTest' \
-  --tests 'io.github.ccch1mneyyy.dsh_app.phone.benchmark.PhoneWaitBenchmarkTest' \
+  --tests 'io.github.social.dsh_app.phone.benchmark.PhoneDeviceBenchmarkTest' \
+  --tests 'io.github.social.dsh_app.phone.benchmark.PhoneWaitBenchmarkTest' \
   -x :app:compileFlutterBuildArm64Debug
 ```
 

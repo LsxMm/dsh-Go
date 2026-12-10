@@ -1,5 +1,5 @@
 // Deep-sea boarding pass dialog and keepsake badge cabinet unlocked by ten
-// rapid knocks on the author row in About DSH Go.
+// rapid knocks on the author row in About DSH Pro.
 
 import 'dart:async';
 import 'dart:math' as math;
