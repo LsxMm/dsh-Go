@@ -8,7 +8,7 @@
 
 ## 1. 准备开发环境
 
-示例基于 **DSH / dsh-tools 0.2.2-rc.1**（DSH Go 当前内置引擎，要求 Node 24.9 或以上），同时通过 `engines.dsh` 兼容 0.2.1-rc.2 及以上 0.2.x 版本；仓库里的示例插件也在 0.2.2-rc.1 上跑测试。鸿蒙本机不支持在手机内安装/卸载第三方插件包，可在电脑或 Android 主机开发测试。
+示例基于 **DSH / dsh-tools 0.2.2-rc.1**（DSH Pro 当前内置引擎，要求 Node 24.9 或以上），同时通过 `engines.dsh` 兼容 0.2.1-rc.2 及以上 0.2.x 版本；仓库里的示例插件也在 0.2.2-rc.1 上跑测试。鸿蒙本机不支持在手机内安装/卸载第三方插件包，可在电脑或 Android 主机开发测试。
 
 `engines.dsh` 和 dsh-tools 的依赖写**验证过的版本范围**，和仓库里的示例插件一样：`">=0.2.1-rc.2 <0.3.0-0"`。DSH 安装时按 semver 比较，写成一个精确版本，引擎一升级（例如 rc.2 → rc.4）插件就会被拒装，哪怕代码一行没变。下限写你测过的最低版本；上限停在下一个次版本之前，因为 0.x 的次版本可以有破坏性改动。要支持范围以外的版本，先在那个版本上跑一遍同样的测试，再放宽。
 
@@ -357,10 +357,10 @@ npm view @your-scope/dsh-text-metrics name version repository dist.integrity --j
 
 > 官方市场（`dsh-go-market`）的 10 大分类、18 个标签、本地单文件预检（`node scripts/check.mjs plugins/<文件名>.json`）与自动上架规则见[发布与上架](market.md)。
 
-App 的插件市场分为独立的**DSH Go 市场**和**社区目录**两个视图，互不阻塞加载，分别读取以下 **format-1 索引**：
+App 的插件市场分为独立的**DSH Pro 市场**和**社区目录**两个视图，互不阻塞加载，分别读取以下 **format-1 索引**：
 
-- **官方市场（DSH Go 市场视图）**：`https://dl.chimneys.ai/market/index.json`（后备 `https://go.chimneys.ai/market/index.json`）。合入 `dsh-go-market` PR 后需等待 GitHub Pages 发布（约 10 分钟）和 CDN / Worker 刷新（约 10 分钟）；App 本地缓存 6 小时，下拉刷新可立即重新验证。
-- **社区目录默认源（DSH Market Pro）**：`https://dsh-market-pro.com/index.json`（App 内置 Fastly / jsDelivr 镜像兜底与本地 ETag 缓存）。该项目由 Bruce Van 以 MIT 协议开源维护，非 DeepSeek 或 DSH Go 官方，收录不代表安全审查；分类清晰、国内可经镜像访问，同时收录 npm 与 Git 源（Git 源安装需主机可访问 GitHub）。
+- **官方市场（DSH Pro 市场视图）**：`https://dl.chimneys.ai/market/index.json`（后备 `https://go.chimneys.ai/market/index.json`）。合入 `dsh-go-market` PR 后需等待 GitHub Pages 发布（约 10 分钟）和 CDN / Worker 刷新（约 10 分钟）；App 本地缓存 6 小时，下拉刷新可立即重新验证。
+- **社区目录默认源（DSH Market Pro）**：`https://dsh-market-pro.com/index.json`（App 内置 Fastly / jsDelivr 镜像兜底与本地 ETag 缓存）。该项目由 Bruce Van 以 MIT 协议开源维护，非 DeepSeek 或 DSH Pro 官方，收录不代表安全审查；分类清晰、国内可经镜像访问，同时收录 npm 与 Git 源（Git 源安装需主机可访问 GitHub）。
 - **社区目录备选源（dshfind，可一键切换）**：`https://api.dshfind.com/market/dsh-index.json`。覆盖全量 npm 包，但国内直连可能受阻。如需进入 dshfind，可给公开 GitHub 仓库添加 `dsh-plugin` topic 并核对 npm 包的 `repository` 回链（发现任务在后续刷新时处理，不承诺固定几分钟到账；仓库发现逻辑也会识别 npm 的 `dsh-plugin` / `dsh-bundle` 关键词）。2026 年 10 月的收录条件：被识别为插件、未被标记风险、带 bundle、已发布到 npm、仓库回链匹配、包名和版本有效，排除 `@deepseek-ai/*`；版本兼容性由安装端另行检查，风险标记由市场给出、作者无法自行设置。
 
 用精确包名核对任意一个 format-1 索引（默认查 DSH Market Pro，可按需切换 `DSH_MARKET_INDEX_URL`）：

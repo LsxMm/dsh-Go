@@ -29,7 +29,7 @@ import 'plugin_actions.dart';
 enum PluginsTab { installed, market }
 
 /// 插件: what is installed on the active host (switch, remove) and the
-/// market (DSH Go's official market and community format-1 indexes) to install from.
+/// market (DSH Pro's official market and community format-1 indexes) to install from.
 ///
 /// Installs go to the host picked in the host switcher, into the `web`
 /// profile its `dsh web` runs with. Over the relay only switching works;
@@ -94,7 +94,7 @@ class _PluginsScreenState extends ConsumerState<PluginsScreen> {
         ref.invalidate(marketStatsProvider);
         if (view == MarketView.official) {
           // Only refresh the active official view; don't fetch or block on
-          // multi-megabyte community mirrors while browsing DSH Go Market.
+          // multi-megabyte community mirrors while browsing DSH Pro Market.
           await ref.read(officialMarketProvider.future);
         } else {
           // Refresh the active community source and let official overlays

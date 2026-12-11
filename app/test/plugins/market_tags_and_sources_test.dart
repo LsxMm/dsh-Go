@@ -381,7 +381,7 @@ void main() {
     });
     tearDown(() => client.close());
 
-    testWidgets('community source failure never blocks DSH Go Market; views keep independent filters', (tester) async {
+    testWidgets('community source failure never blocks DSH Pro Market; views keep independent filters', (tester) async {
       usePhoneView(tester);
       await tester.pumpWidget(
         testApp(
@@ -398,7 +398,7 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      // Default view is DSH Go 市场 and works despite Pro failing.
+      // Default view is DSH Pro 市场 and works despite Pro failing.
       expect(find.widgetWithText(MarketCard, '生图生视频'), findsOneWidget);
       expect(find.text('插件目录没打开'), findsNothing);
 
@@ -425,8 +425,8 @@ void main() {
       expect(find.widgetWithText(MarketCard, '同声翻译'), findsOneWidget);
       expect(find.widgetWithText(MarketCard, 'novel-writer'), findsNothing);
 
-      // Switch back to DSH Go 市场: previous category+tag filter stayed intact; 重置筛选 restores all 5.
-      await tester.tap(find.text('DSH Go 市场'));
+      // Switch back to DSH Pro 市场: previous category+tag filter stayed intact; 重置筛选 restores all 5.
+      await tester.tap(find.text('DSH Pro 市场'));
       await tester.pumpAndSettle();
       expect(find.widgetWithText(MarketCard, '生图生视频'), findsOneWidget);
       expect(find.widgetWithText(MarketCard, '天气'), findsNothing);
@@ -551,7 +551,7 @@ void main() {
       expect(officialCalls, 1);
       expect(communityCalls, 0);
 
-      // Refresh on DSH Go Market: refreshes official only, never fetches or blocks on community.
+      // Refresh on DSH Pro Market: refreshes official only, never fetches or blocks on community.
       await tester.tap(find.byIcon(AppIcons.refresh));
       await tester.pumpAndSettle();
       expect(officialCalls, 2);

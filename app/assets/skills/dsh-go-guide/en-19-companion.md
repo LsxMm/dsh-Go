@@ -39,7 +39,7 @@ Android-only capabilities:
 
 - **Watch the screen with me**: turn on under **Her** so she follows your screen and remarks on interesting moments (screenshots and raw screen text are never saved; falls back to text when vision is unavailable). Turn on **Remember what you watch together** to keep screen remarks in long-term memory.
 - App notices: after granting Android notification access, choose per-app alerts or recent-memory summaries (off with an empty list by default). Selected excerpts go to her configured model and count toward usage; raw text is never persisted, watching pauses on the lock screen, and recent memories fade after 7 days (deletable under **Memories**). Reply drafts always require your full review and phone-control confirmation before sending.
-- **System digital assistant**: under **Her**, open **System digital assistant** → **Choose the default assistant** and pick "DSH Go Companion" so your system assistant gesture opens the room listening. Optionally enable **Include page text on wake** and **Allow calendar access** (results go to her active model; revocable anytime in Android permissions).
+- **System digital assistant**: under **Her**, open **System digital assistant** → **Choose the default assistant** and pick "DSH Pro Companion" so your system assistant gesture opens the room listening. Optionally enable **Include page text on wake** and **Allow calendar access** (results go to her active model; revocable anytime in Android permissions).
 
 ## Porch: pairing, visits and postcards
 
@@ -54,9 +54,9 @@ Switch to the **Porch** tab so your companion can visit friends across devices.
 ## Whale Island · 3D Cabin
 
 <!-- nav: commonSettings,hubAbout -->
-`Settings › About DSH Go` · [Open](dshgo://open/about)
+`Settings › About DSH Pro` · [Open](dshgo://open/about)
 
-Open **Whale Island · 3D Cabin** from the Settings Hub banner or the top card in **About DSH Go** (offline procedural 3D diorama; releases rendering resources immediately on exit):
+Open **Whale Island · 3D Cabin** from the Settings Hub banner or the top card in **About DSH Pro** (offline procedural 3D diorama; releases rendering resources immediately on exit):
 
 - Claim your serial number: after starring the GitHub repo, verify your public star with zero repo write scope to claim a unique global serial and light up the 3D voxel Stargazer plaque in About (if the claiming service is temporarily unreachable, tap **Sync island number** later).
 - 360° view: drag to orbit, switch between **Night**, **Sunset** and **Morning** moods, and jump between **Overview**, **Whale** and **Plaque** cameras.

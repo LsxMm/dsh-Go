@@ -146,7 +146,7 @@
   "porchFailVisit": "她半路折回来了，晚点再出门试试",
   "porchPairWaiting": "已经递给 {fish} 了",
   "@porchPairWaiting": {"placeholders": {"fish": {"type": "String"}}},
-  "porchPairWaitingBody": "对方打开 DSH Go 就会回应，结成了会出现在邻居里",
+  "porchPairWaitingBody": "对方打开 DSH Pro 就会回应，结成了会出现在邻居里",
   "porchPairRefused": "没结成",
   "porchPairRefusedInvalid": "对方没认出这个结契码，请朋友再发一个",
   "porchPairScanAgain": "再扫一个",
