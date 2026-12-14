@@ -1,5 +1,5 @@
 // 过去一年的对话, under the month of bubbles in 来过的日子 (visit_calendar.dart):
-// a square a day, deeper the more turns you had with DSH Go that day
+// a square a day, deeper the more turns you had with DSH Pro that day
 // (lib/state/talk_days_state.dart), the way GitHub draws contributions — a
 // column a week, the week's first day at the top, today at the foot of the
 // right-hand column, the year scrolling back to the left.

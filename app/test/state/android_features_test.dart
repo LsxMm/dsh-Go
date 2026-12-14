@@ -676,7 +676,7 @@ void main() {
   group('first run', () {
     final harmony = [operatingSystemProvider.overrideWithValue('ohos')];
 
-    testWidgets('on Android: 精简 → 外观 → what DSH Go should do → 连接, five steps', (tester) async {
+    testWidgets('on Android: 精简 → 外观 → what DSH Pro should do → 连接, five steps', (tester) async {
       final rig = await pumpGate(tester);
       await chooseThisPhone(tester);
       expect(find.bySemanticsLabel('第 3 步，共 5 步'), findsOneWidget);

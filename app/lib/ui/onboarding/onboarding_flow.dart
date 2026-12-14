@@ -14,7 +14,7 @@ import 'welcome_page.dart';
 ///
 /// On this phone, first run sets up while the runtime unpacks: [runtime] asks
 /// where DSH runs, [slim] (精简模式: what to put away), [appearance], [access]
-/// (what DSH Go should do, and the permissions for it) and [apiKey] follow while
+/// (what DSH Pro should do, and the permissions for it) and [apiKey] follow while
 /// it unpacks, and [finishing] waits for whatever is left of it. A remote host
 /// picked there goes [runtime] → [slim] → home. Upgrades, resets and a phone
 /// that only needs a key go [runtime] (the unpack itself) → [apiKey].
@@ -71,7 +71,7 @@ class OnboardingFlow extends StatefulWidget {
 
   final VoidCallback? onAppearanceDone;
 
-  /// Past 想让 DSH Go 帮你做哪些事 (picked and walked, or skipped).
+  /// Past 想让 DSH Pro 帮你做哪些事 (picked and walked, or skipped).
   final VoidCallback? onAccessDone;
 
   /// The unpack [OnboardingStep.finishing] waited for is done.
@@ -117,7 +117,7 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
       ),
     };
     // The step bar counts first run's questions: where DSH runs, what to put
-    // away, the look, what DSH Go should do, then the connection. A remote
+    // away, the look, what DSH Pro should do, then the connection. A remote
     // host has only the first two.
     final steps = !widget.chooseRuntime && !widget.beside
         ? const <OnboardingStep>[]

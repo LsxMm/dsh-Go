@@ -1,4 +1,4 @@
-// The days DSH Go was opened, kept on this phone only: the drawer's calendar
+// The days DSH Pro was opened, kept on this phone only: the drawer's calendar
 // lights a bubble for each (lib/ui/shell/visit_calendar.dart). A day counts
 // once the app is in front on it (the phone's date); nothing here leaves the
 // phone, and nothing but the dates is kept.

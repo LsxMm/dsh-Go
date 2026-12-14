@@ -14,7 +14,7 @@
 
 ## 2. 进入第三方社区目录（DSH Market Pro 与 dshfind）
 
-App 的插件市场分为互不阻塞的两个视图：**DSH Go 市场**（官方维护的锁定版本目录）与**社区目录**（第三方社区发现索引）。社区目录默认接入 **DSH Market Pro**，并保留 **dshfind** 供用户在页内一键切换。两者均由第三方独立维护，**非 DeepSeek 或 DSH Go 官方，收录不代表安全审查**。
+App 的插件市场分为互不阻塞的两个视图：**DSH Pro 市场**（官方维护的锁定版本目录）与**社区目录**（第三方社区发现索引）。社区目录默认接入 **DSH Market Pro**，并保留 **dshfind** 供用户在页内一键切换。两者均由第三方独立维护，**非 DeepSeek 或 DSH Pro 官方，收录不代表安全审查**。
 
 - **DSH Market Pro（默认社区源）**：
   - format-1 索引：`https://dsh-market-pro.com/index.json`（App 内置 Fastly / jsDelivr 镜像兜底与本地 ETag 文件缓存）。
@@ -27,7 +27,7 @@ App 的插件市场分为互不阻塞的两个视图：**DSH Go 市场**（官�
 
 ## 3. 上架官方市场（dsh-go-market）
 
-App 的**DSH Go 市场**视图展示官方市场索引收录的全部插件，支持按范围（全部 / 官方 / 适配 DSH Go）、一级分类和二级标签筛选与搜索。同名包在社区目录里也优先使用官方市场经过检查的固定版本；详情展示标签、原生适配能力（`dshGo.features`）、风险标记、最低 App 版本、截图和双语介绍。
+App 的**DSH Pro 市场**视图展示官方市场索引收录的全部插件，支持按范围（全部 / 官方 / 适配 DSH Pro）、一级分类和二级标签筛选与搜索。同名包在社区目录里也优先使用官方市场经过检查的固定版本；详情展示标签、原生适配能力（`dshGo.features`）、风险标记、最低 App 版本、截图和双语介绍。
 
 ### 投稿步骤
 
@@ -77,8 +77,8 @@ App 的**DSH Go 市场**视图展示官方市场索引收录的全部插件，�
 |---|---|
 | npm 已发布 | `npm view … --json` |
 | 社区目录索引有条目 | 用精确包名查 DSH Market Pro 索引 `https://dsh-market-pro.com/index.json`（默认）或 dshfind 索引 `https://api.dshfind.com/market/dsh-index.json`（见 from-zero 示例）；它决定「社区目录」视图 |
-| 官方市场索引有条目 | 用精确包名查官方市场的 format-1 索引 `https://dl.chimneys.ai/market/index.json`（或 Worker 后备 `https://go.chimneys.ai/market/index.json`）；它决定「DSH Go 市场」视图及同名包的锁定版本 |
-| App 市场能看到 | App 里搜包名，核对当前视图（DSH Go 市场 / 社区目录）、数据源、分类与标签筛选及版本号；刚上架可先下拉刷新 |
+| 官方市场索引有条目 | 用精确包名查官方市场的 format-1 索引 `https://dl.chimneys.ai/market/index.json`（或 Worker 后备 `https://go.chimneys.ai/market/index.json`）；它决定「DSH Pro 市场」视图及同名包的锁定版本 |
+| App 市场能看到 | App 里搜包名，核对当前视图（DSH Pro 市场 / 社区目录）、数据源、分类与标签筛选及版本号；刚上架可先下拉刷新 |
 | 能安装并运行 | 装到目标主机，做一次真实工具调用 |
 
 ## 常见问题

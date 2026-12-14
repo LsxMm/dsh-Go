@@ -31,7 +31,7 @@
   "companionVoice": "语音",
   "companionSystemAssistant": "系统数字助理",
   "companionAssistantChoose": "选择默认数字助理",
-  "companionAssistantChooseHint": "在系统设置里把「DSH Go 小屋伙伴」设为默认助理，就能用手势或按键随时叫她。",
+  "companionAssistantChooseHint": "在系统设置里把「DSH Pro 小屋伙伴」设为默认助理，就能用手势或按键随时叫她。",
   "companionAssistantSelected": "她已经是默认助理了，点这里可以换回别的。",
   "companionAssistantSettingsMissing": "打不开助理选择页，去系统设置搜「默认数字助理」就能改。",
   "companionAssistantSharePage": "带上唤起时的页面文字",
@@ -123,7 +123,7 @@
   "companionGreetLong": "好久不见，我还以为你把我忘啦。",
   "companionGreetBack": "嗯？又回来啦。",
   "companionGreetEasterEgg": "刚才听见你在关于页敲了十下门……找到藏起来的船票啦？",
-  "companionGreetStargazer": "哇，看到你给 DSH Go 点亮的那颗星星啦！有你在前面打光，深海一点都不黑了。",
+  "companionGreetStargazer": "哇，看到你给 DSH Pro 点亮的那颗星星啦！有你在前面打光，深海一点都不黑了。",
   "companionGreetWorkshopLikes": "好消息呀！你的工坊作品已经收获 {total} 个喜欢啦，大家都挺喜欢的呢。",
   "@companionGreetWorkshopLikes": {
     "placeholders": {
@@ -1295,7 +1295,7 @@
   },
   "companionNotices": "她会留意你的通知",
   "companionNoticesHint": "你选的 App 来了通知，她看一眼，值得说的才开口",
-  "companionNoticesNeedsAccess": "还差一步：允许 DSH Go 读取通知",
+  "companionNoticesNeedsAccess": "还差一步：允许 DSH Pro 读取通知",
   "companionNoticesAllow": "去授权",
   "companionNoticesApps": "她看哪些 App",
   "companionNoticesAppsEmpty": "开启后收到过通知的 App 会出现在这里",

@@ -317,14 +317,14 @@ void main() {
 
     testWidgets('official market view: scope chips, all entries, badges and risk colours', (tester) async {
       await pumpScreen(tester);
-      expect(find.text('DSH Go 市场'), findsOneWidget);
+      expect(find.text('DSH Pro 市场'), findsOneWidget);
       expect(find.text('社区目录'), findsOneWidget);
-      for (final label in ['全部', '官方', '适配 DSH Go']) {
+      for (final label in ['全部', '官方', '适配 DSH Pro']) {
         expect(find.widgetWithText(ChoiceChip, label), findsOneWidget, reason: label);
       }
       expect(inCard('生图生视频', '官方'), findsOneWidget);
       expect(inCard('生图生视频', '中风险'), findsNothing, reason: 'low risk shows no tag');
-      expect(inCard('天气', '适配 DSH Go'), findsOneWidget);
+      expect(inCard('天气', '适配 DSH Pro'), findsOneWidget);
       expect(inCard('天气', '中风险'), findsOneWidget);
       expect(inCard('原生助手', '高风险'), findsOneWidget);
       // The tags' colours: amber for medium, red for high.
@@ -338,17 +338,17 @@ void main() {
 
       expect(fill('中风险'), colors.warningContainer);
       expect(fill('高风险'), colors.dangerContainer);
-      // Non-adapted official-listed packages also appear under DSH Go 市场 「全部」.
+      // Non-adapted official-listed packages also appear under DSH Pro 市场 「全部」.
       await tester.scrollUntilVisible(find.widgetWithText(MarketCard, '危险命令审批'), 200, scrollable: page);
       expect(inCard('危险命令审批', '更新'), findsOneWidget);
-      // Scope chips narrow to 官方 / 适配 DSH Go.
+      // Scope chips narrow to 官方 / 适配 DSH Pro.
       await tester.drag(page, const Offset(0, 600));
       await tester.pumpAndSettle();
       await tester.tap(find.widgetWithText(ChoiceChip, '官方'));
       await tester.pumpAndSettle();
       expect(find.widgetWithText(MarketCard, '生图生视频'), findsOneWidget);
       expect(find.widgetWithText(MarketCard, '天气'), findsNothing);
-      await tester.tap(find.widgetWithText(ChoiceChip, '适配 DSH Go'));
+      await tester.tap(find.widgetWithText(ChoiceChip, '适配 DSH Pro'));
       await tester.pumpAndSettle();
       expect(find.widgetWithText(MarketCard, '天气'), findsOneWidget);
       expect(find.widgetWithText(MarketCard, '生图生视频'), findsNothing);
@@ -384,7 +384,7 @@ void main() {
       await tester.tap(find.text('社区目录'));
       await tester.pumpAndSettle();
       expect(card('novel-writer'), findsOneWidget);
-      await tester.tap(find.text('DSH Go 市场'));
+      await tester.tap(find.text('DSH Pro 市场'));
       await tester.pumpAndSettle();
       await tester.tap(find.widgetWithText(OutlinedButton, '重试'));
       await tester.pumpAndSettle();
@@ -472,9 +472,9 @@ void main() {
     testWidgets('an app older than minApp shows the plugin but no install', (tester) async {
       await pumpScreen(tester);
       await openSheet(tester, '同声翻译');
-      final button = tester.widget<FilledButton>(find.widgetWithText(FilledButton, '需要 DSH Go 9.0.0 或更高版本'));
+      final button = tester.widget<FilledButton>(find.widgetWithText(FilledButton, '需要 DSH Pro 9.0.0 或更高版本'));
       expect(button.onPressed, isNull);
-      expect(find.text('需要 DSH Go'), findsOneWidget);
+      expect(find.text('需要 DSH Pro'), findsOneWidget);
       expect(find.text('安装到本机'), findsNothing);
     });
 
