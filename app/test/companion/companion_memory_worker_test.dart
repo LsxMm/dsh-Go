@@ -666,7 +666,7 @@ void main() {
   test('screen maintenance sends actual assistant provenance and saves a shared moment without confirmation', () async {
     final phone = _Phone();
     final role = phone.store.ensureCompanionCharacter(sourceKey: 'local:screen-whale')['id']! as String;
-    const line = '今晚我们一起看 DSH Go 的 star 又涨了。';
+    const line = '今晚我们一起看 DSH Pro 的 star 又涨了。';
     phone.store.submitMessage(
       id: 'screen:host:shown',
       sessionId: 'light:screen',
@@ -697,7 +697,7 @@ void main() {
           'collection': 'our_story',
           'source': 'screen:host:shown',
           'kind': 'episode',
-          'text': '今晚一起看 DSH Go 的 star 上涨。',
+          'text': '今晚一起看 DSH Pro 的 star 上涨。',
         }));
       }
       return _reply('已经记下这段一起看屏的经历。');
@@ -714,7 +714,7 @@ void main() {
     final card = phone.store.cards().single;
     expect(card['collection'], 'our_story');
     expect(card['character_id'], role);
-    expect(card['text'], '今晚一起看 DSH Go 的 star 上涨。');
+    expect(card['text'], '今晚一起看 DSH Pro 的 star 上涨。');
     expect(card['status'], 'current');
     expect(phone.store.messages().single['extraction_state'], 'done');
     expect(phone.store.pendingRawErase(characterId: role), isNull);

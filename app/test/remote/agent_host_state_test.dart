@@ -60,7 +60,7 @@ void main() {
     );
   }
 
-  test('a computer DSH Go only attaches to is left alone', () async {
+  test('a computer DSH Pro only attaches to is left alone', () async {
     final attached = phone('2.0.0+5', mode: SshDshMode.attachOnly);
     expect(attached.view().supported, isFalse);
     expect(await attached.controller.connect(), isNull);

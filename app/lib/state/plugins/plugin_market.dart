@@ -553,7 +553,7 @@ final marketCatalogProvider = FutureProvider<MarketCatalog>((ref) {
 // ── Official index ───────────────────────────────────────────────────────────
 
 /// The official market (docs/design/plugin-seams.md): a format-1 index with
-/// one pinned version per plugin, and the DSH Go sidecar (`dsh-go.json`)
+/// one pinned version per plugin, and the DSH Pro sidecar (`dsh-go.json`)
 /// beside it, read from [officialMarketBases]. Wherever it was read, the
 /// index is the Worker's (this URL resolves its links).
 const officialIndexUrl = 'https://go.chimneys.ai/market/index.json';
@@ -801,7 +801,7 @@ bool isWebOnlyPlugin(MarketPlugin plugin, MarketIndex index) {
 /// The two independent views inside 「插件市场」.
 enum MarketView { official, community }
 
-/// Scope filter inside 「DSH Go 市场」.
+/// Scope filter inside 「DSH Pro 市场」.
 enum OfficialMarketScope { all, official, adapted }
 
 /// Search box, scope, category chip, multi-select tags, sort order and web-only switch.
@@ -853,7 +853,7 @@ class MarketFilter {
   );
 }
 
-/// Independent filters for 「DSH Go 市场」 and 「社区目录」 with a shared search query.
+/// Independent filters for 「DSH Pro 市场」 and 「社区目录」 with a shared search query.
 class MarketBrowseState {
   const MarketBrowseState({
     this.view = MarketView.official,
@@ -960,7 +960,7 @@ List<MarketEntry> _sortMarketEntries(
 
 /// Official-market entries passing [filter], ordered by [filter.sort].
 /// Includes all listed packages under [OfficialMarketScope.all], or narrows to
-/// 「官方」 / 「适配 DSH Go」.
+/// 「官方」 / 「适配 DSH Pro」.
 List<MarketEntry> filterOfficialMarket(
   MarketCatalog official,
   MarketFilter filter, {

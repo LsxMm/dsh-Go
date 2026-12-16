@@ -52,7 +52,7 @@
   "companionVoice": "Voice",
   "companionSystemAssistant": "System digital assistant",
   "companionAssistantChoose": "Choose the default assistant",
-  "companionAssistantChooseHint": "Set DSH Go Companion as your default assistant in Android Settings to summon her anytime.",
+  "companionAssistantChooseHint": "Set DSH Pro Companion as your default assistant in Android Settings to summon her anytime.",
   "companionAssistantSelected": "She’s your default assistant. Tap to switch back anytime.",
   "companionAssistantSettingsMissing": "Can’t open the assistant picker. Search for “Default digital assistant” in Settings.",
   "companionAssistantSharePage": "Include page text on wake",
@@ -123,7 +123,7 @@
   "companionGreetLong": "It's been a while! I thought you'd forgotten me.",
   "companionGreetBack": "Hm? Back again.",
   "companionGreetEasterEgg": "I heard ten knocks over on the About page... did you find the hidden pass?",
-  "companionGreetStargazer": "Whoa, I saw the star you lit for DSH Go! With your light ahead, the deep sea isn't dark at all.",
+  "companionGreetStargazer": "Whoa, I saw the star you lit for DSH Pro! With your light ahead, the deep sea isn't dark at all.",
   "companionGreetWorkshopLikes": "Good news! Your Workshop creations have reached {total} likes — people really love them.",
   "@companionGreetWorkshopLikes": {
     "placeholders": {
@@ -1241,7 +1241,7 @@
   },
   "companionNotices": "She keeps an eye on your notifications",
   "companionNoticesHint": "When an app you pick gets a notification, she takes a look and only speaks up if it matters",
-  "companionNoticesNeedsAccess": "One more step: let DSH Go read notifications",
+  "companionNoticesNeedsAccess": "One more step: let DSH Pro read notifications",
   "companionNoticesAllow": "Allow",
   "companionNoticesApps": "Apps she looks at",
   "companionNoticesAppsEmpty": "Once this is on, apps that send you notifications show up here",

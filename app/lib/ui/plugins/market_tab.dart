@@ -21,7 +21,7 @@ import 'plugin_detail_sheet.dart';
 import 'plugin_widgets.dart';
 import 'plugins_screen.dart';
 
-/// 「插件市场」: shared search, decoupled dual-view switch (「DSH Go 市场」 /
+/// 「插件市场」: shared search, decoupled dual-view switch (「DSH Pro 市场」 /
 /// 「社区目录」), independent category & tag filters per view, and 提交插件.
 class MarketSliver extends ConsumerStatefulWidget {
   const MarketSliver({super.key});

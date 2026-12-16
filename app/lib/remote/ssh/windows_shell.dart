@@ -78,7 +78,7 @@ try {
   $bash = $null
   foreach ($candidate in $candidates) { if ([IO.File]::Exists($candidate)) { $bash = $candidate; break } }
   if (-not $bash) {
-    [Console]::Error.WriteLine('DSH Go found no Git Bash on this Windows host. Install Git for Windows: https://git-scm.com/download/win')
+    [Console]::Error.WriteLine('DSH Pro found no Git Bash on this Windows host. Install Git for Windows: https://git-scm.com/download/win')
     exit 127
   }
   $start = New-Object Diagnostics.ProcessStartInfo $bash, '-l -c "source <(printenv DSHAPP_SCRIPT | base64 -d)"'
@@ -88,7 +88,7 @@ try {
   $child.WaitForExit()
   exit $child.ExitCode
 } catch {
-  [Console]::Error.WriteLine("DSH Go could not start Git Bash: $_")
+  [Console]::Error.WriteLine("DSH Pro could not start Git Bash: $_")
   exit 1
 }
 ''';

@@ -258,7 +258,7 @@ class AgentSettingsPage extends ConsumerWidget {
               ListPageCard(
                 children: [
                   ListPageRow(icon: AppIcons.info, title: l10n.commonVersion, value: backend.version ?? '—'),
-                  // Only a missing or too-old agent: installing pins DSH Go's version, which
+                  // Only a missing or too-old agent: installing pins DSH Pro's version, which
                   // would take a newer one the host already has back down.
                   if (_installable.contains(_id) && (installing || backend.stale))
                     ListPageRow(

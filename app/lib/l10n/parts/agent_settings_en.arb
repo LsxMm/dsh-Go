@@ -32,7 +32,7 @@
     }
   },
   "agentSettingsUpdate": "Update",
-  "agentSettingsUpdateHint": "This version is too old; update to the one DSH Go supports",
+  "agentSettingsUpdateHint": "This version is too old; update to the one DSH Pro supports",
   "agentSettingsUpdating": "Updating…",
   "agentSettingsInstall": "Install",
   "agentSettingsUpdateUnsupported": "{name} can't be updated automatically on this host",
@@ -110,7 +110,7 @@
     }
   },
   "agentApiKeysLoadFailed": "Couldn't read the saved keys",
-  "agentApiKeysUnsupported": "This host doesn't take API keys yet. Update DSH Go there and try again.",
+  "agentApiKeysUnsupported": "This host doesn't take API keys yet. Update DSH Pro there and try again.",
   "agentsTitle": "Agents",
   "agentsReady": "{count, plural, one{1 ready} other{{count} ready}}",
   "agentsInUse": "In use",
