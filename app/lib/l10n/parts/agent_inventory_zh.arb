@@ -6,7 +6,7 @@
   "agentInventoryAll": "MCP 服务器、技能和指令文件",
   "agentInventoryLater": "开一次对话后可看",
   "agentInventoryUpdateHost": "需要更新主机",
-  "agentInventoryUpdateHostHint": "更新主机上的 DSH Go 后就能看到",
+  "agentInventoryUpdateHostHint": "更新主机上的 DSH Pro 后就能看到",
   "agentInventoryFailed": "没读到",
   "agentInventoryCount": "{count, plural, other{{count} 个}}",
   "@agentInventoryCount": {

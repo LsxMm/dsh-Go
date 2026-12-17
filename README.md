@@ -5,7 +5,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-zh-dark.webp">
-    <img src="docs/assets/hero-zh-light.webp" alt="DSH Go：把 DeepSeek Harness 装进口袋" width="100%">
+    <img src="docs/assets/hero-zh-light.webp" alt="DSH Pro：把 DeepSeek Harness 装进口袋" width="100%">
   </picture>
 </p>
 
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/319451"><img src="https://trendshift.io/api/badge/trendshift/repositories/319451/daily" alt="DSH Go：Trendshift 全语言日榜第一（2026-10-30）" width="250" height="55"></a><br>
+  <a href="https://trendshift.io/repositories/319451"><img src="https://trendshift.io/api/badge/trendshift/repositories/319451/daily" alt="DSH Pro：Trendshift 全语言日榜第一（2026-10-30）" width="250" height="55"></a><br>
   <sub>Trendshift 全语言日榜 #1 · 2026-10-30</sub>
 </p>
 
@@ -45,7 +45,7 @@
 <br>
 
 <a id="download"></a>
-<h3 align="center">下载 DSH Go</h3>
+<h3 align="center">下载 DSH Pro</h3>
 
 <p align="center">
   <b>Android、iOS、鸿蒙三端现已全部就绪！</b><br>
@@ -173,7 +173,7 @@
 
 ## 可以做什么
 
-DSH Go 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 构建的社区非官方移动客户端，完整支持 **Android、iOS 与鸿蒙**（内置 DSH `0.3.0-rc.2` 引擎；模型请求由你配置的提供方处理）。
+DSH Pro 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 构建的社区非官方移动客户端，完整支持 **Android、iOS 与鸿蒙**（内置 DSH `0.3.0-rc.2` 引擎；模型请求由你配置的提供方处理）。
 
 - **本机运行与远程遥控**：三端均内置本机引擎（Android 含 Ubuntu 环境，iOS / 鸿蒙支持可选 Linux），也可通过 SSH 或李国宝老师开发的 [DSHarness Remote](https://github.com/liguobao/ds-harness-remote) 随时切到电脑、服务器上的 DSH。
 - **聊天、交互卡片与语音**：支持多模型与第三方渠道、语音输入与语音通话、时间线任务干预、流式交互卡片（计算器/图表/表单/HTML 小应用），原生界面与网页版一键切换。
@@ -198,7 +198,7 @@ DSH Go 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harn
 <summary><b>和 DeepSeek 官方是什么关系？收费吗？</b></summary>
 <br>
 
-没有关系。DSH Go 是免费开源的社区非官方客户端，基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 构建。App 本身不收费；模型请求发给你配置的模型提供方（DeepSeek 官方或第三方兼容渠道），需要联网并按你在提供方的账户计费。
+没有关系。DSH Pro 是免费开源的社区非官方客户端，基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 构建。App 本身不收费；模型请求发给你配置的模型提供方（DeepSeek 官方或第三方兼容渠道），需要联网并按你在提供方的账户计费。
 
 </details>
 
@@ -304,7 +304,7 @@ DSH Go 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harn
 <summary><b>开源吗？可以二次开发或分发吗？</b></summary>
 <br>
 
-开源。主体代码以 [AGPL-3.0](LICENSE) 发布，`sdk/` 与 `examples/` 为 MIT；DSH Go 名称、标识及 Deepy / 鲸娘等素材不在开源授权范围内（见 [ASSETS.md](ASSETS.md)）。二次开发与再发布说明见[授权与致谢](#授权与致谢)。
+开源。主体代码以 [AGPL-3.0](LICENSE) 发布，`sdk/` 与 `examples/` 为 MIT；DSH Pro 名称、标识及 Deepy / 鲸娘等素材不在开源授权范围内（见 [ASSETS.md](ASSETS.md)）。二次开发与再发布说明见[授权与致谢](#授权与致谢)。
 
 </details>
 
@@ -339,7 +339,7 @@ bash tooling/build-apk.sh -f arm64 --no-companion
 
 ## 隐私与风险提示
 
-DSH Go 是社区开发的非官方项目，与 DeepSeek 无关联，也不代表 DeepSeek。使用前请了解：
+DSH Pro 是社区开发的非官方项目，与 DeepSeek 无关联，也不代表 DeepSeek。使用前请了解：
 
 - **AI 并非万无一失**：回答、代码与操作可能出错，也可能被外部网页或文件中的恶意指令误导；重要结果请人工核验，勿单靠 AI 做医疗、法律或资金决策。
 - **工具与操控会产生真实影响**：本机/远程命令、文件修改及手机操控可能导致数据丢失或账号/资金损失；建议保留默认保护，勿在含支付或银行信息的设备上解除限制（见[手机操控指南](docs/guide/zh/04-phone-control.md)）。
@@ -364,15 +364,15 @@ DSH Go 是社区开发的非官方项目，与 DeepSeek 无关联，也不代表
 
 ## 友情链接
 
-- **[DSH-TUI](https://tui.chimneys.ai/)**：同一作者的 DeepSeek Harness 交互式终端界面——手机上用 DSH Go，电脑上用它（[GitHub](https://github.com/ccch1mneyyy/dsh-TUI)）。
+- **[DSH-TUI](https://tui.chimneys.ai/)**：同一作者的 DeepSeek Harness 交互式终端界面——手机上用 DSH Pro，电脑上用它（[GitHub](https://github.com/ccch1mneyyy/dsh-TUI)）。
 
 ## 授权与致谢
 
 - **代码许可**：主体采用 [AGPL-3.0](LICENSE)，`sdk/` 和 `examples/` 采用 **MIT**。第三方组件与素材（含经作者授权按 MIT 使用的 Phase 代码，以及兼容的 [ds-harness-remote](https://github.com/liguobao/ds-harness-remote) 协议）详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
-- **品牌与素材另有限制**：DSH Go 名称、标识及 Deepy、鲸娘等形象不在 AGPL 授权范围内，不得未经授权用于商业化套皮或收费分发；以修改版身份发布时请更换自有名称和素材，见 [ASSETS.md](ASSETS.md)。
+- **品牌与素材另有限制**：DSH Pro 名称、标识及 Deepy、鲸娘等形象不在 AGPL 授权范围内，不得未经授权用于商业化套皮或收费分发；以修改版身份发布时请更换自有名称和素材，见 [ASSETS.md](ASSETS.md)。
 - **再发布与协作请求**：欢迎 fork 学习、自用与二次开发。如需改造或发布衍生产品，请提前通过 [Issues](https://github.com/ccch1mneyyy/dsh-go/issues) 或[社区](#community)联系原作者 [ccch1mneyyy](https://github.com/ccch1mneyyy)，并在 README、「关于」页与发布页标注主仓库 <https://github.com/ccch1mneyyy/dsh-go> 与原作者，保留应有的版权与许可声明（此为作者的协作请求，不对 AGPL-3.0 追加额外限制）。
 - **致谢**：[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（底层引擎）、[DSH-TUI](https://github.com/ccch1mneyyy/dsh-TUI)（吉祥物来源）。
 
 <br>
 
-<p align="center"><sub>DSH Go 是社区开发的非官方客户端，与 DeepSeek 没有关联，也不代表 DeepSeek。DeepSeek 名称与标识归其所有者所有。</sub></p>
+<p align="center"><sub>DSH Pro 是社区开发的非官方客户端，与 DeepSeek 没有关联，也不代表 DeepSeek。DeepSeek 名称与标识归其所有者所有。</sub></p>

@@ -123,7 +123,7 @@ void main() {
         expect(find.text('1.0.2 (42)'), findsOneWidget);
         expect(find.byKey(const ValueKey('settings-star')), findsOneWidget);
 
-        final authorHeading = find.text(english ? 'Original author of DSH Go' : 'DSH Go 原作者');
+        final authorHeading = find.text(english ? 'Original author of DSH Pro' : 'DSH Pro 原作者');
         await scrollIntoView(tester, authorHeading);
         expect(authorHeading, findsOneWidget);
         expect(find.text('ccch1mneyyy'), findsOneWidget);

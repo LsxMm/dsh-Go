@@ -73,7 +73,7 @@ const defaultSuggestions = <ChatSuggestion>[
   ChatSuggestion._default(AppIcons.tip, 3, SuggestionTint.blue),
 ];
 
-/// Tips about using DSH Go, one at a time under the suggestions. Each names
+/// Tips about using DSH Pro, one at a time under the suggestions. Each names
 /// a gesture or entry the app really has (see the handlers it describes):
 /// none about what 精简模式 put away ([hidden]), and on desktop none about
 /// mobile-only gestures (long-press, swipe, launcher icon, floating pets).

@@ -28,7 +28,7 @@
   "agentHostAutostartLogin": "Starts when you sign in to the computer, stops when you sign out",
   "agentHostAutostartUnsupported": "This computer can’t start it automatically",
   "agentHostAutoUpdate": "Update automatically",
-  "agentHostAutoUpdateHint": "Follows DSH Go; switches over when agents are idle",
+  "agentHostAutoUpdateHint": "Follows DSH Pro; switches over when agents are idle",
   "agentHostRemove": "Remove from the computer",
   "agentHostRemoveTitle": "Remove the agent service from the computer?",
   "agentHostRemoveBody": "Running agents stop, and the program and automatic start are deleted. Conversations, channels and settings stay on the computer.",

@@ -1,7 +1,7 @@
 {
   "agentBackendGroup": "Agent 引擎",
   "agentBackendDsh": "DSH",
-  "agentBackendDshSubtitle": "DSH Go 自带",
+  "agentBackendDshSubtitle": "DSH Pro 自带",
   "agentBackendDetecting": "正在检测这台主机上的 Agent…",
   "agentBackendReady": "可用",
   "agentBackendNeedsLogin": "需要登录",

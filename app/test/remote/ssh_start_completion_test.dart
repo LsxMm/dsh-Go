@@ -575,7 +575,7 @@ void main() {
     await _using(tester, banner: windowsBanner, (h) async {
       final result = _Outcome(h.bootstrap.probe());
       await tester.pump();
-      h.execution.channel.text('DSH Go found no Git Bash on this Windows host.\n', stderr: true);
+      h.execution.channel.text('DSH Pro found no Git Bash on this Windows host.\n', stderr: true);
       h.execution.channel.finish(127);
       await tester.pump();
       expect((result.error! as HostLinkError).kind, HostLinkErrorKind.noShell);

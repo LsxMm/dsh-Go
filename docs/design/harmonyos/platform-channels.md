@@ -19,7 +19,7 @@
 | `dsh/diagnostics` | 设备事实、持久日志、`collectSystemIme`/`cancelSystemIme` | 与 `performance` 共享 `OhosDeviceFacts.ets`；`RuntimeController` 将脱敏后的 `RuntimeLogs` 批量写入 `PersistedRuntimeLog`（`engine.log`/`.1`，有界队列与轮转）。键盘几何诊断复用 `collectSystemIme`，`source: 'ohosWindowGeometry'`，上报 `willShow`/`willHide`/`didShow`/`didHide`/`height`/`avoidArea`（单位 px，`TYPE_KEYBOARD`），不伪装 Android `ime`。 |
 | `dsh/media_video` | `open`, `poster`, `play`, `pause`, `seek`, `state`, `close` | 聊天视频原生后端；`open` 返回 `{texture, width, height, durationMs}`（≤20s，先退休旧播放器）；`poster` 返回最长边 512 / 质量 80 的 JPEG（≤10s）；仅前台可 `play`；未知纹理先报 `closed` 再判 `notImplemented`。 |
 | `dsh/native-media` (+ `/events`) | `capabilities`, `activate`, `play`, `pause`, `resume`, `stop` | 插件媒体通道，按 SysCap 广告 `audio` / `voice`（不广告 `overlay`）；用安全 FD 喂 `AVPlayer`，不传路径或 URL；录音与 `dsh/voice` 共用单物理麦克风租约 `VoiceMicLease`（普通听写优先，等待插件释放后才开麦）。 |
-| `dsh/picture_shortcut` | `pin` | AppGallery Kit 图片桌面快捷方式；校验 `png`（≤2 MiB）与 `label`（空白回退 `DSH Go`，≤24 码点）；不支持返回 `{supported: false, requested: false}`，失败/取消返回 `{supported: true, requested: false}`。 |
+| `dsh/picture_shortcut` | `pin` | AppGallery Kit 图片桌面快捷方式；校验 `png`（≤2 MiB）与 `label`（空白回退 `DSH Pro`，≤24 码点）；不支持返回 `{supported: false, requested: false}`，失败/取消返回 `{supported: true, requested: false}`。 |
 | `dsh/companion_widget` | `update` | 伙伴桌面卡片后端（`CompanionFormAbility` + `widget/pages/CompanionCard.ets`）；接收 `{name, activity, status, untilMs, statusAsleep, statusWaiting, bond}`，无额外平台门。 |
 | `dsh/islands` | `attach`, `setDark`, `setTextZoom`, `pause`, `resume`, `destroy`, `device`, `appPss` | 与 Android 同协议，经 `fork-fixes` 支持深色与 `rendererGone`/`trimMemory` 回调；`device` 不含 Android `webView` 字段。 |
 

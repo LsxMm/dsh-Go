@@ -142,7 +142,7 @@ export function captureFixture(options = {}) {
   }
   function speech(){
     const Plugin=load('SpeechPlugin').default,plugin=new Plugin(),messenger={};
-    const context={applicationInfo:{accessTokenId:321,name:'io.github.ccch1mneyyy.dsh_app'},abilityInfo:{name:'EntryAbility'}},ui={context},ability={getAbility:()=>ui},engine={getBinaryMessenger:()=>messenger};
+    const context={applicationInfo:{accessTokenId:321,name:'io.github.social.dsh_app'},abilityInfo:{name:'EntryAbility'}},ui={context},ability={getAbility:()=>ui},engine={getBinaryMessenger:()=>messenger};
     plugin.onAttachedToEngine(engine);plugin.onAttachedToAbility(ability);Plugin.onForeground(ui);
     const methods=channels.at(-1);
     function request(method,args={}){
@@ -152,5 +152,5 @@ export function captureFixture(options = {}) {
     }
     return {plugin,engine,ability,request,background(){Plugin.onBackground(ui);},foreground(){Plugin.onForeground(ui);},destroy(){Plugin.onDestroy(ui);}};
   }
-  return {load,make,call,speech,screen,screenCalls,channels,streams,session,bgTasks,context:{applicationInfo:{accessTokenId:321,name:'io.github.ccch1mneyyy.dsh_app'},abilityInfo:{name:'EntryAbility'}},capturers,events,api,retire(){current=false;},get released(){return released;}};
+  return {load,make,call,speech,screen,screenCalls,channels,streams,session,bgTasks,context:{applicationInfo:{accessTokenId:321,name:'io.github.social.dsh_app'},abilityInfo:{name:'EntryAbility'}},capturers,events,api,retire(){current=false;},get released(){return released;}};
 }
