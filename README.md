@@ -5,7 +5,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-en-dark.webp">
-    <img src="docs/assets/hero-en-light.webp" alt="DSH Go: Your AI agents, in your pocket" width="100%">
+    <img src="docs/assets/hero-en-light.webp" alt="DSH Pro: Your AI agents, in your pocket" width="100%">
   </picture>
 </p>
 
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/319451"><img src="https://trendshift.io/api/badge/trendshift/repositories/319451/daily" alt="DSH Go: #1 on Trendshift's all-language daily ranking (2026-10-30)" width="240" height="53"></a>
+  <a href="https://trendshift.io/repositories/319451"><img src="https://trendshift.io/api/badge/trendshift/repositories/319451/daily" alt="DSH Pro: #1 on Trendshift's all-language daily ranking (2026-10-30)" width="240" height="53"></a>
 </p>
 
 <a id="download"></a>
@@ -146,7 +146,7 @@ bash tooling/build-apk.sh -f arm64 --no-companion
 <summary><b>FAQ</b></summary>
 <br>
 
-- **Is this official? Does it cost money?** No. DSH Go is a free, open-source community client built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). Model requests go straight to whatever provider you configure and follow that provider's pricing.
+- **Is this official? Does it cost money?** No. DSH Pro is a free, open-source community client built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). Model requests go straight to whatever provider you configure and follow that provider's pricing.
 - **Do I have to install the local engine?** No. You can connect to a computer over SSH, DSH Remote, or the Windows Desktop LAN gateway — even if DSH is not installed on that machine.
 - **Can I hide modules I do not use?** Yes. Go to **Settings › Interface › Simple mode** to hide Companion Room, Tavern, Pets, Whale Island, or Community without deleting any data.
 - **What about privacy and stats?** Model traffic only goes to your configured provider. Anonymous aggregate stats can be turned off anytime under **Settings › Privacy and sharing** (always off on HarmonyOS) and never include prompts, chats, keys, or files. More in [Troubleshooting & FAQ](docs/guide/en/11-faq.md).
@@ -173,8 +173,8 @@ External pull requests are currently closed; bug reports and suggestions are wel
 ## License and credits
 
 - **Code:** Core is licensed under [AGPL-3.0](LICENSE); `sdk/` and `examples/` are **MIT**. Third-party notices live in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-- **Brand and assets:** The DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0; please use your own name and assets when shipping modified builds ([ASSETS.md](ASSETS.md)).
+- **Brand and assets:** The DSH Pro name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0; please use your own name and assets when shipping modified builds ([ASSETS.md](ASSETS.md)).
 - **Derivatives:** Forking to learn or self-host is welcome. Before publishing a derivative product, please message [ccch1mneyyy](https://github.com/ccch1mneyyy) via [Issues](https://github.com/ccch1mneyyy/dsh-go/issues) or the [community](#community) and link back to this repo.
 - **Credits:** [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), [DSH-TUI](https://github.com/ccch1mneyyy/dsh-TUI), and [ds-harness-remote](https://github.com/liguobao/ds-harness-remote).
 
-<p align="center"><sub>DSH Go is an unofficial community client and is not affiliated with or endorsed by DeepSeek.</sub></p>
+<p align="center"><sub>DSH Pro is an unofficial community client and is not affiliated with or endorsed by DeepSeek.</sub></p>

@@ -508,7 +508,7 @@ class _EdgeIconButton extends StatelessWidget {
   }
 }
 
-/// Computers paired by their DSH Go code (no account, no SSH).
+/// Computers paired by their DSH Pro code (no account, no SSH).
 class _ComputersSection extends ConsumerWidget {
   const _ComputersSection();
 

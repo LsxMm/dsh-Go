@@ -328,7 +328,7 @@
   "tavernStorybookShare": "Поделиться картинкой",
   "tavernStorybookEarlier": "{count, plural, one{{count} более ранняя реплика не вошла} few{{count} более ранние реплики не вошли} many{{count} более ранних реплик не вошло} other{{count} более ранние реплики не вошли}} в изображение; для всей истории экспортируйте EPUB.",
   "tavernStorybookEarlierShort": "… ещё {count, plural, one{{count} реплика} few{{count} реплики} many{{count} реплик} other{{count} реплики}} до этого …",
-  "tavernStorybookMadeWith": "Написано в Таверне DSH Go",
+  "tavernStorybookMadeWith": "Написано в Таверне DSH Pro",
   "tavernStorybookContents": "Содержание",
   "tavernStorybookChapter": "Глава {n}",
   "tavernStorybookSaved": "Сохранено в галерею",

@@ -1,6 +1,6 @@
 // The Whale Island card ("鲸屿卡片"): a 3:4 sheet of paper with the room standing
 // on it, the room's name in a serif, a short verse, and a stamp that carries the
-// DSH Go link as a QR code. Rendered through a RepaintBoundary into a 1080×1440
+// DSH Pro link as a QR code. Rendered through a RepaintBoundary into a 1080×1440
 // PNG for the album or the system share sheet.
 //
 // The room is a transparent cut-out from the 3D page (`captureWebP(…, 'cutout')`),
@@ -1084,7 +1084,7 @@ class _CardArtwork extends StatelessWidget {
   }
 }
 
-/// The stamp: a slip of perforated paper with the DSH Go link as a QR code.
+/// The stamp: a slip of perforated paper with the DSH Pro link as a QR code.
 class _Stamp extends StatelessWidget {
   const _Stamp({required this.palette});
 
@@ -1114,7 +1114,7 @@ class _Stamp extends StatelessWidget {
             ),
             const SizedBox(height: 3),
             Text(
-              'DSH Go',
+              'DSH Pro',
               style: whaleIslandItalic(size: 9, color: palette.stampInk.withValues(alpha: 0.85), spacing: 0.4),
             ),
           ],

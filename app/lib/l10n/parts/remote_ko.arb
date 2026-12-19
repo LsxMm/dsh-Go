@@ -41,7 +41,7 @@
   "remoteErrConnectionReplaced": "원격 연결이 다른 연결로 대체되었어요",
   "remoteErrHostRejected": "호스트가 연결을 거부했어요",
   "remoteErrHostNotOwned": "이 호스트는 DSH Remote 계정에 속해 있지 않아요",
-  "remoteErrUpdateNeeded": "버전이 일치하지 않아요. DSH Go와 호스트의 원격 플러그인을 업데이트하세요",
+  "remoteErrUpdateNeeded": "버전이 일치하지 않아요. DSH Pro와 호스트의 원격 플러그인을 업데이트하세요",
   "remoteErrVersionIncompatible": "호스트의 DSH 또는 원격 플러그인을 업데이트해야 해요",
   "remoteErrSignInTimeout": "로그인 시간이 초과되었어요",
   "remoteSignInCancelled": "로그인이 취소되었어요",

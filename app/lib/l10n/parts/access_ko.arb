@@ -1,5 +1,5 @@
 {
-  "accessPickTitle": "DSH Go가 어떤 일을 도와드릴까요?",
+  "accessPickTitle": "DSH Pro가 어떤 일을 도와드릴까요?",
   "accessPickMessage": "원하는 항목을 고른 뒤 하나씩 켤 수 있어요",
   "accessPickConfirm": "선택 항목 켜기",
   "accessSkip": "건너뛰기",
@@ -44,7 +44,7 @@
   "accessA11yTitle": "접근성 켜기",
   "accessA11yWhy": "휴대폰 제어가 화면을 읽고 탭하는 데 필요해요",
   "accessPopupTitle": "백그라운드 팝업 허용",
-  "accessPopupWhy": "휴대폰 제어가 끝난 뒤 DSH Go로 돌아올 수 있어요",
+  "accessPopupWhy": "휴대폰 제어가 끝난 뒤 DSH Pro로 돌아올 수 있어요",
   "accessVivoPopupPath": "권한 관리 › {app} › 백그라운드 팝업 표시",
   "accessXiaomiPopupPath": "앱 관리 › {app} › 기타 권한 › 백그라운드에서 팝업 창 표시",
   "accessOverlayTitle": "다른 앱 위에 표시 허용",

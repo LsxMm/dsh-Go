@@ -14,7 +14,7 @@
   "agentHostAutostartLogin": "Inicia al abrir sesión en la computadora y se detiene al cerrarla",
   "agentHostAutostartUnsupported": "Esta computadora no admite inicio automático",
   "agentHostAutoUpdate": "Actualizar automáticamente",
-  "agentHostAutoUpdateHint": "Sigue a DSH Go; cambia a la nueva versión cuando los agentes están inactivos",
+  "agentHostAutoUpdateHint": "Sigue a DSH Pro; cambia a la nueva versión cuando los agentes están inactivos",
   "agentHostRemove": "Eliminar de la computadora",
   "agentHostRemoveTitle": "¿Eliminar el servicio de agentes de la computadora?",
   "agentHostRemoveBody": "Se detendrán los agentes activos y se eliminarán el programa y el inicio automático. Tus chats, canales y ajustes permanecen en la computadora.",

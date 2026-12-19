@@ -21,10 +21,10 @@ class L10nEs extends L10n {
 
   @override
   String get a11yRestoreNotice =>
-      'Una vez activada, la accesibilidad se volverá a activar si se desactiva en los ajustes del sistema. Para detener Control del teléfono, desactívalo en DSH Go.';
+      'Una vez activada, la accesibilidad se volverá a activar si se desactiva en los ajustes del sistema. Para detener Control del teléfono, desactívalo en DSH Pro.';
 
   @override
-  String get a11yRestoreForceStop => 'Tras una detención forzada, vuelve a abrir DSH Go para restaurar el servicio.';
+  String get a11yRestoreForceStop => 'Tras una detención forzada, vuelve a abrir DSH Pro para restaurar el servicio.';
 
   @override
   String get a11yRestoreGrant => 'Autorizar y activar';
@@ -60,7 +60,7 @@ class L10nEs extends L10n {
   String get a11yRestoreCopied => 'Comando copiado';
 
   @override
-  String get accessPickTitle => '¿En qué quieres que te ayude DSH Go?';
+  String get accessPickTitle => '¿En qué quieres que te ayude DSH Pro?';
 
   @override
   String get accessPickMessage => 'Elige opciones y actívalas una por una';
@@ -184,7 +184,7 @@ class L10nEs extends L10n {
   String get accessAutostartTitle => 'Permitir inicio automático';
 
   @override
-  String get accessAutostartWhy => 'Permite que DSH Go se recupere si el sistema lo cierra';
+  String get accessAutostartWhy => 'Permite que DSH Pro se recupere si el sistema lo cierra';
 
   @override
   String accessVivoAutostartPath(String app) {
@@ -206,7 +206,7 @@ class L10nEs extends L10n {
   String get accessPopupTitle => 'Permitir ventanas emergentes en segundo plano';
 
   @override
-  String get accessPopupWhy => 'Te devuelve a DSH Go al terminar Control del teléfono';
+  String get accessPopupWhy => 'Te devuelve a DSH Pro al terminar Control del teléfono';
 
   @override
   String accessVivoPopupPath(String app) {
@@ -1947,7 +1947,7 @@ class L10nEs extends L10n {
   String get agentBackendDsh => 'DSH';
 
   @override
-  String get agentBackendDshSubtitle => 'Integrado en DSH Go';
+  String get agentBackendDshSubtitle => 'Integrado en DSH Pro';
 
   @override
   String get agentBackendDetecting => 'Buscando agentes en este host…';
@@ -2412,11 +2412,11 @@ class L10nEs extends L10n {
 
   @override
   String get agentScanOffPathHint =>
-      'Encontrado en una carpeta de herramientas habitual fuera de tu PATH. DSH Go puede ejecutarlo directamente.';
+      'Encontrado en una carpeta de herramientas habitual fuera de tu PATH. DSH Pro puede ejecutarlo directamente.';
 
   @override
   String agentScanNeedsComponentHint(String name) {
-    return 'Se detectó la CLI de $name; instala el componente de ejecución para usarla en DSH Go.';
+    return 'Se detectó la CLI de $name; instala el componente de ejecución para usarla en DSH Pro.';
   }
 
   @override
@@ -3413,7 +3413,7 @@ class L10nEs extends L10n {
   String get agentHostAutoUpdate => 'Actualizar automáticamente';
 
   @override
-  String get agentHostAutoUpdateHint => 'Sigue a DSH Go; cambia a la nueva versión cuando los agentes están inactivos';
+  String get agentHostAutoUpdateHint => 'Sigue a DSH Pro; cambia a la nueva versión cuando los agentes están inactivos';
 
   @override
   String get agentHostRemove => 'Eliminar de la computadora';
@@ -3480,7 +3480,7 @@ class L10nEs extends L10n {
   String get agentInventoryUpdateHost => 'Actualiza el host';
 
   @override
-  String get agentInventoryUpdateHostHint => 'Disponible al actualizar DSH Go en el host';
+  String get agentInventoryUpdateHostHint => 'Disponible al actualizar DSH Pro en el host';
 
   @override
   String get agentInventoryFailed => 'No se pudo leer';
@@ -3706,7 +3706,7 @@ class L10nEs extends L10n {
   String get agentSettingsUpdate => 'Actualizar';
 
   @override
-  String get agentSettingsUpdateHint => 'Esta versión es demasiado antigua; actualiza a la compatible con DSH Go';
+  String get agentSettingsUpdateHint => 'Esta versión es demasiado antigua; actualiza a la compatible con DSH Pro';
 
   @override
   String get agentSettingsUpdating => 'Actualizando…';
@@ -3829,7 +3829,7 @@ class L10nEs extends L10n {
   String get agentApiKeysLoadFailed => 'No se pudieron leer las claves guardadas';
 
   @override
-  String get agentApiKeysUnsupported => 'Este host aún no admite claves API. Actualiza DSH Go allí y reintenta.';
+  String get agentApiKeysUnsupported => 'Este host aún no admite claves API. Actualiza DSH Pro allí y reintenta.';
 
   @override
   String get agentsTitle => 'Agentes';
@@ -5455,7 +5455,7 @@ class L10nEs extends L10n {
   String get botsForumSubtitle => 'Preguntar, compartir y conectar';
 
   @override
-  String get botsProjectHome => 'Página del proyecto DSH Go';
+  String get botsProjectHome => 'Página del proyecto DSH Pro';
 
   @override
   String get botsOpenSource => 'Proyecto de código abierto';
@@ -8465,7 +8465,7 @@ class L10nEs extends L10n {
 
   @override
   String get companionAssistantChooseHint =>
-      'Establece el compañero de DSH Go como asistente predeterminado en los ajustes de Android para llamarla en cualquier momento.';
+      'Establece el compañero de DSH Pro como asistente predeterminado en los ajustes de Android para llamarla en cualquier momento.';
 
   @override
   String get companionAssistantSelected => 'Ya es tu asistente predeterminado. Toca aquí para cambiarlo.';
@@ -8682,7 +8682,7 @@ class L10nEs extends L10n {
 
   @override
   String get companionGreetStargazer =>
-      '¡Guau, vi la estrella que encendiste para DSH Go! Con tu luz al frente, las profundidades no dan nada de miedo.';
+      '¡Guau, vi la estrella que encendiste para DSH Pro! Con tu luz al frente, las profundidades no dan nada de miedo.';
 
   @override
   String companionGreetWorkshopLikes(int total) {
@@ -10991,7 +10991,7 @@ class L10nEs extends L10n {
       'Cuando una app elegida recibe una notificación, le echa un vistazo y solo habla si vale la pena';
 
   @override
-  String get companionNoticesNeedsAccess => 'Un paso más: permite que DSH Go lea las notificaciones';
+  String get companionNoticesNeedsAccess => 'Un paso más: permite que DSH Pro lea las notificaciones';
 
   @override
   String get companionNoticesAllow => 'Permitir';
@@ -11429,14 +11429,14 @@ class L10nEs extends L10n {
 
   @override
   String get computerSectionFooter =>
-      'Equipos con DSH Go para escritorio: escanea el código QR de vinculación que muestra. No requiere cuenta ni SSH.';
+      'Equipos con DSH Pro para escritorio: escanea el código QR de vinculación que muestra. No requiere cuenta ni SSH.';
 
   @override
   String get computerPairEntry => 'Vincular equipo por QR';
 
   @override
   String get computerPairSubtitle =>
-      'Escanea el código QR que muestra DSH Go en el equipo o pega su enlace de vinculación';
+      'Escanea el código QR que muestra DSH Pro en el equipo o pega su enlace de vinculación';
 
   @override
   String get computerPairAddress => 'Dirección';
@@ -11572,7 +11572,7 @@ class L10nEs extends L10n {
   String get desktopPairTitle => 'Conectar un teléfono';
 
   @override
-  String get desktopPairHint => 'Escanea con DSH Go en tu teléfono';
+  String get desktopPairHint => 'Escanea con DSH Pro en tu teléfono';
 
   @override
   String desktopPairExpires(String time) {
@@ -11665,7 +11665,7 @@ class L10nEs extends L10n {
   String get desktopNeedsPart => 'Falta un componente';
 
   @override
-  String get desktopWelcome => 'Te damos la bienvenida a DSH Go';
+  String get desktopWelcome => 'Te damos la bienvenida a DSH Pro';
 
   @override
   String get desktopWelcomeText => 'Primero revisemos qué hay en este equipo y luego conectamos tu teléfono';
@@ -11780,7 +11780,7 @@ class L10nEs extends L10n {
 
   @override
   String get desktopFirewallMissingBody =>
-      'Para que los teléfonos en la misma red Wi-Fi encuentren este equipo, Windows debe permitir el acceso del host de DSH Go en redes privadas (confirmación única).';
+      'Para que los teléfonos en la misma red Wi-Fi encuentren este equipo, Windows debe permitir el acceso del host de DSH Pro en redes privadas (confirmación única).';
 
   @override
   String get desktopFirewallMissingAction => 'Permitir en el firewall';
@@ -11903,7 +11903,7 @@ class L10nEs extends L10n {
   String get desktopPhoneStepsTitle => 'Vincula en tres pasos';
 
   @override
-  String get desktopPhoneStep1 => 'Abre DSH Go en tu teléfono y ve a Dispositivos';
+  String get desktopPhoneStep1 => 'Abre DSH Pro en tu teléfono y ve a Dispositivos';
 
   @override
   String get desktopPhoneStep2 => 'Pulsa Escanear y apunta al código QR de la izquierda';
@@ -11955,7 +11955,7 @@ class L10nEs extends L10n {
   String get desktopWindowTraySoftwareRender => 'Reiniciar con renderizado por software';
 
   @override
-  String get desktopWindowTrayTip => 'DSH Go';
+  String get desktopWindowTrayTip => 'DSH Pro';
 
   @override
   String get desktopWindowTrayCheckUpdate => 'Buscar actualizaciones';
@@ -12254,7 +12254,7 @@ class L10nEs extends L10n {
   String get engineAccountFinishInBrowser => 'Completa el inicio de sesión en tu navegador';
 
   @override
-  String get engineAccountReturnToDsh => 'Vuelve a DSH Go cuando termines de iniciar sesión';
+  String get engineAccountReturnToDsh => 'Vuelve a DSH Pro cuando termines de iniciar sesión';
 
   @override
   String get engineAccountFinishingSignIn => 'Completando inicio de sesión';
@@ -14863,11 +14863,11 @@ class L10nEs extends L10n {
   String get fileSharingBannerExitOnly => 'Solo salir de mantenimiento';
 
   @override
-  String get fileSharingMountGuideTitle => 'Cómo montar carpetas de DSH Go';
+  String get fileSharingMountGuideTitle => 'Cómo montar carpetas de DSH Pro';
 
   @override
   String get fileSharingMountGuideBody =>
-      'Tu sistema no incluye un selector DocumentsUI nativo (común en algunas capas Android). Móntalo manualmente con un gestor de archivos SAF:\n\n1. Abre MT Manager o Material Files\n2. En el menú lateral elige «Añadir almacenamiento local» / «Storage Access Framework»\n3. Selecciona el espacio de trabajo o rootfs de «DSH Go» para conceder acceso\n\nNota: esta carpeta no aparece por USB (MTP). Al desactivar el interruptor se revocan de inmediato los accesos guardados.';
+      'Tu sistema no incluye un selector DocumentsUI nativo (común en algunas capas Android). Móntalo manualmente con un gestor de archivos SAF:\n\n1. Abre MT Manager o Material Files\n2. En el menú lateral elige «Añadir almacenamiento local» / «Storage Access Framework»\n3. Selecciona el espacio de trabajo o rootfs de «DSH Pro» para conceder acceso\n\nNota: esta carpeta no aparece por USB (MTP). Al desactivar el interruptor se revocan de inmediato los accesos guardados.';
 
   @override
   String get fileSharingMountGuideEnableFirst =>
@@ -14981,7 +14981,7 @@ class L10nEs extends L10n {
 
   @override
   String get harmonyNotificationSettingsFailed =>
-      'No se pudo abrir la configuración del sistema. Activa las notificaciones en Configuración → Notificaciones y barra de estado → DSH Go.';
+      'No se pudo abrir la configuración del sistema. Activa las notificaciones en Configuración → Notificaciones y barra de estado → DSH Pro.';
 
   @override
   String get harmonySearchUnavailable => 'Esta función no está disponible en esta versión';
@@ -15126,7 +15126,7 @@ class L10nEs extends L10n {
   String get harmonyLiveBlockedTitle => 'El sistema no permite notificaciones de progreso';
 
   @override
-  String get harmonyLiveBlockedText => 'Activa las notificaciones para DSH Go en la configuración del sistema';
+  String get harmonyLiveBlockedText => 'Activa las notificaciones para DSH Pro en la configuración del sistema';
 
   @override
   String get harmonyAlertsOffTitle => 'Los avisos están desactivados';
@@ -16217,7 +16217,7 @@ class L10nEs extends L10n {
 
   @override
   String get hubSettingsStorageDenied =>
-      'No se concedió el permiso de almacenamiento. Activa \"Acceso a todos los archivos\" para DSH Go en los ajustes del sistema e inténtalo de nuevo.';
+      'No se concedió el permiso de almacenamiento. Activa \"Acceso a todos los archivos\" para DSH Pro en los ajustes del sistema e inténtalo de nuevo.';
 
   @override
   String get hubSettingsRestartRequired => 'Se aplica al reiniciar el motor';
@@ -16610,10 +16610,10 @@ class L10nEs extends L10n {
   String get hubTableTintNoneHint => 'Solo líneas de cuadrícula, el más ligero';
 
   @override
-  String get hubAbout => 'Acerca de DSH Go';
+  String get hubAbout => 'Acerca de DSH Pro';
 
   @override
-  String get hubAboutAuthor => 'Autor original de DSH Go';
+  String get hubAboutAuthor => 'Autor original de DSH Pro';
 
   @override
   String get hubAboutWebsite => 'Sitio web personal';
@@ -16719,7 +16719,7 @@ class L10nEs extends L10n {
 
   @override
   String get easterEggTicketBody =>
-      'Gracias por tocar hasta aquí. DSH Go es un pequeño pez volador que nada por su cuenta en tu teléfono: ojalá te acompañe a convertir tus ideas más audaces en realidad.';
+      'Gracias por tocar hasta aquí. DSH Pro es un pequeño pez volador que nada por su cuenta en tu teléfono: ojalá te acompañe a convertir tus ideas más audaces en realidad.';
 
   @override
   String get easterEggTicketFirstEcho => 'Primer eco';
@@ -16798,7 +16798,7 @@ class L10nEs extends L10n {
 
   @override
   String stargazerBadgeDesc(String login) {
-    return 'Encendió una Star para DSH Go en GitHub · Grabado para @$login';
+    return 'Encendió una Star para DSH Pro en GitHub · Grabado para @$login';
   }
 
   @override
@@ -16858,7 +16858,7 @@ class L10nEs extends L10n {
   String get stargazerConnectAndVerify => 'Conectar GitHub y verificar';
 
   @override
-  String get stargazerOpenRepo => 'Dar Star a DSH Go en GitHub';
+  String get stargazerOpenRepo => 'Dar Star a DSH Pro en GitHub';
 
   @override
   String stargazerChecking(String login) {
@@ -17025,7 +17025,7 @@ class L10nEs extends L10n {
   String get whaleIslandPosterSaveFailed => 'No se pudo guardar; prueba con compartir del sistema';
 
   @override
-  String get whaleIslandPosterUnlitHint => 'Da Star a DSH Go para recibir tu número';
+  String get whaleIslandPosterUnlitHint => 'Da Star a DSH Pro para recibir tu número';
 
   @override
   String get whaleIslandCardUnnumbered => 'Isla de la Ballena · sin número';
@@ -17057,7 +17057,7 @@ class L10nEs extends L10n {
   String get iosSaveToFiles => 'Guardar en Archivos';
 
   @override
-  String get iosFilesFolderHint => 'Carpeta DSH Go en la app Archivos';
+  String get iosFilesFolderHint => 'Carpeta DSH Pro en la app Archivos';
 
   @override
   String get iosSavingToFiles => 'Guardando en Archivos…';
@@ -17071,7 +17071,7 @@ class L10nEs extends L10n {
 
   @override
   String get iosNotificationSettingsFailed =>
-      'No se pudo abrir la configuración del sistema. Activa las notificaciones en Configuración → DSH Go → Notificaciones.';
+      'No se pudo abrir la configuración del sistema. Activa las notificaciones en Configuración → DSH Pro → Notificaciones.';
 
   @override
   String get iosRemoteAlertsRequirement =>
@@ -17575,7 +17575,7 @@ class L10nEs extends L10n {
 
   @override
   String get iconShortcutNote =>
-      'El sistema no permite usar cualquier imagen como icono de una app, así que esto añade un acceso directo aparte que abre DSH Go. Algunas pantallas de inicio muestran una pequeña insignia en la esquina.';
+      'El sistema no permite usar cualquier imagen como icono de una app, así que esto añade un acceso directo aparte que abre DSH Pro. Algunas pantallas de inicio muestran una pequeña insignia en la esquina.';
 
   @override
   String get iconShortcutAdded => 'Añadido a la pantalla de inicio';
@@ -17585,7 +17585,7 @@ class L10nEs extends L10n {
 
   @override
   String get iconShortcutNoDialog =>
-      '¿No apareció ningún diálogo? Permite que DSH Go cree accesos directos en los ajustes del sistema.';
+      '¿No apareció ningún diálogo? Permite que DSH Pro cree accesos directos en los ajustes del sistema.';
 
   @override
   String get iconShortcutSettings => 'Ajustes';
@@ -17859,22 +17859,22 @@ class L10nEs extends L10n {
 
   @override
   String get liveBlockedText =>
-      'Activa \"Actividad en vivo\" para DSH Go en los ajustes del sistema (en algunos teléfonos se llama \"Alertas en vivo\").';
+      'Activa \"Actividad en vivo\" para DSH Pro en los ajustes del sistema (en algunos teléfonos se llama \"Alertas en vivo\").';
 
   @override
   String get liveBlockedTextXiaomi =>
-      'Activa \"Actividad en vivo\" o \"Notificaciones Focus\" (Super Island) para DSH Go en los ajustes del sistema.';
+      'Activa \"Actividad en vivo\" o \"Notificaciones Focus\" (Super Island) para DSH Pro en los ajustes del sistema.';
 
   @override
-  String get liveBlockedTextOppo => 'Activa \"Alertas en vivo\" (Fluid Cloud) para DSH Go en los ajustes del sistema.';
+  String get liveBlockedTextOppo => 'Activa \"Alertas en vivo\" (Fluid Cloud) para DSH Pro en los ajustes del sistema.';
 
   @override
   String get liveBlockedTextHonor =>
-      'Activa \"Magic Capsule\" (Actividad en vivo) para DSH Go en los ajustes del sistema.';
+      'Activa \"Magic Capsule\" (Actividad en vivo) para DSH Pro en los ajustes del sistema.';
 
   @override
   String get liveBlockedTextSamsung =>
-      'Activa \"Notificaciones en vivo\" (Now Bar) para DSH Go en los ajustes del sistema.';
+      'Activa \"Notificaciones en vivo\" (Now Bar) para DSH Pro en los ajustes del sistema.';
 
   @override
   String get liveChannelBlockedTitle => 'El canal de Actividad en vivo está desactivado o silenciado';
@@ -17888,7 +17888,7 @@ class L10nEs extends L10n {
 
   @override
   String get liveFocusBlockedText =>
-      'Activa \"Notificaciones Focus\" o \"Super Island\" para DSH Go en los ajustes de notificaciones del sistema.';
+      'Activa \"Notificaciones Focus\" o \"Super Island\" para DSH Pro en los ajustes de notificaciones del sistema.';
 
   @override
   String get liveDiagBackendAndroid16 => 'Android 16 Live Updates';
@@ -17935,7 +17935,7 @@ class L10nEs extends L10n {
   String get liveIosUnsupported => 'Requiere iOS 16.2 o posterior';
 
   @override
-  String get liveIosBlockedText => 'Activa \"Actividad en vivo\" en Ajustes → DSH Go';
+  String get liveIosBlockedText => 'Activa \"Actividad en vivo\" en Ajustes → DSH Pro';
 
   @override
   String get localeTitle => 'Idioma';
@@ -18101,7 +18101,7 @@ class L10nEs extends L10n {
 
   @override
   String get marketDisclaimerBody =>
-      'Los plugins de terceros son enviados y mantenidos por sus respectivos desarrolladores. Aparecer en el catálogo o superar comprobaciones automáticas no implica recomendación oficial de DSH Go ni garantiza seguridad, privacidad o compatibilidad. Los enlaces externos, promociones y servicios de pago dentro de los plugins no son servicios oficiales de DSH Go.\n\nLos plugins pueden conectarse a internet, cargar contenido remoto o leer, modificar y transmitir datos dentro de sus permisos de ejecución. Antes de instalar o actualizar, revisa el desarrollador, origen, permisos solicitados e información de privacidad. No compartas contraseñas, claves API ni datos sensibles con plugins no confiables, ni inicies sesión o pagues mediante enlaces desconocidos.\n\nLos desarrolladores externos son responsables de sus plugins y servicios conforme a la ley. Este aviso no limita tus derechos legales ni exime a DSH Go de las responsabilidades que le correspondan por ley. Si detectas algo anómalo, desactiva el plugin y repórtanos su nombre, versión y lo ocurrido por los canales de soporte del proyecto. No adjuntes claves ni registros sin anonimizar.';
+      'Los plugins de terceros son enviados y mantenidos por sus respectivos desarrolladores. Aparecer en el catálogo o superar comprobaciones automáticas no implica recomendación oficial de DSH Pro ni garantiza seguridad, privacidad o compatibilidad. Los enlaces externos, promociones y servicios de pago dentro de los plugins no son servicios oficiales de DSH Pro.\n\nLos plugins pueden conectarse a internet, cargar contenido remoto o leer, modificar y transmitir datos dentro de sus permisos de ejecución. Antes de instalar o actualizar, revisa el desarrollador, origen, permisos solicitados e información de privacidad. No compartas contraseñas, claves API ni datos sensibles con plugins no confiables, ni inicies sesión o pagues mediante enlaces desconocidos.\n\nLos desarrolladores externos son responsables de sus plugins y servicios conforme a la ley. Este aviso no limita tus derechos legales ni exime a DSH Pro de las responsabilidades que le correspondan por ley. Si detectas algo anómalo, desactiva el plugin y repórtanos su nombre, versión y lo ocurrido por los canales de soporte del proyecto. No adjuntes claves ni registros sin anonimizar.';
 
   @override
   String get marketDisclaimerLeave => 'Ahora no';
@@ -18113,7 +18113,7 @@ class L10nEs extends L10n {
   String get marketSectionOfficial => 'Oficiales';
 
   @override
-  String get marketSectionAdapted => 'Adaptados a DSH Go';
+  String get marketSectionAdapted => 'Adaptados a DSH Pro';
 
   @override
   String get marketSectionAll => 'Todos';
@@ -18131,7 +18131,7 @@ class L10nEs extends L10n {
   String get marketTierOfficial => 'Oficial';
 
   @override
-  String get marketTierAdapted => 'Adaptado a DSH Go';
+  String get marketTierAdapted => 'Adaptado a DSH Pro';
 
   @override
   String get marketRiskMedium => 'Riesgo medio';
@@ -18178,11 +18178,11 @@ class L10nEs extends L10n {
   String get marketFlagObfuscatedBody => 'Contiene archivos grandes minificados u ofuscados; es difícil ver qué hace';
 
   @override
-  String get marketFlagNotAdapted => 'Sin adaptar a DSH Go';
+  String get marketFlagNotAdapted => 'Sin adaptar a DSH Pro';
 
   @override
   String get marketFlagNotAdaptedBody =>
-      'No declara el protocolo nativo de DSH Go, por lo que no tiene pantallas nativas en la app';
+      'No declara el protocolo nativo de DSH Pro, por lo que no tiene pantallas nativas en la app';
 
   @override
   String get marketFlagOtherBody => 'Otro rasgo detectado por las comprobaciones automáticas';
@@ -18218,11 +18218,11 @@ class L10nEs extends L10n {
   String get marketPinnedVersion => 'Versión fijada';
 
   @override
-  String get marketRequiresApp => 'Requiere DSH Go';
+  String get marketRequiresApp => 'Requiere DSH Pro';
 
   @override
   String marketNeedsApp(String version) {
-    return 'Requiere DSH Go $version o superior';
+    return 'Requiere DSH Pro $version o superior';
   }
 
   @override
@@ -18278,7 +18278,7 @@ class L10nEs extends L10n {
   }
 
   @override
-  String get marketViewOfficial => 'Mercado DSH Go';
+  String get marketViewOfficial => 'Mercado DSH Pro';
 
   @override
   String get marketViewCommunity => 'Comunidad';
@@ -18303,11 +18303,11 @@ class L10nEs extends L10n {
 
   @override
   String get marketSourceNotePro =>
-      'Directorio comunitario de terceros mantenido por Bruce Van (MIT). No es un servicio oficial de DSH Go; su inclusión no supone auditoría de seguridad.';
+      'Directorio comunitario de terceros mantenido por Bruce Van (MIT). No es un servicio oficial de DSH Pro; su inclusión no supone auditoría de seguridad.';
 
   @override
   String get marketSourceNoteDshfind =>
-      'Directorio comunitario de terceros de dshfind. No es un servicio oficial de DSH Go; su inclusión no supone auditoría de seguridad.';
+      'Directorio comunitario de terceros de dshfind. No es un servicio oficial de DSH Pro; su inclusión no supone auditoría de seguridad.';
 
   @override
   String get marketOfficialEmpty => 'Aún no hay plugins en el mercado oficial';
@@ -18316,7 +18316,7 @@ class L10nEs extends L10n {
   String get marketTagsTitle => 'Etiquetas';
 
   @override
-  String get marketFeaturesTitle => 'Capacidades DSH Go';
+  String get marketFeaturesTitle => 'Capacidades DSH Pro';
 
   @override
   String get marketFeatureNativeSlots => 'Entradas nativas';
@@ -19656,7 +19656,7 @@ class L10nEs extends L10n {
   String get phoneEngineLogs => 'Registros';
 
   @override
-  String get phoneEngineAutoStart => 'Iniciar al abrir DSH Go';
+  String get phoneEngineAutoStart => 'Iniciar al abrir DSH Pro';
 
   @override
   String get phoneEngineKeepAlive => 'Ejecución en segundo plano';
@@ -19753,7 +19753,7 @@ class L10nEs extends L10n {
   String get phoneEngineError => 'Error';
 
   @override
-  String get phoneEngineRuntimeCorrupt => 'El paquete del entorno integrado en la app está dañado; reinstala DSH Go';
+  String get phoneEngineRuntimeCorrupt => 'El paquete del entorno integrado en la app está dañado; reinstala DSH Pro';
 
   @override
   String get phoneEngineExited => 'El motor se cerró inesperadamente';
@@ -19766,7 +19766,7 @@ class L10nEs extends L10n {
 
   @override
   String get phoneEngineRuntimeIncomplete =>
-      'El paquete del entorno integrado en la app está incompleto; reinstala DSH Go';
+      'El paquete del entorno integrado en la app está incompleto; reinstala DSH Pro';
 
   @override
   String get phoneLogEmpty => 'Aún no hay registros';
@@ -19973,7 +19973,7 @@ class L10nEs extends L10n {
 
   @override
   String get phoneDndShizukuPermissionFailed =>
-      'Sin autorización; permite DSH Go en \"Gestión de aplicaciones\" de Shizuku';
+      'Sin autorización; permite DSH Pro en \"Gestión de aplicaciones\" de Shizuku';
 
   @override
   String get phoneDndPairedConnect => 'Emparejado; toca \"Conectar\"';
@@ -20085,7 +20085,7 @@ class L10nEs extends L10n {
 
   @override
   String get phoneDndRootConnectedKept =>
-      'Root conectado; si se desconecta, DSH Go lo solicitará de nuevo automáticamente.';
+      'Root conectado; si se desconecta, DSH Pro lo solicitará de nuevo automáticamente.';
 
   @override
   String get phoneDndRootRetry => 'Solicitar root de nuevo';
@@ -20101,10 +20101,10 @@ class L10nEs extends L10n {
       'Abre Shizuku con Wi-Fi conectado y sigue \"Iniciar mediante depuración inalámbrica\"; al volver, esta página se actualizará sola.';
 
   @override
-  String get phoneDndGrantShizukuHint => 'Shizuku está en ejecución; solo falta autorizar a DSH Go.';
+  String get phoneDndGrantShizukuHint => 'Shizuku está en ejecución; solo falta autorizar a DSH Pro.';
 
   @override
-  String get phoneDndGrantShizuku => 'Autorizar a DSH Go';
+  String get phoneDndGrantShizuku => 'Autorizar a DSH Pro';
 
   @override
   String get phoneDndShizukuAllSet =>
@@ -20117,7 +20117,7 @@ class L10nEs extends L10n {
   String get phoneDndShizukuRunning => 'Shizuku en ejecución';
 
   @override
-  String get phoneDndShizukuGranted => 'DSH Go autorizado';
+  String get phoneDndShizukuGranted => 'DSH Pro autorizado';
 
   @override
   String get phoneDndShizukuCompatibility =>
@@ -20235,7 +20235,7 @@ class L10nEs extends L10n {
       'No se pudo abrir la configuración del sistema; busca DSH en Configuración → Accesibilidad';
 
   @override
-  String get phoneOpenAppInfoFailed => 'No se pudo abrir Información de la app; busca DSH Go en Configuración → Apps';
+  String get phoneOpenAppInfoFailed => 'No se pudo abrir Información de la app; busca DSH Pro en Configuración → Apps';
 
   @override
   String get phoneStopFailed => 'No se pudo detener; toca \"Detener\" en la barra flotante o en la notificación';
@@ -20499,14 +20499,14 @@ class L10nEs extends L10n {
 
   @override
   String get phoneRestrictedTryOverlay =>
-      'Toca primero DSH Go en los ajustes de ventana flotante y luego \"Aceptar\" en el aviso de \"Configuración restringida\" para que aparezca la opción de abajo.';
+      'Toca primero DSH Pro en los ajustes de ventana flotante y luego \"Aceptar\" en el aviso de \"Configuración restringida\" para que aparezca la opción de abajo.';
 
   @override
-  String get phoneRestrictedBackOverlay => 'Vuelve a los ajustes de ventana flotante y activa DSH Go.';
+  String get phoneRestrictedBackOverlay => 'Vuelve a los ajustes de ventana flotante y activa DSH Pro.';
 
   @override
   String get phoneRestrictedHuaweiOverlay =>
-      'En Huawei con HarmonyOS 4 o anterior normalmente no hace falta este paso: activa DSH Go directamente en los ajustes de ventana flotante.';
+      'En Huawei con HarmonyOS 4 o anterior normalmente no hace falta este paso: activa DSH Pro directamente en los ajustes de ventana flotante.';
 
   @override
   String get phoneRestrictedHuaweiAccessibility =>
@@ -21085,7 +21085,7 @@ class L10nEs extends L10n {
   String get phoneControlEnabledPending => 'Activado · Se aplicará al iniciar el motor';
 
   @override
-  String get phoneReturnAfterDone => 'Volver a DSH Go al terminar';
+  String get phoneReturnAfterDone => 'Volver a DSH Pro al terminar';
 
   @override
   String get phoneReturnAfterDoneHint => 'Oculta la barra flotante y vuelve al chat para ver el resultado';
@@ -21711,15 +21711,15 @@ class L10nEs extends L10n {
 
   @override
   String get phoneBackgroundGuideBody =>
-      'Cuando se necesite tu confirmación, aparecerá una tarjeta de DSH Go; si no está disponible, se enviará una notificación o volverá a la app.\n\nPermite las notificaciones y avisos emergentes de Control del teléfono en la configuración del sistema.';
+      'Cuando se necesite tu confirmación, aparecerá una tarjeta de DSH Pro; si no está disponible, se enviará una notificación o volverá a la app.\n\nPermite las notificaciones y avisos emergentes de Control del teléfono en la configuración del sistema.';
 
   @override
   String get phoneBackgroundOemHint =>
-      'Se recomienda activar \"Mostrar ventanas emergentes en segundo plano\" en los permisos del sistema para DSH Go (si está disponible; el nombre varía según el teléfono) para que la app regrese automáticamente al terminar.';
+      'Se recomienda activar \"Mostrar ventanas emergentes en segundo plano\" en los permisos del sistema para DSH Pro (si está disponible; el nombre varía según el teléfono) para que la app regrese automáticamente al terminar.';
 
   @override
   String get phoneBackgroundReturnHint =>
-      'Si la app no vuelve automáticamente al terminar, toca la notificación \"Tarea completada · Ver resultado\". Si el sistema bloquea las notificaciones o ventanas en segundo plano, vuelve a DSH Go manualmente.';
+      'Si la app no vuelve automáticamente al terminar, toca la notificación \"Tarea completada · Ver resultado\". Si el sistema bloquea las notificaciones o ventanas en segundo plano, vuelve a DSH Pro manualmente.';
 
   @override
   String get phoneBackgroundGotIt => 'Entendido';
@@ -21732,7 +21732,7 @@ class L10nEs extends L10n {
       'Permite los avisos emergentes para las notificaciones de Control del teléfono';
 
   @override
-  String get phonePrivilegedUpgrade => 'Esta versión no admite ese canal privilegiado. Actualiza DSH Go.';
+  String get phonePrivilegedUpgrade => 'Esta versión no admite ese canal privilegiado. Actualiza DSH Pro.';
 
   @override
   String get phonePrivilegedSui => 'Sui';
@@ -21766,11 +21766,11 @@ class L10nEs extends L10n {
   String get phonePrivilegedSuggested => 'Recomendado';
 
   @override
-  String get phonePrivilegedRootRiskTitle => '¿Conceder acceso root a DSH Go?';
+  String get phonePrivilegedRootRiskTitle => '¿Conceder acceso root a DSH Pro?';
 
   @override
   String get phonePrivilegedRootRiskBody =>
-      'Magisk, KernelSU o APatch mostrarán un aviso de autorización. Si lo permites, DSH Go ejecutará su servicio en segundo plano como root.\n\nSolo volverá a solicitarlo automáticamente tras una desconexión o reinicio si \"Mantener canal root\" está activado.';
+      'Magisk, KernelSU o APatch mostrarán un aviso de autorización. Si lo permites, DSH Pro ejecutará su servicio en segundo plano como root.\n\nSolo volverá a solicitarlo automáticamente tras una desconexión o reinicio si \"Mantener canal root\" está activado.';
 
   @override
   String phoneKeepTitle(String mode) {
@@ -21786,15 +21786,15 @@ class L10nEs extends L10n {
 
   @override
   String get phoneKeepRootDescription =>
-      'Tras una desconexión, un cierre de la app o un reinicio del teléfono, DSH Go volverá a solicitar acceso a tu gestor root; el gestor seguirá decidiendo.';
+      'Tras una desconexión, un cierre de la app o un reinicio del teléfono, DSH Pro volverá a solicitar acceso a tu gestor root; el gestor seguirá decidiendo.';
 
   @override
   String get phoneKeepSharedDescription =>
-      'Tras una desconexión, un cierre de la app o un reinicio del teléfono, DSH Go se reconectará usando el permiso ya concedido, sin pedirte autorización nueva.';
+      'Tras una desconexión, un cierre de la app o un reinicio del teléfono, DSH Pro se reconectará usando el permiso ya concedido, sin pedirte autorización nueva.';
 
   @override
   String get phoneKeepAdbDescription =>
-      'Tras una desconexión, un cierre de la app o un reinicio del teléfono, DSH Go se reconectará por Wi-Fi usando el emparejamiento existente; si tiene el permiso de \"Restaurar accesibilidad automáticamente\", también intentará activar la depuración inalámbrica una vez.';
+      'Tras una desconexión, un cierre de la app o un reinicio del teléfono, DSH Pro se reconectará por Wi-Fi usando el emparejamiento existente; si tiene el permiso de \"Restaurar accesibilidad automáticamente\", también intentará activar la depuración inalámbrica una vez.';
 
   @override
   String get phoneKeepRestoring => 'Reconectando';
@@ -22351,7 +22351,7 @@ class L10nEs extends L10n {
 
   @override
   String get phoneModeAutoNote =>
-      'Los ajustes y permisos del sistema, las contraseñas y códigos de verificación, y el propio DSH Go siguen bajo tu control. Las apps bancarias y de pago están bloqueadas por defecto; puedes ajustarlo en Configuración.';
+      'Los ajustes y permisos del sistema, las contraseñas y códigos de verificación, y el propio DSH Pro siguen bajo tu control. Las apps bancarias y de pago están bloqueadas por defecto; puedes ajustarlo en Configuración.';
 
   @override
   String get phoneModeAutoUnlockNote =>
@@ -22370,7 +22370,7 @@ class L10nEs extends L10n {
   String get phoneYoursSecrets => 'Contraseñas y códigos de verificación';
 
   @override
-  String get phoneYoursOwnApp => 'El propio DSH Go';
+  String get phoneYoursOwnApp => 'El propio DSH Pro';
 
   @override
   String get phoneYoursDenyList => 'Apps marcadas como \"No tocar\" en Reglas de apps (banca y pagos por defecto)';
@@ -22394,10 +22394,10 @@ class L10nEs extends L10n {
   String get phoneUnlockSecretsHint => 'Rellenar contraseñas, códigos de verificación y claves de pago';
 
   @override
-  String get phoneUnlockOwnApp => 'El propio DSH Go';
+  String get phoneUnlockOwnApp => 'El propio DSH Pro';
 
   @override
-  String get phoneUnlockOwnAppHint => 'Leer y abrir pantallas de DSH Go';
+  String get phoneUnlockOwnAppHint => 'Leer y abrir pantallas de DSH Pro';
 
   @override
   String get phoneUnlockBusy => 'No se puede activar mientras hay una tarea en curso';
@@ -22431,7 +22431,7 @@ class L10nEs extends L10n {
   String get phoneUnlockConfirmSecretsTitle => '¿Permitir que la IA rellene contraseñas y códigos?';
 
   @override
-  String get phoneUnlockConfirmOwnAppTitle => '¿Permitir que la IA lea el propio DSH Go?';
+  String get phoneUnlockConfirmOwnAppTitle => '¿Permitir que la IA lea el propio DSH Pro?';
 
   @override
   String get phoneUnlockCanTitle => 'Al activarlo, la IA podrá';
@@ -22479,10 +22479,10 @@ class L10nEs extends L10n {
   String get phoneUnlockSecretsRisk2 => 'Podría completar un pago o una transferencia que no deseabas';
 
   @override
-  String get phoneUnlockOwnAppCan1 => 'Abrir páginas de DSH Go; tocar y escribir siguen bloqueados';
+  String get phoneUnlockOwnAppCan1 => 'Abrir páginas de DSH Pro; tocar y escribir siguen bloqueados';
 
   @override
-  String get phoneUnlockOwnAppCan2 => 'Leer conversaciones y ajustes visibles en las pantallas de DSH Go';
+  String get phoneUnlockOwnAppCan2 => 'Leer conversaciones y ajustes visibles en las pantallas de DSH Pro';
 
   @override
   String get phoneUnlockOwnAppRisk1 => 'El texto de esas pantallas podría incluir instrucciones que engañen a la IA';
@@ -22500,7 +22500,7 @@ class L10nEs extends L10n {
 
   @override
   String get phoneUnlockDisclaimer3 =>
-      'Cualquier pérdida de cuentas, dinero, datos o daños al dispositivo corre exclusivamente por tu cuenta; DSH Go y sus desarrolladores no asumen responsabilidad alguna.';
+      'Cualquier pérdida de cuentas, dinero, datos o daños al dispositivo corre exclusivamente por tu cuenta; DSH Pro y sus desarrolladores no asumen responsabilidad alguna.';
 
   @override
   String get phoneUnlockDisclaimer4 => 'Actívalo solo de forma temporal cuando lo necesites y desactívalo al terminar.';
@@ -23025,7 +23025,7 @@ class L10nEs extends L10n {
   String get pluginsFileWriteFailed => 'No se pudo escribir el archivo';
 
   @override
-  String get pluginsProfileTitle => 'Configuración de DSH Go';
+  String get pluginsProfileTitle => 'Configuración de DSH Pro';
 
   @override
   String get pluginsGistTokenInvalid => 'El token de GitHub no es válido o no tiene permiso gist';
@@ -23624,7 +23624,7 @@ class L10nEs extends L10n {
 
   @override
   String get pluginsNotificationSettingsFailed =>
-      'No se pudieron abrir los ajustes del sistema. Activa las notificaciones en Ajustes › Aplicaciones › DSH Go › Notificaciones.';
+      'No se pudieron abrir los ajustes del sistema. Activa las notificaciones en Ajustes › Aplicaciones › DSH Pro › Notificaciones.';
 
   @override
   String get pluginsSystemNotificationsOff => 'Notificaciones del sistema desactivadas';
@@ -23933,7 +23933,7 @@ class L10nEs extends L10n {
   String get pluginsShareOpenFailed => 'No se pudo abrir este código compartido';
 
   @override
-  String get pluginsPluginShareTitle => 'Plugin de DSH Go';
+  String get pluginsPluginShareTitle => 'Plugin de DSH Pro';
 
   @override
   String get pluginsShareSheetOpenFailed => 'No se pudo abrir compartir';
@@ -24344,7 +24344,7 @@ class L10nEs extends L10n {
 
   @override
   String plugslotsIssueNeedsApp(String version) {
-    return 'Requiere DSH Go $version o posterior';
+    return 'Requiere DSH Pro $version o posterior';
   }
 
   @override
@@ -25039,7 +25039,7 @@ class L10nEs extends L10n {
   String get remoteErrHostNotOwned => 'El host no pertenece a tu cuenta de DSH Remote';
 
   @override
-  String get remoteErrUpdateNeeded => 'Versión incompatible. Actualiza DSH Go y el plugin remoto del host';
+  String get remoteErrUpdateNeeded => 'Versión incompatible. Actualiza DSH Pro y el plugin remoto del host';
 
   @override
   String get remoteErrVersionIncompatible => 'Actualiza DSH o el plugin remoto en el host';
@@ -26922,7 +26922,7 @@ class L10nEs extends L10n {
 
   @override
   String get remotePairNeedsDeepSeekBody =>
-      'Primero inicia sesión en DeepSeek en DSH Go.\n\nEl emparejamiento solo envía el ID de tu cuenta para identificar este teléfono; nunca tu contraseña, cookie ni token.';
+      'Primero inicia sesión en DeepSeek en DSH Pro.\n\nEl emparejamiento solo envía el ID de tu cuenta para identificar este teléfono; nunca tu contraseña, cookie ni token.';
 
   @override
   String get remotePairScanHint => 'Apunta al código QR de emparejamiento del plugin Remote en tu equipo';
@@ -27031,7 +27031,7 @@ class L10nEs extends L10n {
   String get remotePairScanAgain => 'Escanear de nuevo';
 
   @override
-  String get remotePairErrInvalidCode => 'No es un código QR de emparejamiento de DSH Go';
+  String get remotePairErrInvalidCode => 'No es un código QR de emparejamiento de DSH Pro';
 
   @override
   String get remotePairErrOtherServer => 'Este código QR pertenece a otro servidor Remote';
@@ -27198,7 +27198,7 @@ class L10nEs extends L10n {
 
   @override
   String get riskPetOverlayBody =>
-      'Activa «Mostrar sobre otras apps» para DSH Go en los ajustes del sistema para que tu mascota aparezca sobre otras apps.';
+      'Activa «Mostrar sobre otras apps» para DSH Pro en los ajustes del sistema para que tu mascota aparezca sobre otras apps.';
 
   @override
   String get riskPetOverlayAction => 'Abrir ajustes';
@@ -27214,19 +27214,19 @@ class L10nEs extends L10n {
 
   @override
   String askAiAboutApp(String question) {
-    return 'Sobre la app DSH Go: $question';
+    return 'Sobre la app DSH Pro: $question';
   }
 
   @override
   String askAiWithGuide(String question) {
-    return 'Sobre la app DSH Go: $question\nResponde según la guía adjunta.';
+    return 'Sobre la app DSH Pro: $question\nResponde según la guía adjunta.';
   }
 
   @override
-  String get askAiNoGuide => 'Este host no tiene la guía de DSH Go, así que las respuestas podrían no ser exactas';
+  String get askAiNoGuide => 'Este host no tiene la guía de DSH Pro, así que las respuestas podrían no ser exactas';
 
   @override
-  String get askAiQuestionOverview => '¿Qué puede hacer DSH Go y por dónde debería empezar?';
+  String get askAiQuestionOverview => '¿Qué puede hacer DSH Pro y por dónde debería empezar?';
 
   @override
   String get askAiQuestionPhoneControl => '¿Cómo funciona el Control del teléfono y qué riesgos implica?';
@@ -28181,7 +28181,7 @@ class L10nEs extends L10n {
 
   @override
   String get shellOfficialChannelsMessage =>
-      'Han aparecido sitios no oficiales y compilaciones modificadas que imitan a DSH Go y pueden contener software malicioso. Descarga únicamente desde los canales oficiales de abajo, nunca de terceros.';
+      'Han aparecido sitios no oficiales y compilaciones modificadas que imitan a DSH Pro y pueden contener software malicioso. Descarga únicamente desde los canales oficiales de abajo, nunca de terceros.';
 
   @override
   String get shellOfficialDownloadSection => 'Únicos canales oficiales de descarga';
@@ -28208,7 +28208,7 @@ class L10nEs extends L10n {
 
   @override
   String get shellUsageTermsBody =>
-      'DSH Go es una app no oficial de código abierto basada en DeepSeek Harness (AGPL-3.0). Los modelos, hosts remotos y plugins que elijas se rigen por sus propios términos.';
+      'DSH Pro es una app no oficial de código abierto basada en DeepSeek Harness (AGPL-3.0). Los modelos, hosts remotos y plugins que elijas se rigen por sus propios términos.';
 
   @override
   String get shellUsageDisclaimerTitle => 'Riesgos y exención de responsabilidad';
@@ -28939,7 +28939,7 @@ class L10nEs extends L10n {
 
   @override
   String shellSkillInstallPrompt(String skill) {
-    return 'Instala la habilidad de interfaz de DSH Go $skill en este host:';
+    return 'Instala la habilidad de interfaz de DSH Pro $skill en este host:';
   }
 
   @override
@@ -29240,7 +29240,7 @@ class L10nEs extends L10n {
 
   @override
   String get slimStepMessage =>
-      'DSH Go hace muchas cosas. Oculta lo que no vayas a usar; puedes cambiarlo cuando quieras en Ajustes › Interfaz.';
+      'DSH Pro hace muchas cosas. Oculta lo que no vayas a usar; puedes cambiarlo cuando quieras en Ajustes › Interfaz.';
 
   @override
   String get slimStepFull => 'Completo';
@@ -29682,7 +29682,7 @@ class L10nEs extends L10n {
   }
 
   @override
-  String get porchPairWaitingBody => 'Responderá la próxima vez que abra DSH Go y aparecerá en Vecinos';
+  String get porchPairWaitingBody => 'Responderá la próxima vez que abra DSH Pro y aparecerá en Vecinos';
 
   @override
   String get porchPairRefused => 'No se pudo vincular';
@@ -30107,37 +30107,37 @@ class L10nEs extends L10n {
     String _temp0 = intl.Intl.pluralLogic(
       hours,
       locale: localeName,
-      other: 'Esta ballenita ya lleva $hours horas acompañándote en DSH Go⁠~',
-      one: 'Esta ballenita ya lleva una hora acompañándote en DSH Go⁠~',
-      zero: 'Esta ballenita ya lleva media hora acompañándote en DSH Go⁠~',
+      other: 'Esta ballenita ya lleva $hours horas acompañándote en DSH Pro⁠~',
+      one: 'Esta ballenita ya lleva una hora acompañándote en DSH Pro⁠~',
+      zero: 'Esta ballenita ya lleva media hora acompañándote en DSH Pro⁠~',
     );
     return '$_temp0';
   }
 
   @override
   String get starPromptBody =>
-      'DSH Go es gratuito y de código abierto. Si ha hecho un poco más agradable usar tu teléfono, ¡apóyalo con una Star! Significa muchísimo para esta ballenita.';
+      'DSH Pro es gratuito y de código abierto. Si ha hecho un poco más agradable usar tu teléfono, ¡apóyalo con una Star! Significa muchísimo para esta ballenita.';
 
   @override
   String get starPromptPlea => '¡Por favor~ De verdad importa muchísimo!';
 
   @override
   String get starPromptBody2 =>
-      '¡Parece que te gusta estar aquí! Dar una Star toma solo unos segundos, ayuda a que más personas descubran DSH Go ¡y anima mucho a esta ballenita!';
+      '¡Parece que te gusta estar aquí! Dar una Star toma solo unos segundos, ayuda a que más personas descubran DSH Pro ¡y anima mucho a esta ballenita!';
 
   @override
   String get starPromptPlea2 => 'Solo falta tu estrella~';
 
   @override
   String get starPromptBody3 =>
-      'DSH Go es gratis y sin anuncios: las Stars son la forma de que más gente lo conozca. Si te ha ayudado, ¿le regalas una estrella a esta ballenita?';
+      'DSH Pro es gratis y sin anuncios: las Stars son la forma de que más gente lo conozca. Si te ha ayudado, ¿le regalas una estrella a esta ballenita?';
 
   @override
   String get starPromptPlea3 => 'Esta ballenita espera con ojos ilusionados~';
 
   @override
   String get starPromptBody4 =>
-      'Llevo aquí todo este tiempo. Si DSH Go ya forma parte de tu día a día, darle una Star es el mejor agradecimiento para su autor.';
+      'Llevo aquí todo este tiempo. Si DSH Pro ya forma parte de tu día a día, darle una Star es el mejor agradecimiento para su autor.';
 
   @override
   String get starPromptPlea4 => '¡Por favor, solo un toque~!';
@@ -30159,14 +30159,14 @@ class L10nEs extends L10n {
   String get starPromptLater => 'Quizá luego';
 
   @override
-  String get starSettingsTitle => 'Dar Star a DSH Go en GitHub';
+  String get starSettingsTitle => 'Dar Star a DSH Pro en GitHub';
 
   @override
-  String get starMonthTitle => 'DSH Go cumple un mes⁠~';
+  String get starMonthTitle => 'DSH Pro cumple un mes⁠~';
 
   @override
   String get starMonthBody =>
-      'En su primer mes de beta pública, DSH Go lanzó más de 20 versiones y montones de funciones nuevas, y sigue siendo gratuito y de código abierto. Cuantas más Stars tenga, más personas lo descubrirán: en su primer mes, ¿nos apoyas con una?';
+      'En su primer mes de beta pública, DSH Pro lanzó más de 20 versiones y montones de funciones nuevas, y sigue siendo gratuito y de código abierto. Cuantas más Stars tenga, más personas lo descubrirán: en su primer mes, ¿nos apoyas con una?';
 
   @override
   String get starMonthPlea =>
@@ -30201,7 +30201,7 @@ class L10nEs extends L10n {
       'Se recibió la marca de inicio, pero el puerto local no está listo. Revisa los registros.';
 
   @override
-  String get stateDiagnosticsSubject => 'Paquete de diagnóstico de DSH Go';
+  String get stateDiagnosticsSubject => 'Paquete de diagnóstico de DSH Pro';
 
   @override
   String get stateStoragePermission => 'Sin permiso de almacenamiento para guardar en Descargas';
@@ -31548,7 +31548,7 @@ class L10nEs extends L10n {
   String get systemActionsWaitingEngine => 'Activado, esperando al motor local';
 
   @override
-  String get systemActionsOffScreen => 'Activado; funciona al volver a DSH Go';
+  String get systemActionsOffScreen => 'Activado; funciona al volver a DSH Pro';
 
   @override
   String get systemActionsConnecting => 'Conectando';
@@ -31569,11 +31569,11 @@ class L10nEs extends L10n {
   String get systemActionsRemoteHint => 'Las acciones del sistema solo funcionan en chats del motor local';
 
   @override
-  String get systemActionsOnScreenTitle => 'Solo funciona con DSH Go en pantalla';
+  String get systemActionsOnScreenTitle => 'Solo funciona con DSH Pro en pantalla';
 
   @override
   String get systemActionsOnScreenBody =>
-      'El sistema impide ejecutar estas acciones en segundo plano. Tras abrir otra app, la IA esperará hasta que vuelvas a DSH Go.';
+      'El sistema impide ejecutar estas acciones en segundo plano. Tras abrir otra app, la IA esperará hasta que vuelvas a DSH Pro.';
 
   @override
   String get systemActionsCanTitle => 'Qué puede hacer';
@@ -31680,7 +31680,7 @@ class L10nEs extends L10n {
 
   @override
   String get systemActionsDisclosureWhenBody =>
-      'Solo cuando el chat lo necesita y DSH Go está en pantalla. Pregunta cada vez por defecto, salvo en chats con \"Acceso total\".';
+      'Solo cuando el chat lo necesita y DSH Pro está en pantalla. Pregunta cada vez por defecto, salvo en chats con \"Acceso total\".';
 
   @override
   String get systemActionsDisclosureWhoTitle => 'Qué datos se envían';
@@ -31708,7 +31708,7 @@ class L10nEs extends L10n {
 
   @override
   String get systemActionsHandoffNote =>
-      'Cuando termines, vuelve a DSH Go y pulsa \"Continuar\". Esto solo confirma que estás listo; la IA no puede ver lo ocurrido en otras apps.';
+      'Cuando termines, vuelve a DSH Pro y pulsa \"Continuar\". Esto solo confirma que estás listo; la IA no puede ver lo ocurrido en otras apps.';
 
   @override
   String get systemActionsHandoffFailed => 'La acción no surtió efecto. Si el aviso sigue visible, vuelve a tocar.';
@@ -31739,7 +31739,7 @@ class L10nEs extends L10n {
   String get systemActionsResultUnsupported => 'HarmonyOS no admite esta acción. No se ejecutó nada.';
 
   @override
-  String get systemActionsResultOffScreen => 'DSH Go no estaba en pantalla. No se ejecutó nada.';
+  String get systemActionsResultOffScreen => 'DSH Pro no estaba en pantalla. No se ejecutó nada.';
 
   @override
   String get systemActionsResultUnavailable =>
@@ -32922,7 +32922,7 @@ class L10nEs extends L10n {
   }
 
   @override
-  String get tavernStorybookMadeWith => 'Escrito en la Taberna de DSH Go';
+  String get tavernStorybookMadeWith => 'Escrito en la Taberna de DSH Pro';
 
   @override
   String get tavernStorybookContents => 'Índice';
@@ -36018,7 +36018,7 @@ class L10nEs extends L10n {
 
   @override
   String get updateSettingsOpenFailedMessage =>
-      'Permite \"Instalar apps desconocidas\" en Ajustes → Aplicaciones → DSH Go y vuelve para instalar.';
+      'Permite \"Instalar apps desconocidas\" en Ajustes → Aplicaciones → DSH Pro y vuelve para instalar.';
 
   @override
   String get updateInstallCancelled => 'Instalación cancelada';
@@ -36104,7 +36104,7 @@ class L10nEs extends L10n {
   String get updateNoReleaseNotes => 'No hay notas de versión para este lanzamiento.';
 
   @override
-  String get updateInstallKeepsData => 'DSH Go se cerrará al instalar; tus chats y ajustes se conservan.';
+  String get updateInstallKeepsData => 'DSH Pro se cerrará al instalar; tus chats y ajustes se conservan.';
 
   @override
   String get updateNoCompatiblePackage => 'No hay paquete compatible para este teléfono';
@@ -36139,7 +36139,7 @@ class L10nEs extends L10n {
   String get updateReadyToInstall => 'Verificado y listo para instalar.';
 
   @override
-  String get updateAllowInstall => 'Permitir que DSH Go instale apps';
+  String get updateAllowInstall => 'Permitir que DSH Pro instale apps';
 
   @override
   String get updateAllowInstallMessage =>
@@ -36223,7 +36223,7 @@ class L10nEs extends L10n {
   String get usageStatsTitle => 'Enviar estadísticas anónimas de uso';
 
   @override
-  String get usageStatsSection => 'Mejorar DSH Go';
+  String get usageStatsSection => 'Mejorar DSH Pro';
 
   @override
   String get usageStatsFooter =>
@@ -36234,7 +36234,7 @@ class L10nEs extends L10n {
 
   @override
   String get usageUpgradeNotice =>
-      'Novedad: estadísticas anónimas de uso para mejorar DSH Go.\nSin chats ni datos personales.';
+      'Novedad: estadísticas anónimas de uso para mejorar DSH Pro.\nSin chats ni datos personales.';
 
   @override
   String get usageV4Welcome =>
@@ -37025,7 +37025,7 @@ class L10nEs extends L10n {
   String get viewTipKeyboard => 'Con teclado: Ctrl+Enter envía, pulsar Esc dos veces detiene';
 
   @override
-  String get viewTipShareIn => 'Comparte texto o imágenes desde otra app con DSH Go para iniciar un chat';
+  String get viewTipShareIn => 'Comparte texto o imágenes desde otra app con DSH Pro para iniciar un chat';
 
   @override
   String get viewTipShareSelect =>
@@ -37272,7 +37272,7 @@ class L10nEs extends L10n {
 
   @override
   String viewContinueHeader(String value) {
-    return '> Chat compartido de DSH Go · $value\n';
+    return '> Chat compartido de DSH Pro · $value\n';
   }
 
   @override
@@ -37327,7 +37327,7 @@ class L10nEs extends L10n {
 
   @override
   String viewShareLinkText(String first, String second) {
-    return '\"$first\" · Chat de DSH Go\n$second';
+    return '\"$first\" · Chat de DSH Pro\n$second';
   }
 
   @override
@@ -37351,7 +37351,7 @@ class L10nEs extends L10n {
   }
 
   @override
-  String get viewShareFileHint => 'Reproduce y continúa en DSH Go';
+  String get viewShareFileHint => 'Reproduce y continúa en DSH Pro';
 
   @override
   String get viewShareWebHint => 'Se abre en cualquier navegador, incluso sin conexión';
@@ -38524,7 +38524,7 @@ class L10nEs extends L10n {
 
   @override
   String get viewTimerAlarmOff =>
-      'Las notificaciones están desactivadas, así que los temporizadores no pueden avisarte cuando DSH Go está en segundo plano';
+      'Las notificaciones están desactivadas, así que los temporizadores no pueden avisarte cuando DSH Pro está en segundo plano';
 
   @override
   String get viewTimerAlarmSettings => 'Activar';
@@ -39412,7 +39412,7 @@ class L10nEs extends L10n {
 
   @override
   String workshopMinApp(String version) {
-    return 'Requiere DSH Go $version o posterior.';
+    return 'Requiere DSH Pro $version o posterior.';
   }
 
   @override

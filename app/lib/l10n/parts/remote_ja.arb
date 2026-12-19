@@ -41,7 +41,7 @@
   "remoteErrConnectionReplaced": "リモート接続が別の接続に置き換わりました",
   "remoteErrHostRejected": "ホストにより接続が拒否されました",
   "remoteErrHostNotOwned": "このホストはあなたの DSH Remote アカウントに紐付いていません",
-  "remoteErrUpdateNeeded": "バージョンが一致しません。DSH Go とホストの Remote プラグインを更新してください",
+  "remoteErrUpdateNeeded": "バージョンが一致しません。DSH Pro とホストの Remote プラグインを更新してください",
   "remoteErrVersionIncompatible": "ホスト上の DSH または Remote プラグインの更新が必要です",
   "remoteErrSignInTimeout": "ログインがタイムアウトしました",
   "remoteSignInCancelled": "ログインをキャンセルしました",

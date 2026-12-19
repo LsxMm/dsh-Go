@@ -41,7 +41,7 @@
   "workshopAbout": "Acerca de",
   "workshopNoDescription": "El autor no escribió descripción.",
   "workshopSource": "Origen",
-  "workshopMinApp": "Requiere DSH Go {version} o posterior.",
+  "workshopMinApp": "Requiere DSH Pro {version} o posterior.",
   "workshopInstalledVersion": "Instalado {version}",
   "workshopUpdateTo": "Actualizar a {version}",
   "workshopInstalledWithdrawn": "La versión instalada fue retirada. Aún funciona; actualiza si hay una nueva versión o considera desinstalarla.",

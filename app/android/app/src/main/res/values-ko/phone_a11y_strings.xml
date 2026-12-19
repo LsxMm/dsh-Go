@@ -13,7 +13,7 @@
     <string name="overlay_hold_hint">일시정지 버튼이나 아이콘을 1초간 길게 누르면 바로 중지됩니다</string>
     <string name="overlay_thought">DSH의 생각</string>
     <string name="overlay_stop_description">DSH 동작 중지</string>
-    <string name="overlay_back_description">DSH Go로 돌아가기</string>
+    <string name="overlay_back_description">DSH Pro로 돌아가기</string>
     <string name="overlay_stop_row">중지</string>
     <string name="overlay_step">%1$d단계</string>
     <string name="overlay_dsh_working">DSH 작업 중</string>
@@ -30,7 +30,7 @@
     <string name="overlay_unlocks_review">확인</string>
     <string name="overlay_unlock_system">시스템 설정</string>
     <string name="overlay_unlock_secrets">비밀번호 및 인증 코드</string>
-    <string name="overlay_unlock_own_app">DSH Go 자체</string>
+    <string name="overlay_unlock_own_app">DSH Pro 자체</string>
     <string name="overlay_list_separator">", "</string>
     <string name="overlay_preview_waiting">백그라운드 화면 대기 중…</string>
     <string name="overlay_preview_protected">보호된 화면입니다. 미리보기가 숨겨졌습니다.</string>

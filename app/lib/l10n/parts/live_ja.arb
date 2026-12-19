@@ -32,15 +32,15 @@
   "liveSettingsFooter": "Android 16 Live UpdatesとHyperOSフォーカス通知に対応：Pixel、OPPO／OnePlus／realme ColorOS 16（Fluid Cloud）、Honor MagicOS 10（Magic Capsule）、Xiaomi／Redmi HyperOS 3.1+（Super Island）およびフォーカス通知、Samsung One UI 8+（Now Bar）、グローバル版vivo OriginOS 6をサポートしています。",
   "liveUnsupported": "このシステムではライブアクティビティに対応していません",
   "liveBlockedTitle": "ライブアクティビティの権限がオフです",
-  "liveBlockedText": "システム設定でDSH Goの「ライブアクティビティ」をオンにしてください（機種によっては「ライブアラート」などの名称です）。",
-  "liveBlockedTextXiaomi": "システム設定でDSH Goの「ライブアクティビティ」または「フォーカス通知」（Super Island）をオンにしてください。",
-  "liveBlockedTextOppo": "システム設定でDSH Goの「Fluid Cloud」（ライブアラート）をオンにしてください。",
-  "liveBlockedTextHonor": "システム設定でDSH Goの「Magic Capsule」（ライブアクティビティ）をオンにしてください。",
-  "liveBlockedTextSamsung": "システム設定でDSH Goの「ライブ通知」（Now Bar）をオンにしてください。",
+  "liveBlockedText": "システム設定でDSH Proの「ライブアクティビティ」をオンにしてください（機種によっては「ライブアラート」などの名称です）。",
+  "liveBlockedTextXiaomi": "システム設定でDSH Proの「ライブアクティビティ」または「フォーカス通知」（Super Island）をオンにしてください。",
+  "liveBlockedTextOppo": "システム設定でDSH Proの「Fluid Cloud」（ライブアラート）をオンにしてください。",
+  "liveBlockedTextHonor": "システム設定でDSH Proの「Magic Capsule」（ライブアクティビティ）をオンにしてください。",
+  "liveBlockedTextSamsung": "システム設定でDSH Proの「ライブ通知」（Now Bar）をオンにしてください。",
   "liveChannelBlockedTitle": "ライブアクティビティ通知チャンネルがオフまたはミュートです",
   "liveChannelBlockedText": "システムの通知設定で「ライブアクティビティ」チャンネルをオンにし、重要度をデフォルト以上に設定してください。",
   "liveFocusBlockedTitle": "HyperOSフォーカス通知がオフです",
-  "liveFocusBlockedText": "システムの通知設定でDSH Goの「フォーカス通知」または「Super Island」の権限をオンにしてください。",
+  "liveFocusBlockedText": "システムの通知設定でDSH Proの「フォーカス通知」または「Super Island」の権限をオンにしてください。",
   "liveDiagBackendAndroid16": "Android 16 Live Updates",
   "liveDiagBackendFocus": "HyperOSフォーカス通知",
   "liveDiagBackendBoth": "Android 16 Live Updates + HyperOSフォーカス通知",
@@ -55,5 +55,5 @@
   "liveIosSubtitle": "作業中や確認待ちの間、Dynamic Islandとロック画面にペット・進捗・経過時間を表示します",
   "liveIosFooter": "iOS 16.2以降が必要です（Dynamic Islandまたはロック画面対応、ロック画面ではタイトル非表示）。iOS 17以降ではカード上からこのターンを直接停止できます。アプリがシステムにより一時停止されると「更新一時停止」と表示されます。",
   "liveIosUnsupported": "iOS 16.2以降が必要です",
-  "liveIosBlockedText": "「設定」→「DSH Go」で「ライブアクティビティ」をオンにしてください"
+  "liveIosBlockedText": "「設定」→「DSH Pro」で「ライブアクティビティ」をオンにしてください"
 }

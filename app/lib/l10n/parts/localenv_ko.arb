@@ -36,7 +36,7 @@
   "engineCapYes": "가능",
   "engineCapNone": "불가",
   "marketInstallRefused": "이 엔진에서는 마켓 플러그인을 설치할 수 없어요",
-  "localEnvChooseUseTitle": "DSH Go를 어떻게 사용하고 싶나요?",
+  "localEnvChooseUseTitle": "DSH Pro를 어떻게 사용하고 싶나요?",
   "localEnvTavernTitle": "캐릭터와 채팅하기",
   "localEnvTavernDetail": "DeepSeek 대화 이어가기도 여기서 · 별도 설치 없음"
 }

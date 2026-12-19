@@ -5,7 +5,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-en-dark.webp">
-    <img src="docs/assets/hero-en-light.webp" alt="DSH Go: DeepSeek Harness, in your pocket" width="100%">
+    <img src="docs/assets/hero-en-light.webp" alt="DSH Pro: DeepSeek Harness, in your pocket" width="100%">
   </picture>
 </p>
 
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/319451"><img src="https://trendshift.io/api/badge/trendshift/repositories/319451/daily" alt="DSH Go: #1 on Trendshift's all-language daily ranking (2026-10-30)" width="250" height="55"></a><br>
+  <a href="https://trendshift.io/repositories/319451"><img src="https://trendshift.io/api/badge/trendshift/repositories/319451/daily" alt="DSH Pro: #1 on Trendshift's all-language daily ranking (2026-10-30)" width="250" height="55"></a><br>
   <sub>#1 on Trendshift's all-language daily ranking · 2026-10-30</sub>
 </p>
 
@@ -45,7 +45,7 @@
 <br>
 
 <a id="download"></a>
-<h3 align="center">Download DSH Go</h3>
+<h3 align="center">Download DSH Pro</h3>
 
 <p align="center">
   <b>Android, iOS, and HarmonyOS are all ready!</b><br>
@@ -173,7 +173,7 @@
 
 ## Features
 
-DSH Go is an unofficial community mobile client built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) for **Android, iOS, and HarmonyOS** (bundling DSH `0.3.0-rc.2`; model requests go to the provider you configure).
+DSH Pro is an unofficial community mobile client built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) for **Android, iOS, and HarmonyOS** (bundling DSH `0.3.0-rc.2`; model requests go to the provider you configure).
 
 - **On-device runtime & remote hosts:** built-in local engine on all three platforms (Ubuntu on Android; optional Linux on iOS and HarmonyOS), plus one-tap switching to computers or servers over SSH or [DSHarness Remote](https://github.com/liguobao/ds-harness-remote) by Li Guobao (liguobao).
 - **Chat, interactive cards & voice:** switch models and custom providers, use voice dictation or live voice calls, steer multi-step runs from the Timeline, render live interactive cards and HTML mini-apps, and toggle between native UI and the web interface.
@@ -198,7 +198,7 @@ On first launch, choose **This phone**, **Remote host**, or **Tavern only**, con
 <summary><b>Is this an official DeepSeek app? Does it cost money?</b></summary>
 <br>
 
-No. DSH Go is a free, open-source community client built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). The app itself is free; model requests go to the provider you configure (DeepSeek or a third-party OpenAI-compatible provider), require an internet connection, and are billed on your provider account.
+No. DSH Pro is a free, open-source community client built on [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). The app itself is free; model requests go to the provider you configure (DeepSeek or a third-party OpenAI-compatible provider), require an internet connection, and are billed on your provider account.
 
 </details>
 
@@ -241,7 +241,7 @@ All three share the same Flutter UI, DSH `0.3.0-rc.2` local engine, SSH / DSH Re
 
 No. You can pick **Remote host** during onboarding and switch between your phone and remote hosts anytime from the bottom of the drawer:
 
-- **SSH:** enable SSH and install `@deepseek-ai/dsh` on the host; DSH Go can manage startup automatically or connect to an existing instance.
+- **SSH:** enable SSH and install `@deepseek-ai/dsh` on the host; DSH Pro can manage startup automatically or connect to an existing instance.
 - **DSH Remote:** end-to-end encrypted with no port forwarding needed; sign in or pair via QR code.
 
 See [Engine and remote hosts](docs/guide/en/03-engine-hosts.md).
@@ -280,7 +280,7 @@ See [Engine and remote hosts](docs/guide/en/03-engine-hosts.md).
 <summary><b>Can I use non-DeepSeek models, custom MCP servers, or plugins?</b></summary>
 <br>
 
-Yes. DSH Go supports DeepSeek accounts/API keys and any OpenAI-compatible third-party provider, and both Tavern and Companion room can reuse configured third-party models. Use the built-in **Plugin Market** and **Connectors & MCP** screen to install plugins, sign into official connectors (Feishu, DingTalk, Notion, etc.), and manage custom MCP servers (including importing from Codex / Claude Code). See [Models and providers](docs/guide/en/02-models.md) and [Plugins](docs/guide/en/08-plugins.md).
+Yes. DSH Pro supports DeepSeek accounts/API keys and any OpenAI-compatible third-party provider, and both Tavern and Companion room can reuse configured third-party models. Use the built-in **Plugin Market** and **Connectors & MCP** screen to install plugins, sign into official connectors (Feishu, DingTalk, Notion, etc.), and manage custom MCP servers (including importing from Codex / Claude Code). See [Models and providers](docs/guide/en/02-models.md) and [Plugins](docs/guide/en/08-plugins.md).
 
 </details>
 
@@ -304,7 +304,7 @@ Model requests go only to the provider you configure. "Send anonymous usage stat
 <summary><b>Is it open source? Can I fork or redistribute it?</b></summary>
 <br>
 
-Yes. The core code is licensed under [AGPL-3.0](LICENSE), and `sdk/` and `examples/` are MIT. The DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by the open-source license; see [ASSETS.md](ASSETS.md) and [License and acknowledgments](#license-and-acknowledgments).
+Yes. The core code is licensed under [AGPL-3.0](LICENSE), and `sdk/` and `examples/` are MIT. The DSH Pro name, logo, and mascots (Deepy and Whale girl) are not covered by the open-source license; see [ASSETS.md](ASSETS.md) and [License and acknowledgments](#license-and-acknowledgments).
 
 </details>
 
@@ -339,7 +339,7 @@ Output: `app/build/app/outputs/flutter-apk/app-arm64-release.apk` (uses debug si
 
 ## Privacy and risks
 
-DSH Go is an unofficial community project and is not affiliated with or endorsed by DeepSeek. Before using it:
+DSH Pro is an unofficial community project and is not affiliated with or endorsed by DeepSeek. Before using it:
 
 - **AI is fallible:** answers, code, and actions may be wrong or misled by untrusted web pages or files. Verify important results and do not rely solely on AI for medical, legal, or financial decisions.
 - **Tools have real effects:** local/remote commands, file changes, and phone control can cause data loss or account/financial harm. Keep default protections and avoid lifting limits on devices with payment or banking access (see the [phone-control guide](docs/guide/en/04-phone-control.md)).
@@ -365,15 +365,15 @@ External pull requests are currently closed; bug reports and feature suggestions
 
 ## Friends' Links
 
-- **[DSH-TUI](https://tui.chimneys.ai/)**: the interactive terminal UI for DeepSeek Harness by the same author — DSH Go on your phone, DSH-TUI on your computer ([GitHub](https://github.com/ccch1mneyyy/dsh-TUI)).
+- **[DSH-TUI](https://tui.chimneys.ai/)**: the interactive terminal UI for DeepSeek Harness by the same author — DSH Pro on your phone, DSH-TUI on your computer ([GitHub](https://github.com/ccch1mneyyy/dsh-TUI)).
 
 ## License and acknowledgments
 
 - **Code license:** licensed under [AGPL-3.0](LICENSE); `sdk/` and `examples/` are **MIT**. Third-party components and assets (including Phase-derived code used under MIT with permission, and [ds-harness-remote](https://github.com/liguobao/ds-harness-remote) protocol compatibility) are detailed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-- **Brand and assets:** the DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0 and may not be used in unauthorized commercial reskins or paid distributions. Ship modified builds under your own name and assets; see [ASSETS.md](ASSETS.md).
+- **Brand and assets:** the DSH Pro name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0 and may not be used in unauthorized commercial reskins or paid distributions. Ship modified builds under your own name and assets; see [ASSETS.md](ASSETS.md).
 - **Redistribution & collaboration requests:** forking to study, self-host, or build on is welcome. Before publishing a modified or derivative product, please contact the original author [ccch1mneyyy](https://github.com/ccch1mneyyy) via [Issues](https://github.com/ccch1mneyyy/dsh-go/issues) or the [community](#community), credit <https://github.com/ccch1mneyyy/dsh-go> and the original author in the README, in-app About screen, and release page, and preserve required copyright and license notices (these are collaboration requests, not additional restrictions on AGPL-3.0).
 - **Acknowledgments:** [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (underlying agent) and [DSH-TUI](https://github.com/ccch1mneyyy/dsh-TUI) (home of the mascots).
 
 <br>
 
-<p align="center"><sub>DSH Go is an unofficial client made by the community. It is not affiliated with or endorsed by DeepSeek. DeepSeek names and marks belong to their owners.</sub></p>
+<p align="center"><sub>DSH Pro is an unofficial client made by the community. It is not affiliated with or endorsed by DeepSeek. DeepSeek names and marks belong to their owners.</sub></p>
