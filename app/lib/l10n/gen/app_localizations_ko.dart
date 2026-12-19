@@ -18804,6 +18804,9 @@ class L10nKo extends L10n {
   String get phoneToolClipboard => '클립보드';
 
   @override
+  String get phoneToolShell => 'root 명령';
+
+  @override
   String get phoneToolAction => '작업';
 
   @override
@@ -21186,6 +21189,9 @@ class L10nKo extends L10n {
   String get phoneYoursOwnApp => 'DSH Pro 자체 화면';
 
   @override
+  String get phoneYoursRootShell => '전체 root';
+
+  @override
   String get phoneYoursDenyList => '앱 규칙에서 \'접근 금지\'로 지정된 앱 (기본적으로 은행·결제 앱 포함)';
 
   @override
@@ -21211,6 +21217,12 @@ class L10nKo extends L10n {
 
   @override
   String get phoneUnlockOwnAppHint => 'DSH Pro 화면 읽기 및 열기';
+
+  @override
+  String get phoneUnlockRootShell => '전체 root';
+
+  @override
+  String get phoneUnlockRootShellHint => 'root 권한으로 로그를 읽고, 파일을 읽고 쓰며 명령 실행';
 
   @override
   String get phoneUnlockBusy => '작업이 진행 중이에요. 끝난 뒤에 켤 수 있어요.';
@@ -21244,6 +21256,9 @@ class L10nKo extends L10n {
 
   @override
   String get phoneUnlockConfirmOwnAppTitle => 'AI가 DSH Pro 자체 화면을 읽도록 허용할까요?';
+
+  @override
+  String get phoneUnlockConfirmRootShellTitle => 'AI가 root 권한으로 명령을 실행하도록 허용할까요?';
 
   @override
   String get phoneUnlockCanTitle => '켜면 AI가 할 수 있는 일';
@@ -21295,6 +21310,21 @@ class L10nKo extends L10n {
 
   @override
   String get phoneUnlockOwnAppRisk2 => '이 화면에 표시된 내용이 모델로 전송돼요';
+
+  @override
+  String get phoneUnlockRootShellCan1 => 'root 권한으로 임의의 셸 명령을 실행하며, /data 아래 모든 앱의 데이터 읽기·쓰기 포함';
+
+  @override
+  String get phoneUnlockRootShellCan2 => '시스템 로그, 충돌 보고서, ANR, tombstone을 읽어 문제를 진단';
+
+  @override
+  String get phoneUnlockRootShellCan3 => '모듈 설치, 시스템 속성 변경, 재부팅 또는 파티션 플래시';
+
+  @override
+  String get phoneUnlockRootShellRisk1 => 'root 권한은 기기 전체를 바꿀 수 있어요. 악의적인 지시로 앱 데이터가 삭제되거나 시스템 설정이 망가지거나 기기가 부팅되지 않을 수 있어요';
+
+  @override
+  String get phoneUnlockRootShellRisk2 => '명령과 출력은 모델로 전송되며 다른 앱의 비밀번호나 채팅 등 민감한 내용이 포함될 수 있어요';
 
   @override
   String get phoneUnlockDisclaimer1 => '켜면 AI가 별도 확인 없이 위 작업을 수행할 수 있어요.';

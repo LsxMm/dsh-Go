@@ -19820,6 +19820,9 @@ class L10nEs extends L10n {
   String get phoneToolClipboard => 'Portapapeles';
 
   @override
+  String get phoneToolShell => 'Comando root';
+
+  @override
   String get phoneToolAction => 'Acción';
 
   @override
@@ -22373,6 +22376,9 @@ class L10nEs extends L10n {
   String get phoneYoursOwnApp => 'El propio DSH Pro';
 
   @override
+  String get phoneYoursRootShell => 'Root completo';
+
+  @override
   String get phoneYoursDenyList => 'Apps marcadas como \"No tocar\" en Reglas de apps (banca y pagos por defecto)';
 
   @override
@@ -22398,6 +22404,12 @@ class L10nEs extends L10n {
 
   @override
   String get phoneUnlockOwnAppHint => 'Leer y abrir pantallas de DSH Pro';
+
+  @override
+  String get phoneUnlockRootShell => 'Root completo';
+
+  @override
+  String get phoneUnlockRootShellHint => 'Leer registros, leer y escribir archivos y ejecutar comandos como root';
 
   @override
   String get phoneUnlockBusy => 'No se puede activar mientras hay una tarea en curso';
@@ -22432,6 +22444,9 @@ class L10nEs extends L10n {
 
   @override
   String get phoneUnlockConfirmOwnAppTitle => '¿Permitir que la IA lea el propio DSH Pro?';
+
+  @override
+  String get phoneUnlockConfirmRootShellTitle => '¿Permitir que la IA ejecute comandos como root?';
 
   @override
   String get phoneUnlockCanTitle => 'Al activarlo, la IA podrá';
@@ -22489,6 +22504,21 @@ class L10nEs extends L10n {
 
   @override
   String get phoneUnlockOwnAppRisk2 => 'El contenido de esas pantallas se enviará al modelo';
+
+  @override
+  String get phoneUnlockRootShellCan1 => 'Ejecutar cualquier comando de shell como root, incluida la lectura y escritura de los datos de todas las apps en /data';
+
+  @override
+  String get phoneUnlockRootShellCan2 => 'Leer registros del sistema, informes de fallos, ANR y tombstones para diagnosticar problemas';
+
+  @override
+  String get phoneUnlockRootShellCan3 => 'Instalar módulos, cambiar propiedades del sistema, reiniciar o flashear particiones';
+
+  @override
+  String get phoneUnlockRootShellRisk1 => 'Root puede cambiar todo el dispositivo: instrucciones maliciosas podrían borrar datos de apps, romper ajustes del sistema o impedir que el teléfono arranque';
+
+  @override
+  String get phoneUnlockRootShellRisk2 => 'Los comandos y su salida se envían al modelo y pueden contener contraseñas de otras apps, chats y otros datos sensibles';
 
   @override
   String get phoneUnlockDisclaimer1 =>
