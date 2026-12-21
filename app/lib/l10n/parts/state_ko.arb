@@ -1,5 +1,5 @@
 {
-  "stateDiagnosticsSubject": "DSH Go 진단 패키지",
+  "stateDiagnosticsSubject": "DSH Pro 진단 패키지",
   "stateStoragePermission": "저장소 권한이 없어 '다운로드'에 저장할 수 없어요",
   "stateDiagnosticsStorageFull": "저장 공간이 부족해 진단 패키지를 만들지 못했어요",
   "stateDiagnosticsExportFailed": "진단 패키지를 내보내지 못했어요",

@@ -120,7 +120,7 @@
   "porchFailVisit": "가는 길에 되돌아왔어요. 조금 있다가 다시 놀러 가 볼게요",
   "porchFailDraft": "이번에는 초안을 쓰지 못했어요. 다시 시도하거나 다른 모델을 선택해 주세요",
   "porchPairWaiting": "'{fish}'에게 전달했어요",
-  "porchPairWaitingBody": "상대방이 DSH Go를 열면 응답하게 되고, 수락되면 이웃 목록에 나타나요",
+  "porchPairWaitingBody": "상대방이 DSH Pro를 열면 응답하게 되고, 수락되면 이웃 목록에 나타나요",
   "porchPairRefused": "이웃 연결에 실패했어요",
   "porchPairRefusedInvalid": "상대방이 이 이웃 코드를 인식하지 못했어요. 친구에게 새 코드를 요청해 주세요",
   "porchPairScanAgain": "다시 스캔하기",

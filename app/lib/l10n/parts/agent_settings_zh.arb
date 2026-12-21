@@ -32,7 +32,7 @@
     }
   },
   "agentSettingsUpdate": "更新",
-  "agentSettingsUpdateHint": "这个版本太旧，更新到 DSH Go 适配的版本",
+  "agentSettingsUpdateHint": "这个版本太旧，更新到 DSH Pro 适配的版本",
   "agentSettingsUpdating": "正在更新…",
   "agentSettingsInstall": "安装",
   "agentSettingsUpdateUnsupported": "这台主机上没法自动更新 {name}",
@@ -110,7 +110,7 @@
     }
   },
   "agentApiKeysLoadFailed": "读不到保存的 Key",
-  "agentApiKeysUnsupported": "这台主机还不支持 API Key，更新主机上的 DSH Go 后再试",
+  "agentApiKeysUnsupported": "这台主机还不支持 API Key，更新主机上的 DSH Pro 后再试",
   "agentsTitle": "Agent",
   "agentsReady": "{count, plural, other{{count} 个可用}}",
   "@agentsReady": {

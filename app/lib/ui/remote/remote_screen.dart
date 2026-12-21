@@ -619,7 +619,7 @@ class _EdgeIconButton extends StatelessWidget {
   }
 }
 
-/// Computers paired by their DSH Go code (unified with matching same-key DSH Remote hosts).
+/// Computers paired by their DSH Pro code (unified with matching same-key DSH Remote hosts).
 class _ComputersSection extends ConsumerWidget {
   const _ComputersSection({required this.onUse});
 

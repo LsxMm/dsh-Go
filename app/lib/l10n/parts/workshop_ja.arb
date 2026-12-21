@@ -41,7 +41,7 @@
   "workshopAbout": "概要",
   "workshopNoDescription": "作者による説明はありません。",
   "workshopSource": "提供元",
-  "workshopMinApp": "DSH Go {version}以降が必要です。",
+  "workshopMinApp": "DSH Pro {version}以降が必要です。",
   "workshopInstalledVersion": "{version} インストール済み",
   "workshopUpdateTo": "{version}へ更新",
   "workshopInstalledWithdrawn": "インストール済みのバージョンは取り下げられました。引き続き使えますが、新しいバージョンがあれば更新し、なければアンインストールをおすすめします。",

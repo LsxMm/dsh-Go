@@ -1,5 +1,5 @@
 // 「时间到」 of a live card's countdown (lib/ui/chat/dsh_ui/dsh_ui_timer.dart),
-// set with the system when the timer starts so it comes with DSH Go in the
+// set with the system when the timer starts so it comes with DSH Pro in the
 // background or its process gone. Native: `scheduleTimer` / `cancelTimer` on
 // `dsh/notify` (Android notify/TimerAlarm.kt, iOS DshPlugin.swift, HarmonyOS
 // plugins/TimerReminders.ets). Asking for notifications goes the way the

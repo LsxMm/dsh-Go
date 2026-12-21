@@ -4,6 +4,6 @@
   "viewTimerAlarmMinutes": "{count, plural, one{{count} минута} few{{count} минуты} many{{count} минут} other{{count} минуты}}",
   "viewTimerAlarmSeconds": "{count, plural, one{{count} секунда} few{{count} секунды} many{{count} секунд} other{{count} секунды}}",
   "viewTimerAlarmChannel": "Таймеры",
-  "viewTimerAlarmOff": "Уведомления отключены — таймер не сможет оповестить о завершении, пока DSH Go в фоне",
+  "viewTimerAlarmOff": "Уведомления отключены — таймер не сможет оповестить о завершении, пока DSH Pro в фоне",
   "viewTimerAlarmSettings": "Включить"
 }

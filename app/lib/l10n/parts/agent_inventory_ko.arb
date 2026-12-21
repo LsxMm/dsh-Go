@@ -6,7 +6,7 @@
   "agentInventoryAll": "MCP 서버, 스킬 및 지침 파일",
   "agentInventoryLater": "대화를 시작한 뒤에 볼 수 있어요",
   "agentInventoryUpdateHost": "호스트 업데이트 필요",
-  "agentInventoryUpdateHostHint": "호스트의 DSH Go를 업데이트하면 볼 수 있어요",
+  "agentInventoryUpdateHostHint": "호스트의 DSH Pro를 업데이트하면 볼 수 있어요",
   "agentInventoryFailed": "불러오지 못했어요",
   "agentInventoryCount": "{count, plural, other{{count}개}}",
   "agentInventoryNone": "없음",

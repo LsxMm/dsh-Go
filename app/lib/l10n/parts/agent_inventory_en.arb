@@ -6,7 +6,7 @@
   "agentInventoryAll": "MCP servers, skills and instruction files",
   "agentInventoryLater": "Shown after a conversation",
   "agentInventoryUpdateHost": "Update the host",
-  "agentInventoryUpdateHostHint": "Shown once DSH Go on the host is updated",
+  "agentInventoryUpdateHostHint": "Shown once DSH Pro on the host is updated",
   "agentInventoryFailed": "Couldn't read",
   "agentInventoryCount": "{count, plural, other{{count}}}",
   "agentInventoryNone": "None",

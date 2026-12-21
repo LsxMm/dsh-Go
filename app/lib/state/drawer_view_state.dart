@@ -564,7 +564,7 @@ bool isExternalColdSession(SessionSummary s) =>
     !s.agentAvailable && s.projectionsKind == null && s.projections.asOfSeq < 0 && s.raw['projections'] == null;
 
 /// Remembers externally-created cold session ids per connection so opening one
-/// in DSH Go (which activates `sequenced` projections without mutating the
+/// in DSH Pro (which activates `sequenced` projections without mutating the
 /// stale `workspace/follow` snapshot) does not make it vanish from its workspace.
 final _externalUnindexedProvider = Provider<Set<String>>((ref) {
   ref.watch(readListIdentityProvider);

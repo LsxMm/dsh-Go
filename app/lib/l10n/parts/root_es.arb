@@ -35,7 +35,7 @@
       }
     }
   },
-  "rootAuthorizeRiskTitle": "¿Dar acceso root a DSH Go?",
+  "rootAuthorizeRiskTitle": "¿Dar acceso root a DSH Pro?",
   "rootAuthorizeRiskBody": "Después lo pedirá tu gestor de root. Con el permiso, los plugins de root activos podrán leer y escribir archivos del sistema y ejecutar comandos como UID 0, confirmándolo como hayas elegido.",
   "rootAuthorizeRiskAction": "Permitir root",
   "rootPolicyRiskTitle": "¿Relajar la confirmación de solicitudes root?",

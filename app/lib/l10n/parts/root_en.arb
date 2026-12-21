@@ -35,7 +35,7 @@
       }
     }
   },
-  "rootAuthorizeRiskTitle": "Give DSH Go Root access?",
+  "rootAuthorizeRiskTitle": "Give DSH Pro Root access?",
   "rootAuthorizeRiskBody": "Your root manager will ask next. Once granted, enabled Root plugins can read and write system files and run commands as UID 0, still confirmed the way you set.",
   "rootAuthorizeRiskAction": "Allow Root",
   "rootPolicyRiskTitle": "Loosen confirmation for Root requests?",

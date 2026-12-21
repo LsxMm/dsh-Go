@@ -15,7 +15,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../../packages/dsh_client/test/support/companion_signal_host.dart';
 
 const _host = HostRef.ssh('remote');
-const _channel = MethodChannel('io.github.ccch1mneyyy.dsh_app/remote_background');
+const _channel = MethodChannel('io.github.social.dsh_app/remote_background');
 
 class _Client extends DshClient {
   _Client(this.source) : super.withCarrier(source.carrier);

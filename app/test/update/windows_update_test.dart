@@ -45,7 +45,7 @@ void main() {
     test('parseGithubRelease prefers -setup.exe over portable .zip', () {
       final info = parseGithubRelease({
         'tag_name': 'v2.2.0',
-        'name': 'DSH Go 2.2.0',
+        'name': 'DSH Pro 2.2.0',
         'body': '### 中文\n桌面端升级\n### English\nDesktop upgrade',
         'assets': [
           {
@@ -147,8 +147,8 @@ void main() {
         return switch (call.method) {
           'getDesktopInstallInfo' => {
             'installed': true,
-            'installDir': r'C:\Users\Tester\AppData\Local\Programs\DSH Go',
-            'exePath': r'C:\Users\Tester\AppData\Local\Programs\DSH Go\dsh_go.exe',
+            'installDir': r'C:\Users\Tester\AppData\Local\Programs\DSH Pro',
+            'exePath': r'C:\Users\Tester\AppData\Local\Programs\DSH Pro\dsh_go.exe',
             'freeBytes': 10 * 1024 * 1024 * 1024,
           },
           'launchDesktopInstaller' => true,
@@ -193,7 +193,7 @@ void main() {
       final launch = calls.where((c) => c.method == 'launchDesktopInstaller').single;
       final args = launch.arguments as Map;
       expect(args['silent'], isTrue);
-      expect(args['installDir'], r'C:\Users\Tester\AppData\Local\Programs\DSH Go');
+      expect(args['installDir'], r'C:\Users\Tester\AppData\Local\Programs\DSH Pro');
       expect(quitCalled, isTrue);
     });
 
@@ -217,7 +217,7 @@ void main() {
 
       messenger.setMockMethodCallHandler(channel, (call) async {
         if (call.method == 'getDesktopInstallInfo') {
-          return {'installed': true, 'installDir': r'C:\Apps\DSH Go', 'freeBytes': 10 << 30};
+          return {'installed': true, 'installDir': r'C:\Apps\DSH Pro', 'freeBytes': 10 << 30};
         }
         return null;
       });
@@ -283,7 +283,7 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(find.text('DSH Go 2.2.0'), findsOneWidget);
+      expect(find.text('DSH Pro 2.2.0'), findsOneWidget);
       expect(find.text('2.1.1 → 2.2.0'), findsOneWidget);
       expect(find.text('安装并重启'), findsOneWidget);
       expect(find.byKey(const ValueKey('update-route-system')), findsNothing);

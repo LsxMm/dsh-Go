@@ -328,7 +328,7 @@
   "tavernStorybookShare": "Compartir imagen",
   "tavernStorybookEarlier": "{count, plural, one{1 línea anterior quedó fuera} other{{count} líneas anteriores quedaron fuera}} de la imagen; exporta el libro electrónico para incluir todo.",
   "tavernStorybookEarlierShort": "… {count, plural, one{1 línea} other{{count} líneas}} antes de esto …",
-  "tavernStorybookMadeWith": "Escrito en la Taberna de DSH Go",
+  "tavernStorybookMadeWith": "Escrito en la Taberna de DSH Pro",
   "tavernStorybookContents": "Índice",
   "tavernStorybookChapter": "Capítulo {n}",
   "tavernStorybookSaved": "Guardado en fotos",

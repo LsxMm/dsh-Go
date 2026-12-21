@@ -36,7 +36,7 @@
   "desktopRenameComputer": "Rename this computer",
   "desktopComputerName": "Computer name",
   "desktopPairTitle": "Connect a phone",
-  "desktopPairHint": "Scan with DSH Go on your phone",
+  "desktopPairHint": "Scan with DSH Pro on your phone",
   "desktopPairExpires": "Expires in {time}",
   "@desktopPairExpires": {
     "placeholders": {
@@ -86,7 +86,7 @@
   "desktopDshRunning": "Running",
   "desktopDshFound": "Found",
   "desktopNeedsPart": "Needs one component",
-  "desktopWelcome": "Welcome to DSH Go",
+  "desktopWelcome": "Welcome to DSH Pro",
   "desktopWelcomeText": "First what this computer has, then your phone",
   "desktopStepComputer": "This computer",
   "desktopStepPhone": "Phone",
@@ -133,7 +133,7 @@
   "desktopActivityTipSearch": "Press Ctrl+K to search chats",
   "desktopActivityTipShortcuts": "Press Ctrl+/ for all shortcuts",
   "desktopFirewallMissingTitle": "Allow local network access",
-  "desktopFirewallMissingBody": "For phones on the same Wi-Fi to find this computer, Windows needs to allow the DSH Go host on private networks (one-time confirmation).",
+  "desktopFirewallMissingBody": "For phones on the same Wi-Fi to find this computer, Windows needs to allow the DSH Pro host on private networks (one-time confirmation).",
   "desktopFirewallMissingAction": "Allow in Firewall",
   "desktopFirewallBlockedTitle": "Blocked by Windows Firewall",
   "desktopFirewallBlockedBody": "A Windows Firewall block rule is stopping phones on the same Wi-Fi from finding this computer. Confirm to replace it with a private-network allow rule.",
@@ -174,7 +174,7 @@
   "desktopScanSummaryInstallable": "{count} installable",
   "desktopScanSummarySignIn": "{count} need sign-in",
   "desktopPhoneStepsTitle": "Pair in three steps",
-  "desktopPhoneStep1": "Open DSH Go on your phone and go to Devices",
+  "desktopPhoneStep1": "Open DSH Pro on your phone and go to Devices",
   "desktopPhoneStep2": "Tap Scan and point the camera at the QR code",
   "desktopPhoneStep3": "Instant connection on the same LAN; enable Self-hosted relay or DSH Remote under Devices for remote access",
   "desktopFirewallAllowed": "LAN inbound rule is allowed",
@@ -219,7 +219,7 @@
   "desktopRemoteInvalidServer": "Enter a valid https:// server URL (http:// is allowed only for local/private hosts)",
   "desktopRemoteOAuthWaiting": "Finish signing in in your browser…",
   "desktopRemotePairStart": "Pair with phone QR",
-  "desktopRemotePairQrHint": "Scan with DSH Go on your phone, then enter the 8-digit code shown there",
+  "desktopRemotePairQrHint": "Scan with DSH Pro on your phone, then enter the 8-digit code shown there",
   "desktopRemotePairClaimedBy": "Scanned by “{name}”",
   "@desktopRemotePairClaimedBy": {
     "placeholders": {

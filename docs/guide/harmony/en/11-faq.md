@@ -57,7 +57,7 @@ If the engine already started during this app session, restoring or entering/lea
 The top of the System actions page shows the current state:
 
 - **On, waiting for the local engine**: start the local engine first;
-- **On, works once you're back in DSH Go**: background apps aren't allowed to run these, so return to DSH Go;
+- **On, works once you're back in DSH Pro**: background apps aren't allowed to run these, so return to DSH Pro;
 - **On, can't connect right now, retrying**: wait a moment;
 - **Not available in this version**: this build does not include system actions;
 - **You're connected to a remote host**: switch to **This phone**.

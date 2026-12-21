@@ -1,7 +1,7 @@
 {
   "agentBackendGroup": "Agent 引擎",
   "agentBackendDsh": "DSH",
-  "agentBackendDshSubtitle": "DSH Go 自带",
+  "agentBackendDshSubtitle": "DSH Pro 自带",
   "agentBackendDetecting": "正在检测这台主机上的 Agent…",
   "agentBackendReady": "可用",
   "agentBackendNeedsLogin": "需要登录",
@@ -241,8 +241,8 @@
   "agentScanSourceEnv": "环境变量",
   "agentScanSourceNative": "官方安装",
   "agentScanOffPathTag": "不在 PATH 中",
-  "agentScanOffPathHint": "这个 CLI 在本机常见工具目录中找到，但不在当前终端的 PATH 中。DSH Go 可以直接调用它。",
-  "agentScanNeedsComponentHint": "已检测到本机 {name} CLI，补装运行组件后即可在 DSH Go 中使用。",
+  "agentScanOffPathHint": "这个 CLI 在本机常见工具目录中找到，但不在当前终端的 PATH 中。DSH Pro 可以直接调用它。",
+  "agentScanNeedsComponentHint": "已检测到本机 {name} CLI，补装运行组件后即可在 DSH Pro 中使用。",
   "@agentScanNeedsComponentHint": {
     "placeholders": {
       "name": {

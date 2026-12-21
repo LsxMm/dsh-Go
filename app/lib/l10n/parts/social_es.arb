@@ -120,7 +120,7 @@
   "porchFailVisit": "Dio media vuelta a mitad de camino; inténtalo un poco más tarde",
   "porchFailDraft": "No pudo terminarla esta vez. Inténtalo de nuevo o elige otro modelo",
   "porchPairWaiting": "Enviado a {fish}",
-  "porchPairWaitingBody": "Responderá la próxima vez que abra DSH Go y aparecerá en Vecinos",
+  "porchPairWaitingBody": "Responderá la próxima vez que abra DSH Pro y aparecerá en Vecinos",
   "porchPairRefused": "No se pudo vincular",
   "porchPairRefusedInvalid": "No reconoció este código; pídele otro a tu amigo",
   "porchPairScanAgain": "Escanear otro",
