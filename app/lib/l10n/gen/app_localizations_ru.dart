@@ -20889,6 +20889,9 @@ class L10nRu extends L10n {
   String get phoneToolClipboard => 'Буфер обмена';
 
   @override
+  String get phoneToolShell => 'Команда root';
+
+  @override
   String get phoneToolAction => 'Действие';
 
   @override
@@ -23457,6 +23460,9 @@ class L10nRu extends L10n {
   String get phoneYoursOwnApp => 'Сам DSH Pro';
 
   @override
+  String get phoneYoursRootShell => 'Полный root';
+
+  @override
   String get phoneYoursDenyList =>
       'Приложения со статусом «Не трогать» в правилах приложений (по умолчанию банковские и платёжные)';
 
@@ -23483,6 +23489,12 @@ class L10nRu extends L10n {
 
   @override
   String get phoneUnlockOwnAppHint => 'Чтение и открытие экранов DSH Pro';
+
+  @override
+  String get phoneUnlockRootShell => 'Полный root';
+
+  @override
+  String get phoneUnlockRootShellHint => 'Читать журналы, читать и записывать файлы, выполнять команды от имени root';
 
   @override
   String get phoneUnlockBusy => 'Выполняется задача — включить можно после завершения';
@@ -23524,6 +23536,9 @@ class L10nRu extends L10n {
 
   @override
   String get phoneUnlockConfirmOwnAppTitle => 'Разрешить ИИ читать экраны DSH Pro?';
+
+  @override
+  String get phoneUnlockConfirmRootShellTitle => 'Разрешить ИИ выполнять команды от имени root?';
 
   @override
   String get phoneUnlockCanTitle => 'После включения ИИ сможет';
@@ -23580,6 +23595,21 @@ class L10nRu extends L10n {
 
   @override
   String get phoneUnlockOwnAppRisk2 => 'Содержимое этих экранов отправляется модели';
+
+  @override
+  String get phoneUnlockRootShellCan1 => 'Выполнять любые команды оболочки от имени root, включая чтение и запись данных всех приложений в /data';
+
+  @override
+  String get phoneUnlockRootShellCan2 => 'Читать системные журналы, отчёты о сбоях, ANR и tombstone для диагностики проблем';
+
+  @override
+  String get phoneUnlockRootShellCan3 => 'Устанавливать модули, изменять системные свойства, перезагружать устройство или прошивать разделы';
+
+  @override
+  String get phoneUnlockRootShellRisk1 => 'root может изменить всё устройство: вредоносные инструкции могут удалить данные приложений, нарушить системные настройки или не дать телефону загрузиться';
+
+  @override
+  String get phoneUnlockRootShellRisk2 => 'Команды и их вывод передаются модели и могут содержать пароли других приложений, переписку и другие конфиденциальные данные';
 
   @override
   String get phoneUnlockDisclaimer1 =>

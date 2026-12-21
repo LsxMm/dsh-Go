@@ -75,6 +75,7 @@
   "phoneToolIntent": "Системное действие",
   "phoneToolNotify": "Уведомление",
   "phoneToolClipboard": "Буфер обмена",
+  "phoneToolShell": "Команда root",
   "phoneToolAction": "Действие",
   "phoneDecisionContinued": "Вы продолжили",
   "phoneDecisionDone": "Выполнено",
