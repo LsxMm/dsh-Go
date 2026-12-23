@@ -22,7 +22,7 @@ String conversationHtml(String fileText, {required String title}) {
       .replaceAll('\u2029', r'\u2029');
   return replayViewerPage.replaceAllMapped(
     RegExp('__DSHGO_(TITLE|DATA)__'),
-    (match) => match[1] == 'TITLE' ? '${_escape(title)} · DSH Go' : data,
+    (match) => match[1] == 'TITLE' ? '${_escape(title)} · DSH Pro' : data,
   );
 }
 

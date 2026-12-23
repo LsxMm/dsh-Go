@@ -328,7 +328,7 @@
   "tavernStorybookShare": "긴 이미지 공유",
   "tavernStorybookEarlier": "앞부분 {count}줄은 이미지에 포함되지 않았어요. 전체 내용은 전자책으로 내보내세요.",
   "tavernStorybookEarlierShort": "… 이전에 {count}줄 더 있음 …",
-  "tavernStorybookMadeWith": "DSH Go 태번으로 작성됨",
+  "tavernStorybookMadeWith": "DSH Pro 태번으로 작성됨",
   "tavernStorybookContents": "목차",
   "tavernStorybookChapter": "제{n}장",
   "tavernStorybookSaved": "앨범에 저장했어요",

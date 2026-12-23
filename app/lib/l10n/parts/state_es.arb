@@ -1,5 +1,5 @@
 {
-  "stateDiagnosticsSubject": "Paquete de diagnóstico de DSH Go",
+  "stateDiagnosticsSubject": "Paquete de diagnóstico de DSH Pro",
   "stateStoragePermission": "Sin permiso de almacenamiento para guardar en Descargas",
   "stateDiagnosticsStorageFull": "Espacio insuficiente para crear el paquete de diagnóstico",
   "stateDiagnosticsExportFailed": "No se pudo exportar el paquete de diagnóstico",

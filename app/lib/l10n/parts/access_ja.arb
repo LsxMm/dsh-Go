@@ -1,5 +1,5 @@
 {
-  "accessPickTitle": "DSH Goに手伝ってほしい機能を選ぶ",
+  "accessPickTitle": "DSH Proに手伝ってほしい機能を選ぶ",
   "accessPickMessage": "選んでから順番にオンにします",
   "accessPickConfirm": "選択した項目をオンにする",
   "accessSkip": "スキップ",
@@ -44,7 +44,7 @@
   "accessA11yTitle": "ユーザー補助をオンにする",
   "accessA11yWhy": "スマホ操作で画面を読み取りタップするために使用します",
   "accessPopupTitle": "バックグラウンドでのポップアップ表示を許可",
-  "accessPopupWhy": "スマホ操作の完了後にDSH Goへ戻れるようにします",
+  "accessPopupWhy": "スマホ操作の完了後にDSH Proへ戻れるようにします",
   "accessVivoPopupPath": "権限管理 › {app} › バックグラウンドでポップアップ画面を表示",
   "accessXiaomiPopupPath": "アプリ管理 › {app} › その他の権限 › バックグラウンド実行中にポップアップウィンドウを表示",
   "accessOverlayTitle": "他のアプリの上に重ねて表示を許可",

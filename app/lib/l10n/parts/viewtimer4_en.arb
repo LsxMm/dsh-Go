@@ -32,6 +32,6 @@
     }
   },
   "viewTimerAlarmChannel": "Timers",
-  "viewTimerAlarmOff": "Notifications are off, so a timer can't tell you it's done while DSH Go is in the background",
+  "viewTimerAlarmOff": "Notifications are off, so a timer can't tell you it's done while DSH Pro is in the background",
   "viewTimerAlarmSettings": "Turn on"
 }

@@ -4,6 +4,6 @@
   "viewTimerAlarmMinutes": "{count, plural, one{1 minuto} other{{count} minutos}}",
   "viewTimerAlarmSeconds": "{count, plural, one{1 segundo} other{{count} segundos}}",
   "viewTimerAlarmChannel": "Temporizadores",
-  "viewTimerAlarmOff": "Las notificaciones están desactivadas, así que los temporizadores no pueden avisarte cuando DSH Go está en segundo plano",
+  "viewTimerAlarmOff": "Las notificaciones están desactivadas, así que los temporizadores no pueden avisarte cuando DSH Pro está en segundo plano",
   "viewTimerAlarmSettings": "Activar"
 }

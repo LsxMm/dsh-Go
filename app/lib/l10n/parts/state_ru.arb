@@ -1,5 +1,5 @@
 {
-  "stateDiagnosticsSubject": "Пакет диагностики DSH Go",
+  "stateDiagnosticsSubject": "Пакет диагностики DSH Pro",
   "stateStoragePermission": "Нет доступа к хранилищу для сохранения в «Загрузки»",
   "stateDiagnosticsStorageFull": "Недостаточно памяти для создания пакета диагностики",
   "stateDiagnosticsExportFailed": "Не удалось экспортировать пакет диагностики",

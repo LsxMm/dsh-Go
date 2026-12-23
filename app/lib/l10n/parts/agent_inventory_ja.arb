@@ -6,7 +6,7 @@
   "agentInventoryAll": "MCP サーバー、スキル、指示ファイル",
   "agentInventoryLater": "チャットを始めると表示されます",
   "agentInventoryUpdateHost": "ホストの更新が必要です",
-  "agentInventoryUpdateHostHint": "ホスト上の DSH Go を更新すると表示されます",
+  "agentInventoryUpdateHostHint": "ホスト上の DSH Pro を更新すると表示されます",
   "agentInventoryFailed": "読み込めませんでした",
   "agentInventoryCount": "{count, plural, other{{count}個}}",
   "agentInventoryNone": "なし",

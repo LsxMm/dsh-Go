@@ -36,7 +36,7 @@
 
 ## 3. 插件市场（解耦双视图、分类/标签与互动统计）
 
-- **解耦双视图**：**DSH Go 市场**（默认，`officialMarketProvider`，支持全部 / 官方 / 适配 DSH Go 筛选）与 **社区目录**（默认 **DSH Market Pro** `https://dsh-market-pro.com/index.json` + jsDelivr 镜像回退，页内一键切 **dshfind** `https://api.dshfind.com/market/dsh-index.json`）；两视图独立加载、互不阻塞，同名包命中官方索引时沿用官方标记、锁定版本与风险标志。
+- **解耦双视图**：**DSH Pro 市场**（默认，`officialMarketProvider`，支持全部 / 官方 / 适配 DSH Pro 筛选）与 **社区目录**（默认 **DSH Market Pro** `https://dsh-market-pro.com/index.json` + jsDelivr 镜像回退，页内一键切 **dshfind** `https://api.dshfind.com/market/dsh-index.json`）；两视图独立加载、互不阻塞，同名包命中官方索引时沿用官方标记、锁定版本与风险标志。
 - **官方索引地址与同步**：GitHub Pages 生成 `index.json`（format-1）、`dsh-go.json`（sidecar schema 1）与 `audit.json`；Worker Cron 每 10 分钟校验同步至公开桶 `dl.chimneys.ai/market/`（Worker 后备 `go.chimneys.ai/market/`）。
 - **分类/标签与互动统计**：10 个受控分类 + 18 个推荐标签规范；`MarketStats` SQLite DO（`app/lib/state/market_stats.dart`、`app/lib/ui/plugins/engagement_widgets.dart`）提供免登录点赞、口碑短签、匿名去重安装计数与 4 种排序（默认/热门/最多安装/最多赞）。
 - **风控与平台限制**：自动检查产生的风险标志（`flag`）在卡片与详情中显式展示，含发送前拦截钩子 `before-send`（medium）与离线画布 `canvas`（low），并对离线画布静态目录强制文件/体积配额及 `.html`/`.js` 外链与 `eval` 扫描；同时标注 `native-canvas` / `native-theme` / `native-hooks` 等原生适配特性。社区目录非官方审查源。鸿蒙本机拒绝 pnpm 安装/更新/卸载（见 `docs/design/harmonyos/runtime-architecture.md`）。

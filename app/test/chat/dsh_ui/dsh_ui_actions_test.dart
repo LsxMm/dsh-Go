@@ -371,7 +371,7 @@ void main() {
 
   group('pictures', () {
     testWidgets('a still copy (no key, animations off) at 3×, into the gallery', (tester) async {
-      final saves = mockGallery(tester, (_) async => 'Pictures/DSH Go/近三月支出.png');
+      final saves = mockGallery(tester, (_) async => 'Pictures/DSH Pro/近三月支出.png');
       await pump(tester, card(report));
 
       await longPressOn(tester, find.text('月均'));
@@ -402,7 +402,7 @@ void main() {
     });
 
     testWidgets('options ticked but not sent show ticked in the picture', (tester) async {
-      final saves = mockGallery(tester, (_) async => 'Pictures/DSH Go/x.png');
+      final saves = mockGallery(tester, (_) async => 'Pictures/DSH Pro/x.png');
       await pump(
         tester,
         card({

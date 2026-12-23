@@ -6,7 +6,7 @@
   "agentInventoryAll": "Servidores MCP, habilidades y archivos de instrucciones",
   "agentInventoryLater": "Visible tras iniciar un chat",
   "agentInventoryUpdateHost": "Actualiza el host",
-  "agentInventoryUpdateHostHint": "Disponible al actualizar DSH Go en el host",
+  "agentInventoryUpdateHostHint": "Disponible al actualizar DSH Pro en el host",
   "agentInventoryFailed": "No se pudo leer",
   "agentInventoryCount": "{count, plural, one{{count}} other{{count}}}",
   "agentInventoryNone": "Ninguno",

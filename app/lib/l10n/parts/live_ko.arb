@@ -32,15 +32,15 @@
   "liveSettingsFooter": "Android 16 Live Updates와 HyperOS 포커스 알림 기반: Pixel, OPPO/OnePlus/realme ColorOS 16(Fluid Cloud), 아너 MagicOS 10(Magic Capsule), 샤오미/Redmi HyperOS 3.1+(Super Island) 및 포커스 알림, 삼성 One UI 8+(Now Bar), 글로벌 vivo OriginOS 6을 지원해요.",
   "liveUnsupported": "이 시스템에서는 실시간 알림을 지원하지 않아요",
   "liveBlockedTitle": "실시간 알림 권한이 꺼져 있어요",
-  "liveBlockedText": "시스템 설정에서 DSH Go의 '실시간 알림'(일부 기기에서는 '실시간 경고') 권한을 켜 주세요.",
-  "liveBlockedTextXiaomi": "시스템 설정에서 DSH Go의 '실시간 알림' 또는 '포커스 알림'(Super Island)을 켜 주세요.",
-  "liveBlockedTextOppo": "시스템 설정에서 DSH Go의 'Fluid Cloud'(실시간 알림)를 켜 주세요.",
-  "liveBlockedTextHonor": "시스템 설정에서 DSH Go의 'Magic Capsule'(실시간 알림)을 켜 주세요.",
-  "liveBlockedTextSamsung": "시스템 설정에서 DSH Go의 '실시간 알림'(Now Bar)을 켜 주세요.",
+  "liveBlockedText": "시스템 설정에서 DSH Pro의 '실시간 알림'(일부 기기에서는 '실시간 경고') 권한을 켜 주세요.",
+  "liveBlockedTextXiaomi": "시스템 설정에서 DSH Pro의 '실시간 알림' 또는 '포커스 알림'(Super Island)을 켜 주세요.",
+  "liveBlockedTextOppo": "시스템 설정에서 DSH Pro의 'Fluid Cloud'(실시간 알림)를 켜 주세요.",
+  "liveBlockedTextHonor": "시스템 설정에서 DSH Pro의 'Magic Capsule'(실시간 알림)을 켜 주세요.",
+  "liveBlockedTextSamsung": "시스템 설정에서 DSH Pro의 '실시간 알림'(Now Bar)을 켜 주세요.",
   "liveChannelBlockedTitle": "실시간 알림 채널이 꺼져 있거나 무음이에요",
   "liveChannelBlockedText": "시스템 알림 설정에서 '실시간 알림' 채널을 켜고 중요도를 기본 이상으로 설정해 주세요.",
   "liveFocusBlockedTitle": "HyperOS 포커스 알림이 꺼져 있어요",
-  "liveFocusBlockedText": "시스템 알림 설정에서 DSH Go의 '포커스 알림' 또는 'Super Island' 권한을 켜 주세요.",
+  "liveFocusBlockedText": "시스템 알림 설정에서 DSH Pro의 '포커스 알림' 또는 'Super Island' 권한을 켜 주세요.",
   "liveDiagBackendAndroid16": "Android 16 Live Updates",
   "liveDiagBackendFocus": "HyperOS 포커스 알림",
   "liveDiagBackendBoth": "Android 16 Live Updates + HyperOS 포커스 알림",
@@ -55,5 +55,5 @@
   "liveIosSubtitle": "작업 중이거나 확인을 기다릴 때 다이내믹 아일랜드와 잠금 화면에 펫, 진행 상황, 경과 시간을 표시해요",
   "liveIosFooter": "iOS 16.2 이상이 필요해요(다이내믹 아일랜드 및 잠금 화면 지원, 잠금 화면에서는 제목 숨김). iOS 17 이상에서는 카드에서 바로 이번 턴을 중지할 수 있으며, 앱이 시스템에 의해 일시 정지되면 '업데이트 일시 중지'가 표시돼요.",
   "liveIosUnsupported": "iOS 16.2 이상이 필요해요",
-  "liveIosBlockedText": "'설정' → 'DSH Go'에서 '실시간 현황'을 켜 주세요"
+  "liveIosBlockedText": "'설정' → 'DSH Pro'에서 '실시간 현황'을 켜 주세요"
 }

@@ -1,5 +1,5 @@
 {
-  "stateDiagnosticsSubject": "DSH Go 診断パッケージ",
+  "stateDiagnosticsSubject": "DSH Pro 診断パッケージ",
   "stateStoragePermission": "ストレージ権限がないため「ダウンロード」に保存できません",
   "stateDiagnosticsStorageFull": "空き容量が不足しているため診断パッケージを作成できませんでした",
   "stateDiagnosticsExportFailed": "診断パッケージをエクスポートできませんでした",

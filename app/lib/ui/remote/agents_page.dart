@@ -8,7 +8,7 @@
 //   本机 · 2 个可用
 //     正在运行                     (agent_live_card.dart, when any session is alive)
 //   ╭ [🐋] DSH  [使用中]                                 › ╮
-//   │      DSH Go 自带                                     │
+//   │      DSH Pro 自带                                     │
 //   │ [✳]  Claude Agent                                ● › │
 //   │      2.1.346 · API Key · DeepSeek                    │
 //   │ [◎]  Codex                                       ◐ › │

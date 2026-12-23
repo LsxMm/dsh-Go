@@ -41,7 +41,7 @@
   "workshopAbout": "Описание",
   "workshopNoDescription": "Автор не добавил описание.",
   "workshopSource": "Источник",
-  "workshopMinApp": "Требуется DSH Go {version} или новее.",
+  "workshopMinApp": "Требуется DSH Pro {version} или новее.",
   "workshopInstalledVersion": "Установлена {version}",
   "workshopUpdateTo": "Обновить до {version}",
   "workshopInstalledWithdrawn": "Установленная версия отозвана. Она продолжает работать; если доступна более новая, обновитесь, иначе рекомендуем удалить её.",

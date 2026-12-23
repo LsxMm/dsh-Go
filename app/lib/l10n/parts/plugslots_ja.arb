@@ -27,7 +27,7 @@
   "plugslotsPanelOffline": "プラグインに接続できません",
   "plugslotsIssueTooMany": "最大 {max}件まで表示され、残りは非表示になります",
   "plugslotsIssueTrimmed": "{max}文字を超えたため省略されました",
-  "plugslotsIssueNeedsApp": "DSH Go {version} 以降が必要です",
+  "plugslotsIssueNeedsApp": "DSH Pro {version} 以降が必要です",
   "plugslotsIssueNewerProtocol": "アプリの更新が必要です",
   "plugslotsIssueUnknownIcon": "不明なアイコンのためデフォルトアイコンに置き換えました",
   "plugslotsIssueUnknownEffect": "未対応の効果「{name}」です",

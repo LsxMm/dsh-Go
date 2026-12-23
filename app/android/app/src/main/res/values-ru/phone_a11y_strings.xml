@@ -13,7 +13,7 @@
     <string name="overlay_hold_hint">Удерживайте паузу или значок 1 секунду, чтобы остановить</string>
     <string name="overlay_thought">Мысли DSH</string>
     <string name="overlay_stop_description">Остановить действия DSH</string>
-    <string name="overlay_back_description">Вернуться в DSH Go</string>
+    <string name="overlay_back_description">Вернуться в DSH Pro</string>
     <string name="overlay_stop_row">Стоп</string>
     <string name="overlay_step">Шаг %1$d</string>
     <string name="overlay_dsh_working">DSH работает</string>
@@ -30,7 +30,7 @@
     <string name="overlay_unlocks_review">Просмотр</string>
     <string name="overlay_unlock_system">системные настройки</string>
     <string name="overlay_unlock_secrets">пароли и коды</string>
-    <string name="overlay_unlock_own_app">сам DSH Go</string>
+    <string name="overlay_unlock_own_app">сам DSH Pro</string>
     <string name="overlay_list_separator">", "</string>
     <string name="overlay_preview_waiting">Ожидание фонового экрана…</string>
     <string name="overlay_preview_protected">Защищённый экран. Предпросмотр скрыт.</string>

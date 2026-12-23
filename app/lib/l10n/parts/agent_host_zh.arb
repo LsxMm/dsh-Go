@@ -28,7 +28,7 @@
   "agentHostAutostartLogin": "登录电脑后启动，退出登录时停止",
   "agentHostAutostartUnsupported": "这台电脑不支持自动启动",
   "agentHostAutoUpdate": "自动更新",
-  "agentHostAutoUpdateHint": "跟随 DSH Go，Agent 空闲时换上新版",
+  "agentHostAutoUpdateHint": "跟随 DSH Pro，Agent 空闲时换上新版",
   "agentHostRemove": "从电脑上移除",
   "agentHostRemoveTitle": "从电脑上移除 Agent 服务？",
   "agentHostRemoveBody": "正在运行的 Agent 会停止，程序和自动启动会删掉。对话记录、渠道和设置留在电脑上。",

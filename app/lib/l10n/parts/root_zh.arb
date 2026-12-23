@@ -35,7 +35,7 @@
       }
     }
   },
-  "rootAuthorizeRiskTitle": "把 Root 权限交给 DSH Go？",
+  "rootAuthorizeRiskTitle": "把 Root 权限交给 DSH Pro？",
   "rootAuthorizeRiskBody": "Root 管理器会接着请求授权。授权后，已启用的 Root 插件能以 UID 0 读写系统文件、执行命令，每次仍按你设的方式确认。",
   "rootAuthorizeRiskAction": "允许 Root",
   "rootPolicyRiskTitle": "放宽 Root 请求的确认？",

@@ -12,7 +12,7 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final messenger = TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
   const channel = MethodChannel('dsh/desktop');
-  const app = '/Applications/DSH Go.app';
+  const app = '/Applications/DSH Pro.app';
   late Directory temporary;
   late List<String> commands;
   late List<MethodCall> calls;
@@ -42,7 +42,7 @@ void main() {
     temporary.deleteSync(recursive: true);
   });
 
-  MacUpdateInstaller installer({String executable = '$app/Contents/MacOS/DSH Go'}) => MacUpdateInstaller(
+  MacUpdateInstaller installer({String executable = '$app/Contents/MacOS/DSH Pro'}) => MacUpdateInstaller(
     currentVersion: '2.3.0+12222116',
     executable: executable,
     temporary: () async => temporary,
@@ -53,7 +53,7 @@ void main() {
       final said = name == 'ditto' ? name : '$name ${arguments.first}';
       commands.add(said);
       // hdiutil's mount: one app in it.
-      if (said == 'hdiutil attach') Directory('${arguments.last}/DSH Go.app').createSync(recursive: true);
+      if (said == 'hdiutil attach') Directory('${arguments.last}/DSH Pro.app').createSync(recursive: true);
       if (name == 'plutil') {
         final which = '${arguments[1]} ${arguments.last.startsWith(app) ? 'this' : 'next'}';
         return answers[which] ?? result(0, '', arguments[1] == 'CFBundleIdentifier' ? 'ours\n' : '2.4.0\n');
@@ -98,7 +98,7 @@ void main() {
       'plutil -extract',
       'codesign -dv',
     ]);
-    expect((calls.single.arguments as Map)['path'], endsWith('/DSH Go.app'));
+    expect((calls.single.arguments as Map)['path'], endsWith('/DSH Pro.app'));
     expect(calls.single.method, 'replaceApp');
     expect(reopened, [app]);
     expect(temporary.listSync(), isEmpty);

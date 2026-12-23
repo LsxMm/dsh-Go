@@ -45,7 +45,7 @@ void main() {
         return {'status': 'allowed'};
       });
       const fw = WindowsFirewallChannel(isWindows: false);
-      final result = await fw.allowHost(program: r'C:\DSH Go\data\node\node.exe');
+      final result = await fw.allowHost(program: r'C:\DSH Pro\data\node\node.exe');
       expect(result.outcome, WindowsFirewallOutcome.unavailable);
       expect(called, isFalse);
     });
@@ -68,10 +68,10 @@ void main() {
 
       const fw = WindowsFirewallChannel(isWindows: true);
 
-      final allowed = await fw.allowHost(program: r'D:\DSH Go\data\node\node.exe');
+      final allowed = await fw.allowHost(program: r'D:\DSH Pro\data\node\node.exe');
       expect(allowed.isAllowed, isTrue);
       expect(calls.last.method, 'allowFirewall');
-      expect(calls.last.arguments, {'program': r'D:\DSH Go\data\node\node.exe'});
+      expect(calls.last.arguments, {'program': r'D:\DSH Pro\data\node\node.exe'});
 
       // Omitting program passes an empty map so the runner resolves `<exe dir>\data\node\node.exe`.
       await fw.allowHost();
@@ -266,7 +266,7 @@ void main() {
 
       final initCall = winCalls.firstWhere((c) => c.method == 'trayInit');
       final initArgs = initCall.arguments! as Map;
-      expect(initArgs['toolTip'], 'DSH Go');
+      expect(initArgs['toolTip'], 'DSH Pro');
       expect((initArgs['iconPath'] as String).endsWith(r'data\flutter_assets\desktop\app_icon.ico'), isTrue);
       final zhItems = (initArgs['items'] as List).cast<Map>();
       expect(zhItems.map((e) => e['label']).whereType<String>().toList(), ['打开', '配对手机', '检查更新', '使用软件渲染重启', '退出']);

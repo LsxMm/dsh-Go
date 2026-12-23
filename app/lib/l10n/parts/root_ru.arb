@@ -35,7 +35,7 @@
       }
     }
   },
-  "rootAuthorizeRiskTitle": "Дать DSH Go доступ Root?",
+  "rootAuthorizeRiskTitle": "Дать DSH Pro доступ Root?",
   "rootAuthorizeRiskBody": "Дальше разрешение запросит Root-менеджер. После этого включённые плагины Root смогут читать и менять системные файлы и выполнять команды от UID 0 — с подтверждением так, как вы настроили.",
   "rootAuthorizeRiskAction": "Разрешить Root",
   "rootPolicyRiskTitle": "Ослабить подтверждение запросов Root?",

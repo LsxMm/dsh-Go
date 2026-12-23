@@ -1,4 +1,4 @@
-# DSH Go 桌面版
+# DSH Pro 桌面版
 
 装上就是一台主机：找到或装好这台电脑上的 DSH、Claude、Codex、agy 等 Agent，手机扫一下码就连上，几台设备上的 Agent 可以进同一个群（[蜂巢](agent-hive.md)）。和手机 App 是同一份 Flutter 代码，当前支持 **Windows（x64）**、**macOS（13 及以上，Apple 芯片与 Intel）** 与 **Linux（x64）**。
 
@@ -23,7 +23,7 @@
 
 DSH 是可选的：`GET /dsh-go/v1/dsh` 说它在不在；`POST {"action":"start"}` 找到并启动（`dsh web --host 127.0.0.1 --port 0 --no-open --patch <数据目录>/dsh/hive.yml`，复用已连接[蜂巢插件](agent-hive.md#webdsh-加入蜂巢)的用户实例），回 `{v:1, installed, version, running, port, token}`；`{"action":"install"}` 装上。没有 DSH 的电脑照样能用其他 Agent。托管 Web 启动不改用户的 DSH 设置和密钥。
 
-[官方 DSH Desktop 加入蜂巢](agent-hive.md#官方-dsh-desktop-加入蜂巢)由用户单独启用。该成员的会话在官方 Desktop 内运行，DSH Go 通过蜂巢收发任务和审批，点击会话会提示到官方 Desktop 中查看。
+[官方 DSH Desktop 加入蜂巢](agent-hive.md#官方-dsh-desktop-加入蜂巢)由用户单独启用。该成员的会话在官方 Desktop 内运行，DSH Pro 通过蜂巢收发任务和审批，点击会话会提示到官方 Desktop 中查看。
 
 ## 网关
 
@@ -73,7 +73,7 @@ DSH 是可选的：`GET /dsh-go/v1/dsh` 说它在不在；`POST {"action":"start
 
 方案（按程序加一条规则，不按端口：端口会变，程序规则也不把别的东西放进来）：
 
-1. **别让系统来问。** 安装包（以后做）安装时加规则；没有安装包时，第一次打开配对页、监听之前，界面用一句话说明：“要让同一个 Wi-Fi 里的手机找到这台电脑，Windows 需要允许 DSH Go 的主机接入局域网，要你确认一次。”同意才提权执行 `netsh advfirewall firewall add rule name="DSH Go 主机" dir=in action=allow program="<安装目录>\data\node\node.exe" profile=private enable=yes`（程序规则同时覆盖 TCP 和 47115 的 UDP 发现）。只放“专用网络”，公用网络（咖啡馆）不放，手机在那里连不上，页面直说原因。
+1. **别让系统来问。** 安装包（以后做）安装时加规则；没有安装包时，第一次打开配对页、监听之前，界面用一句话说明：“要让同一个 Wi-Fi 里的手机找到这台电脑，Windows 需要允许 DSH Pro 的主机接入局域网，要你确认一次。”同意才提权执行 `netsh advfirewall firewall add rule name="DSH Pro 主机" dir=in action=allow program="<安装目录>\data\node\node.exe" profile=private enable=yes`（程序规则同时覆盖 TCP 和 47115 的 UDP 发现）。只放“专用网络”，公用网络（咖啡馆）不放，手机在那里连不上，页面直说原因。
 2. **探测不需要提权，已实现。** 主机在 Windows 上开始监听后读一次防火墙：`GET /dsh-go/v1/gateway` 多一个 `firewall`：`allowed`（有放行规则）、`blocked`（有阻止规则，它压过放行）、`missing`（没有规则）、`null`（不是 Windows、只在回环上监听或查不到）。界面据此：`missing` 显示第 1 点的那句话和按钮；`blocked` 说“Windows 里有一条阻止规则”，同一个提权步骤先删旧规则再加；`allowed` 什么都不说。
 3. **拒绝了也能用。** 不同意提权，电脑照常用，只是手机连不上，配对页保留那句话，不反复弹。
 4. **更新和卸载。** 规则按 `node.exe` 的路径，安装目录变了要重加；卸载删规则。

@@ -328,7 +328,7 @@
   "tavernStorybookShare": "画像を共有",
   "tavernStorybookEarlier": "これより前の{count}件は画像に含まれていません。全文を保存するには電子書籍をエクスポートしてください。",
   "tavernStorybookEarlierShort": "… これより前に{count}件 …",
-  "tavernStorybookMadeWith": "DSH Go タバーンで作成",
+  "tavernStorybookMadeWith": "DSH Pro タバーンで作成",
   "tavernStorybookContents": "目次",
   "tavernStorybookChapter": "第{n}章",
   "tavernStorybookSaved": "アルバムに保存しました",

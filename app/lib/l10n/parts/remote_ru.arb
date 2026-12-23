@@ -40,7 +40,7 @@
   "remoteErrConnectionReplaced": "Удалённое подключение было заменено",
   "remoteErrHostRejected": "Хост отклонил подключение",
   "remoteErrHostNotOwned": "Хост не принадлежит вашему аккаунту DSH Remote",
-  "remoteErrUpdateNeeded": "Несовпадение версий. Обновите DSH Go и плагин Remote на хосте",
+  "remoteErrUpdateNeeded": "Несовпадение версий. Обновите DSH Pro и плагин Remote на хосте",
   "remoteErrVersionIncompatible": "Нужно обновить DSH или плагин Remote на хосте",
   "remoteErrSignInTimeout": "Время ожидания входа истекло",
   "remoteSignInCancelled": "Вход отменён",

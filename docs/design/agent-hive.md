@@ -14,7 +14,7 @@ Claude、Codex、DSH 和其他 Agent 地位相同，在同一台主机上、在�
 
 ### WebDSH 加入蜂巢
 
-- DSH Go 托管启动时通过 `--patch` 临时加载插件。用户自行启动时，先运行一次 agent-host 生成配置，再执行 `dsh web --patch ~/.dsh-go/agents/dsh/hive.yml`。PowerShell 下用 `dsh web --patch "$HOME/.dsh-go/agents/dsh/hive.yml"`。自定义数据目录时换成该目录下的 `dsh/hive.yml`。已启动而未加载插件的 Web 需要由用户重新启动。
+- DSH Pro 托管启动时通过 `--patch` 临时加载插件。用户自行启动时，先运行一次 agent-host 生成配置，再执行 `dsh web --patch ~/.dsh-go/agents/dsh/hive.yml`。PowerShell 下用 `dsh web --patch "$HOME/.dsh-go/agents/dsh/hive.yml"`。自定义数据目录时换成该目录下的 `dsh/hive.yml`。已启动而未加载插件的 Web 需要由用户重新启动。
 - `web-hive.js` 只监听 IPv4 回环地址。每次启动写入新的 `dsh/hive.json`，双方验证对方后才交换 Web 入口和已加入会话。一个主机可同时连接一个 WebDSH 和一个官方 Desktop，分别按 `dsh/<id>` 和 `dsh-desktop/<id>` 路由。两边即使会话 ID 相同，工具、审批和消息也各归自己的进程。插件在主机重启后重连，断线时终止在途调用，不自动重发任务。主机关闭时保留用户自己启动的 Web。
 - 新建群或给群添加成员时，选择群所在主机的 DSH，在成员配置打开“使用当前 DSH 对话”。当前主机需已选中原生 DSH 对话。主机用 `session: dsh/<id>` 绑定该对话，沿用上下文和设置。其他对话和子 Agent 不参加。插件仅向蜂巢列出已加入的会话，`peers_read` 从加入后的消息开始。模型仍能根据原上下文回答，加入前需确认其中的内容适合协作。
 - Web 插件在线时蜂巢列出 `dsh`。Web 离线时仍可用 `dsh --profile acp` 和 MCP 蜂巢工具创建 `acp:dsh` 成员。已有 ACP 句柄继续由 ACP 恢复，两种会话不互相转换。
@@ -23,7 +23,7 @@ SSH 选择「加入蜂巢」并使用默认托管命令时，启动脚本会加�
 
 ### 官方 DSH Desktop 加入蜂巢
 
-官方 DeepSeek Harness Desktop 通过 Electron 启动自己的 DSH 宿主。它与 DSH Go 桌面版是两个应用。安装蜂巢插件后，官方 Desktop 以独立成员 **DSH Desktop** 出现，可以和 WebDSH、Codex 同时进群。宿主负责自己的登录和对话，蜂巢不会从 Desktop 获取 Web 登录入口。查看原对话需回到官方 Desktop。
+官方 DeepSeek Harness Desktop 通过 Electron 启动自己的 DSH 宿主。它与 DSH Pro 桌面版是两个应用。安装蜂巢插件后，官方 Desktop 以独立成员 **DSH Desktop** 出现，可以和 WebDSH、Codex 同时进群。宿主负责自己的登录和对话，蜂巢不会从 Desktop 获取 Web 登录入口。查看原对话需回到官方 Desktop。
 
 先打开一次官方 Desktop 初始化配置，然后退出。用同一用户安装并启动新版 agent-host，再运行以下命令。源码环境可把 `dsh-go-agents` 换成 `node runtime/agent-host/bin/dsh-go-agents.js`。
 
@@ -33,7 +33,7 @@ dsh-go-agents desktop-hive status
 ```
 
 - 重新打开官方 Desktop，拉群时选 **DSH Desktop** 即可创建成员。要让一段已有对话使用蜂巢工具，执行 `dsh-go-agents desktop-hive join <会话ID>`。此操作允许蜂巢成员读取加入后的消息，加入前的上下文仍可能影响模型回答。未邀请的私人会话不注册这些工具。
-- 执行 `dsh-go-agents desktop-hive off` 并重启官方 Desktop 即可停用。开关只增删 `$DSH_HOME/profiles/desktop/cordis.patch.yml` 中属于 DSH Go 的条目。默认 `DSH_HOME` 为 `~/.dsh`。自定义主机目录时，命令带上启动主机时相同的 `--data <目录>`。
+- 执行 `dsh-go-agents desktop-hive off` 并重启官方 Desktop 即可停用。开关只增删 `$DSH_HOME/profiles/desktop/cordis.patch.yml` 中属于 DSH Pro 的条目。默认 `DSH_HOME` 为 `~/.dsh`。自定义主机目录时，命令带上启动主机时相同的 `--data <目录>`。
 - `on` 把插件和依赖复制到主机数据目录的 `dsh/desktop-plugin/`，主机切换版本后仍可加载。更新插件时再次执行 `on` 并重启 Desktop。`status` 显示配置是否启用，实际在线状态见蜂巢成员列表。
 
 ### 已有插件与上下文

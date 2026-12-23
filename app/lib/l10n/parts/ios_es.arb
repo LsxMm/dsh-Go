@@ -1,10 +1,10 @@
 {
   "iosSaveToFiles": "Guardar en Archivos",
-  "iosFilesFolderHint": "Carpeta DSH Go en la app Archivos",
+  "iosFilesFolderHint": "Carpeta DSH Pro en la app Archivos",
   "iosSavingToFiles": "Guardando en Archivos…",
   "iosCommandExportDescription": "Exporta el historial completo de este chat como ZIP para compartirlo o guardarlo en Archivos",
   "iosEnableBanners": "Si no aparecen las tiras de notificación, activa \"Tiras\" en Configuración",
-  "iosNotificationSettingsFailed": "No se pudo abrir la configuración del sistema. Activa las notificaciones en Configuración → DSH Go → Notificaciones.",
+  "iosNotificationSettingsFailed": "No se pudo abrir la configuración del sistema. Activa las notificaciones en Configuración → DSH Pro → Notificaciones.",
   "iosRemoteAlertsRequirement": "Los avisos de hosts remotos requieren mantener la app abierta (iOS suspende las conexiones remotas poco después de pasar a segundo plano); las tareas locales pueden continuar con protección en segundo plano",
   "iosVoiceSystemHint": "Usa el reconocimiento de voz del sistema",
   "iosVoiceAllowSystem": "Permite el reconocimiento de voz en Configuración",

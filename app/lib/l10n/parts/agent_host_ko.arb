@@ -14,7 +14,7 @@
   "agentHostAutostartLogin": "컴퓨터에 로그인할 때 시작하고 로그아웃할 때 중지해요",
   "agentHostAutostartUnsupported": "이 컴퓨터에서는 자동 실행을 지원하지 않아요",
   "agentHostAutoUpdate": "자동 업데이트",
-  "agentHostAutoUpdateHint": "DSH Go를 따라가며 에이전트가 유휴 상태일 때 새 버전으로 전환해요",
+  "agentHostAutoUpdateHint": "DSH Pro를 따라가며 에이전트가 유휴 상태일 때 새 버전으로 전환해요",
   "agentHostRemove": "컴퓨터에서 제거",
   "agentHostRemoveTitle": "컴퓨터에서 에이전트 서비스를 제거할까요?",
   "agentHostRemoveBody": "실행 중인 에이전트가 중지되고 프로그램과 자동 실행 설정이 삭제돼요. 대화 기록, 채널, 설정은 컴퓨터에 남아요.",

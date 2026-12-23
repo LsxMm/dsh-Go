@@ -21,7 +21,7 @@
   "androidShellPaired": "ADB сопряжён",
   "androidShellConnected": "ADB подключён",
   "androidShellAuthorize": "Запросить разрешение Shizuku",
-  "androidShellAuthorizeHint": "Сначала установите и запустите Shizuku, затем нажмите здесь, чтобы разрешить доступ для DSH Go. Открытие или обновление страницы не вызывает запрос автоматически.",
+  "androidShellAuthorizeHint": "Сначала установите и запустите Shizuku, затем нажмите здесь, чтобы разрешить доступ для DSH Pro. Открытие или обновление страницы не вызывает запрос автоматически.",
   "androidShellStatus": "Состояние выполнения",
   "androidShellUid": "Фактический UID",
   "androidShellUidUnknown": "Пока не получено",

@@ -14,7 +14,7 @@
   "agentHostAutostartLogin": "Запускается при входе в систему и останавливается при выходе",
   "agentHostAutostartUnsupported": "Этот компьютер не поддерживает автозапуск",
   "agentHostAutoUpdate": "Автообновление",
-  "agentHostAutoUpdateHint": "Обновляется вслед за DSH Go, когда агенты свободны",
+  "agentHostAutoUpdateHint": "Обновляется вслед за DSH Pro, когда агенты свободны",
   "agentHostRemove": "Удалить с компьютера",
   "agentHostRemoveTitle": "Удалить службу агентов с компьютера?",
   "agentHostRemoveBody": "Активные агенты остановятся, а программа и автозапуск будут удалены. Чаты, каналы и настройки останутся на компьютере.",

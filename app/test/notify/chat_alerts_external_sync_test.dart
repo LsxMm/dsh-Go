@@ -225,7 +225,7 @@ void main() {
     expect(alerts, isEmpty);
     expect(source.lastTurnCalls.toSet(), {'ext-5', 'ext-4', 'ext-3', 'ext-2', 'ext-1'});
 
-    // Opening ext-5 in DSH Go upgrades it out of external-cold, promoting historical ext-0 into the top 5.
+    // Opening ext-5 in DSH Pro upgrades it out of external-cold, promoting historical ext-0 into the top 5.
     source.sessions = [
       session('ext-5', title: 'Opened', updatedAt: DateTime.utc(2026, 12, 18, 9, 5)),
       for (var i = 0; i < 5; i++)
