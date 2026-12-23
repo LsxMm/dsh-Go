@@ -19771,6 +19771,9 @@ class L10nJa extends L10n {
   String get phoneToolClipboard => 'クリップボード';
 
   @override
+  String get phoneToolShell => 'root コマンド';
+
+  @override
   String get phoneToolAction => '操作';
 
   @override
@@ -22145,6 +22148,9 @@ class L10nJa extends L10n {
   String get phoneYoursOwnApp => 'DSH Pro 自身';
 
   @override
+  String get phoneYoursRootShell => '完全な root';
+
+  @override
   String get phoneYoursDenyList => 'アプリルールで「操作しない」に設定されたアプリ（デフォルトで銀行・決済系を含む）';
 
   @override
@@ -22170,6 +22176,12 @@ class L10nJa extends L10n {
 
   @override
   String get phoneUnlockOwnAppHint => 'DSH Pro の画面を読み取り・開く';
+
+  @override
+  String get phoneUnlockRootShell => '完全な root';
+
+  @override
+  String get phoneUnlockRootShellHint => 'root でログを読み、ファイルの読み書きやコマンドの実行を行う';
 
   @override
   String get phoneUnlockBusy => 'タスク実行中は有効にできません。終了後にお試しください';
@@ -22203,6 +22215,9 @@ class L10nJa extends L10n {
 
   @override
   String get phoneUnlockConfirmOwnAppTitle => 'AI に DSH Pro 自身の読み取りを許可しますか？';
+
+  @override
+  String get phoneUnlockConfirmRootShellTitle => 'AI に root 権限でコマンドを実行させますか？';
 
   @override
   String get phoneUnlockCanTitle => '有効にすると AI ができること';
@@ -22254,6 +22269,21 @@ class L10nJa extends L10n {
 
   @override
   String get phoneUnlockOwnAppRisk2 => '画面上の内容がモデルへ送信されます';
+
+  @override
+  String get phoneUnlockRootShellCan1 => 'root 権限で任意のシェルコマンドを実行でき、/data 配下のすべてのアプリのデータの読み書きも含む';
+
+  @override
+  String get phoneUnlockRootShellCan2 => 'システムログ、クラッシュレポート、ANR、tombstone を読んで問題を調査する';
+
+  @override
+  String get phoneUnlockRootShellCan3 => 'モジュールのインストール、システムプロパティの変更、再起動、パーティションの書き込み';
+
+  @override
+  String get phoneUnlockRootShellRisk1 => 'root は端末全体を変更できます。悪意ある指示によりアプリのデータが削除されたり、システム設定が壊れたり、起動できなくなったりする恐れがあります';
+
+  @override
+  String get phoneUnlockRootShellRisk2 => 'コマンドとその出力はモデルに送られ、他のアプリのパスワードやチャットなど機密情報が含まれる可能性があります';
 
   @override
   String get phoneUnlockDisclaimer1 => '有効にすると、AI はユーザーの確認なしで上記の操作を実行できます。';

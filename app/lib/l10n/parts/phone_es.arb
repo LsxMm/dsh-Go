@@ -75,6 +75,7 @@
   "phoneToolIntent": "Acción del sistema",
   "phoneToolNotify": "Enviar notificación",
   "phoneToolClipboard": "Portapapeles",
+  "phoneToolShell": "Comando root",
   "phoneToolAction": "Acción",
   "phoneDecisionContinued": "Continuaste",
   "phoneDecisionDone": "Ejecutada",

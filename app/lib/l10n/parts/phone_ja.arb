@@ -75,6 +75,7 @@
   "phoneToolIntent": "システム操作",
   "phoneToolNotify": "通知を送る",
   "phoneToolClipboard": "クリップボード",
+  "phoneToolShell": "root コマンド",
   "phoneToolAction": "操作",
   "phoneDecisionContinued": "続行を選択",
   "phoneDecisionDone": "実行済み",
