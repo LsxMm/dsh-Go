@@ -40,7 +40,7 @@ class _FakeMediaChannel extends MediaChannel {
   Future<String> saveImage(Uint8List bytes, {required String name, required String mime}) async {
     if (throwError != null) throw throwError!;
     saved.add((bytes: bytes, name: name, mime: mime));
-    return 'Pictures/DSH Go/$name';
+    return 'Pictures/DSH Pro/$name';
   }
 }
 
@@ -195,7 +195,7 @@ void main() {
                 },
                 onSavePng: (bytes, fileName) async {
                   savedFiles.add((bytes, fileName));
-                  return 'Pictures/DSH Go/$fileName';
+                  return 'Pictures/DSH Pro/$fileName';
                 },
                 onSharePng: (bytes, fileName, text) async {
                   sharedCalls.add((bytes, fileName, text));

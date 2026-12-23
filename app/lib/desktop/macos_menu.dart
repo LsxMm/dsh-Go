@@ -25,7 +25,7 @@ const Map<String, Object> _line = {'separator': true};
 List<Map<String, Object>> macMenuBar(L10n l10n) => [
   {
     // macOS shows the app's own name here.
-    'title': 'DSH Go',
+    'title': 'DSH Pro',
     'items': [
       _system(l10n.macMenuAbout, 'orderFrontStandardAboutPanel:'),
       _command(l10n.desktopWindowTrayCheckUpdate, DesktopCommand.checkUpdate),

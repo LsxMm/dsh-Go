@@ -1,10 +1,10 @@
 {
   "iosSaveToFiles": "「ファイル」に保存",
-  "iosFilesFolderHint": "「ファイル」アプリのDSH Goフォルダ",
+  "iosFilesFolderHint": "「ファイル」アプリのDSH Proフォルダ",
   "iosSavingToFiles": "「ファイル」に保存中…",
   "iosCommandExportDescription": "このチャットの全履歴をZIPにまとめ、共有または「ファイル」に保存します",
   "iosEnableBanners": "バナーが表示されない場合は、システム設定で「バナー」をオンにしてください",
-  "iosNotificationSettingsFailed": "システム設定を開けませんでした。「設定 → DSH Go → 通知」でオンにしてください",
+  "iosNotificationSettingsFailed": "システム設定を開けませんでした。「設定 → DSH Pro → 通知」でオンにしてください",
   "iosRemoteAlertsRequirement": "リモートホストからの通知にはアプリをフォアグラウンドに保つ必要があります（バックグラウンド移行後しばらくするとiOSが接続を一時停止します）。ローカルタスクはバックグラウンド保護で継続できます",
   "iosVoiceSystemHint": "システムの音声認識を使用します",
   "iosVoiceAllowSystem": "システム設定で音声認識を許可してください",

@@ -44,7 +44,7 @@
   "engineAccountPreparingSignIn": "ログインを準備中",
   "engineAccountOpenDeepSeekNext": "DeepSeekログインページを開きます",
   "engineAccountFinishInBrowser": "ブラウザでログインを完了してください",
-  "engineAccountReturnToDsh": "ログイン完了後にDSH Goへ戻ってください",
+  "engineAccountReturnToDsh": "ログイン完了後にDSH Proへ戻ってください",
   "engineAccountFinishingSignIn": "ログインを完了しています",
   "engineAccountSavingSignIn": "ログイン情報を保存中",
   "engineAccountAwaitingResult": "ログイン結果を待機中",

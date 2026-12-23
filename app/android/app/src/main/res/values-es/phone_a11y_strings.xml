@@ -13,7 +13,7 @@
     <string name="overlay_hold_hint">Mantén pulsado Pausa o la burbuja 1 segundo para detener</string>
     <string name="overlay_thought">Lo que piensa DSH</string>
     <string name="overlay_stop_description">Detener las acciones de DSH</string>
-    <string name="overlay_back_description">Volver a DSH Go</string>
+    <string name="overlay_back_description">Volver a DSH Pro</string>
     <string name="overlay_stop_row">Detener</string>
     <string name="overlay_step">Paso %1$d</string>
     <string name="overlay_dsh_working">DSH trabajando</string>
@@ -30,7 +30,7 @@
     <string name="overlay_unlocks_review">Revisar</string>
     <string name="overlay_unlock_system">ajustes del sistema</string>
     <string name="overlay_unlock_secrets">contraseñas y códigos</string>
-    <string name="overlay_unlock_own_app">el propio DSH Go</string>
+    <string name="overlay_unlock_own_app">el propio DSH Pro</string>
     <string name="overlay_list_separator">", "</string>
     <string name="overlay_preview_waiting">Esperando la pantalla en segundo plano…</string>
     <string name="overlay_preview_protected">Pantalla protegida. Vista previa oculta.</string>

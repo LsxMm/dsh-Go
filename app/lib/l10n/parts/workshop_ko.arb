@@ -41,7 +41,7 @@
   "workshopAbout": "소개",
   "workshopNoDescription": "제작자가 소개를 작성하지 않았어요.",
   "workshopSource": "출처",
-  "workshopMinApp": "DSH Go {version} 이상 버전이 필요해요.",
+  "workshopMinApp": "DSH Pro {version} 이상 버전이 필요해요.",
   "workshopInstalledVersion": "{version} 설치됨",
   "workshopUpdateTo": "{version} 버전으로 업데이트",
   "workshopInstalledWithdrawn": "설치된 버전이 철회됐어요. 계속 사용할 수는 있지만, 새 버전이 있으면 업데이트하고 없다면 제거하는 것을 권장해요.",

@@ -27,7 +27,7 @@
   "plugslotsPanelOffline": "No se puede conectar con el plugin",
   "plugslotsIssueTooMany": "Hasta {max}; el resto se oculta",
   "plugslotsIssueTrimmed": "Más de {max} caracteres; acortado",
-  "plugslotsIssueNeedsApp": "Requiere DSH Go {version} o posterior",
+  "plugslotsIssueNeedsApp": "Requiere DSH Pro {version} o posterior",
   "plugslotsIssueNewerProtocol": "Requiere una versión más reciente de la app",
   "plugslotsIssueUnknownIcon": "Icono desconocido; usando el predeterminado",
   "plugslotsIssueUnknownEffect": "Efecto no admitido «{name}»",

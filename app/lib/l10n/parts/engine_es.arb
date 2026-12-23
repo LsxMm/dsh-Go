@@ -44,7 +44,7 @@
   "engineAccountPreparingSignIn": "Preparando inicio de sesión",
   "engineAccountOpenDeepSeekNext": "Abriendo inicio de sesión de DeepSeek",
   "engineAccountFinishInBrowser": "Completa el inicio de sesión en tu navegador",
-  "engineAccountReturnToDsh": "Vuelve a DSH Go cuando termines de iniciar sesión",
+  "engineAccountReturnToDsh": "Vuelve a DSH Pro cuando termines de iniciar sesión",
   "engineAccountFinishingSignIn": "Completando inicio de sesión",
   "engineAccountSavingSignIn": "Guardando datos de sesión",
   "engineAccountAwaitingResult": "Aún esperando el resultado del inicio de sesión",

@@ -6,7 +6,7 @@
   "agentInventoryAll": "Серверы MCP, навыки и файлы инструкций",
   "agentInventoryLater": "Появится после первого чата",
   "agentInventoryUpdateHost": "Обновите хост",
-  "agentInventoryUpdateHostHint": "Станет доступно после обновления DSH Go на хосте",
+  "agentInventoryUpdateHostHint": "Станет доступно после обновления DSH Pro на хосте",
   "agentInventoryFailed": "Не удалось прочитать",
   "agentInventoryCount": "{count, plural, one{{count}} few{{count}} many{{count}} other{{count}}}",
   "agentInventoryNone": "Нет",

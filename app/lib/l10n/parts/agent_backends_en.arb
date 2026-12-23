@@ -1,7 +1,7 @@
 {
   "agentBackendGroup": "Agent engine",
   "agentBackendDsh": "DSH",
-  "agentBackendDshSubtitle": "Built into DSH Go",
+  "agentBackendDshSubtitle": "Built into DSH Pro",
   "agentBackendDetecting": "Looking for agents on this host…",
   "agentBackendReady": "Ready",
   "agentBackendNeedsLogin": "Sign-in needed",
@@ -241,8 +241,8 @@
   "agentScanSourceEnv": "Environment",
   "agentScanSourceNative": "Native install",
   "agentScanOffPathTag": "Off-PATH",
-  "agentScanOffPathHint": "Found in a standard tool folder outside your terminal PATH. DSH Go can still run it directly.",
-  "agentScanNeedsComponentHint": "{name} CLI is installed; install the runtime component to use it in DSH Go.",
+  "agentScanOffPathHint": "Found in a standard tool folder outside your terminal PATH. DSH Pro can still run it directly.",
+  "agentScanNeedsComponentHint": "{name} CLI is installed; install the runtime component to use it in DSH Pro.",
   "@agentScanNeedsComponentHint": {
     "placeholders": {
       "name": {

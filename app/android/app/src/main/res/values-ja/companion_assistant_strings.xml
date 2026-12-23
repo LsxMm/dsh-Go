@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="companion_assistant_label">DSH Go コンパニオン</string>
+    <string name="companion_assistant_label">DSH Pro コンパニオン</string>
     <string name="companion_channel">コンパニオン</string>
     <string name="companion_reply">返信</string>
     <string name="companion_always_here">いつもそばに</string>

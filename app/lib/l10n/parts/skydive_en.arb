@@ -93,7 +93,7 @@
   "skydiveOptions": "Advanced options",
   "skydiveSettings": "Allow actions in Settings",
   "skydivePermissions": "Control permissions",
-  "skydivePermissionsHint": "DSH Go, system settings, permission prompts and more",
+  "skydivePermissionsHint": "DSH Pro, system settings, permission prompts and more",
   "skydiveLiveGrants": "Saved automatically for the next live session",
   "skydiveOwnAppHint": "Can read chats, change settings and tap Stop or Confirm.",
   "skydiveSystemUi": "System permissions and security",

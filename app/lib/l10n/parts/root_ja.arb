@@ -35,7 +35,7 @@
       }
     }
   },
-  "rootAuthorizeRiskTitle": "DSH Go に Root 権限を渡しますか？",
+  "rootAuthorizeRiskTitle": "DSH Pro に Root 権限を渡しますか？",
   "rootAuthorizeRiskBody": "続けて Root マネージャーが許可を求めます。許可すると、有効な Root プラグインが UID 0 でシステムファイルの読み書きやコマンド実行をできるようになります。各操作は設定した方法で確認されます。",
   "rootAuthorizeRiskAction": "Root を許可",
   "rootPolicyRiskTitle": "Root 要求の確認をゆるめますか？",

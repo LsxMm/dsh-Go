@@ -179,7 +179,7 @@ void main() {
     });
 
     const reportedNode = r'C:\Program Files\nodejs\node.exe';
-    const bundledNode = r'C:\Program Files\DSH Go\data\node\node.exe';
+    const bundledNode = r'C:\Program Files\DSH Pro\data\node\node.exe';
 
     Future<({WindowsFirewallResult result, List<String?> elevated})> runCase({
       required String? bundled,

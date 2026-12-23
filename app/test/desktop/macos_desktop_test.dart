@@ -113,7 +113,7 @@ void main() {
 
       await window.refreshTrayMenu(locale: const Locale('en'));
       final sent = runnerCalls.singleWhere((c) => c.method == 'setMenu').arguments as List;
-      expect([for (final menu in sent) (menu as Map)['title']], ['DSH Go', 'File', 'Edit', 'View', 'Window', 'Help']);
+      expect([for (final menu in sent) (menu as Map)['title']], ['DSH Pro', 'File', 'Edit', 'View', 'Window', 'Help']);
     });
 
     test('a command brings the window forward and reaches the screens', () async {
@@ -278,13 +278,13 @@ void main() {
 
   test('the Node of a Mac app is among its resources', () {
     String? node({bool there = true}) => LocalHostPlace.resolveBundledNode(
-      executablePath: '/Applications/DSH Go.app/Contents/MacOS/DSH Go',
+      executablePath: '/Applications/DSH Pro.app/Contents/MacOS/DSH Pro',
       environment: const {},
       isWindows: false,
       isMacOS: true,
       fileExists: (_) => there,
     );
-    expect(node()!.replaceAll(r'\', '/'), '/Applications/DSH Go.app/Contents/Resources/node/bin/node');
+    expect(node()!.replaceAll(r'\', '/'), '/Applications/DSH Pro.app/Contents/Resources/node/bin/node');
     expect(node(there: false), isNull);
   });
 

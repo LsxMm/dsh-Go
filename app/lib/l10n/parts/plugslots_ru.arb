@@ -27,7 +27,7 @@
   "plugslotsPanelOffline": "Не удаётся связаться с плагином",
   "plugslotsIssueTooMany": "Максимум {max}; остальные скрыты",
   "plugslotsIssueTrimmed": "Больше {max} симв.; обрезано",
-  "plugslotsIssueNeedsApp": "Требуется DSH Go {version} или новее",
+  "plugslotsIssueNeedsApp": "Требуется DSH Pro {version} или новее",
   "plugslotsIssueNewerProtocol": "Нужна более новая версия приложения",
   "plugslotsIssueUnknownIcon": "Неизвестная иконка; используется стандартная",
   "plugslotsIssueUnknownEffect": "Неподдерживаемый эффект «{name}»",

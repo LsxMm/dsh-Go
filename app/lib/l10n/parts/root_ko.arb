@@ -35,7 +35,7 @@
       }
     }
   },
-  "rootAuthorizeRiskTitle": "DSH Go에 Root 권한을 줄까요?",
+  "rootAuthorizeRiskTitle": "DSH Pro에 Root 권한을 줄까요?",
   "rootAuthorizeRiskBody": "이어서 Root 관리자가 허용을 요청합니다. 허용하면 켜져 있는 Root 플러그인이 UID 0으로 시스템 파일을 읽고 쓰며 명령을 실행할 수 있고, 매번 정한 방식대로 확인합니다.",
   "rootAuthorizeRiskAction": "Root 허용",
   "rootPolicyRiskTitle": "Root 요청 확인을 완화할까요?",

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="self_update_confirm_title">この DSH Go アップデートをインストールしますか？</string>
-    <string name="self_update_confirm">チャネル：%1$s（UID %2$d）\nバージョン：%3$s（%4$d）\nSHA-256：%5$s\n\n検証済みのこの DSH Go アップデートのみを許可します。アプリは終了し、実行中のタスクは中断される場合があります。既存のアプリデータは保持されます。システムの署名検証とセキュリティポリシーは引き続き適用され、システムがインストールを拒否する場合があります。</string>
+    <string name="self_update_confirm_title">この DSH Pro アップデートをインストールしますか？</string>
+    <string name="self_update_confirm">チャネル：%1$s（UID %2$d）\nバージョン：%3$s（%4$d）\nSHA-256：%5$s\n\n検証済みのこの DSH Pro アップデートのみを許可します。アプリは終了し、実行中のタスクは中断される場合があります。既存のアプリデータは保持されます。システムの署名検証とセキュリティポリシーは引き続き適用され、システムがインストールを拒否する場合があります。</string>
     <string name="self_update_allow_once">このアップデートをインストール</string>
     <string name="self_update_wait_title">インストールの待機を終了しますか？</string>
     <string name="self_update_wait_confirm">以前のリクエストがシステムインストーラーで実行中の可能性があります。このローカル記録を消去してもインストールはキャンセルされません。進行中のインストールがないことを確認してください。記録の消去によってインストールや再試行は行われません。</string>

@@ -40,7 +40,7 @@
   "remoteErrConnectionReplaced": "La conexión remota fue reemplazada",
   "remoteErrHostRejected": "El host rechazó la conexión",
   "remoteErrHostNotOwned": "El host no pertenece a tu cuenta de DSH Remote",
-  "remoteErrUpdateNeeded": "Versión incompatible. Actualiza DSH Go y el plugin remoto del host",
+  "remoteErrUpdateNeeded": "Versión incompatible. Actualiza DSH Pro y el plugin remoto del host",
   "remoteErrVersionIncompatible": "Actualiza DSH o el plugin remoto en el host",
   "remoteErrSignInTimeout": "Tiempo de inicio de sesión agotado",
   "remoteSignInCancelled": "Inicio de sesión cancelado",

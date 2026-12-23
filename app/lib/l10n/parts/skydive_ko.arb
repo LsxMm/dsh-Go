@@ -93,7 +93,7 @@
   "skydiveOptions": "고급 옵션",
   "skydiveSettings": "시스템 설정 조작 허용",
   "skydivePermissions": "제어 권한",
-  "skydivePermissionsHint": "DSH Go, 시스템 설정, 권한 요청 등",
+  "skydivePermissionsHint": "DSH Pro, 시스템 설정, 권한 요청 등",
   "skydiveLiveGrants": "자동으로 저장되며 다음 실시간 세션부터 적용됩니다",
   "skydiveOwnAppHint": "대화를 읽고 설정을 변경하며 중지 및 확인 버튼을 누를 수 있습니다.",
   "skydiveSystemUi": "시스템 권한 및 보안 화면",

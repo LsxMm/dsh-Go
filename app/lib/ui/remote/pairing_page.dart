@@ -44,7 +44,7 @@ final pairingScannerProvider = Provider<PairingScannerBuilder>((ref) {
 class RemotePairingPage extends ConsumerStatefulWidget {
   const RemotePairingPage({super.key, this.computers = false, this.link, this.unified = false});
 
-  /// Pairs a computer running DSH Go (its `dshgo://pair` code), which needs no account; else the page is
+  /// Pairs a computer running DSH Pro (its `dshgo://pair` code), which needs no account; else the page is
   /// for DSH Remote's codes (or both when [unified] is true).
   final bool computers;
 
