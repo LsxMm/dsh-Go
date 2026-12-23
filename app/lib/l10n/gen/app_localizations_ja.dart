@@ -18827,7 +18827,14 @@ class L10nJa extends L10n {
   String get mediaUnavailableAction => 'プラグインを管理';
 
   @override
+<<<<<<< ours
   String get mediaSettingsTitle => '画像と動画';
+=======
+  String get phoneToolShell => 'root コマンド';
+
+  @override
+  String get phoneToolAction => '操作';
+>>>>>>> theirs
 
   @override
   String get searchKwMediaGeneration => '画像生成,テキストから画像,動画生成,AIイラスト,画像作成,動画作成';
@@ -22709,9 +22716,16 @@ class L10nJa extends L10n {
   String get pluginsNewVersion => '新しいバージョン';
 
   @override
+<<<<<<< ours
   String pluginsAddedWith(String title) {
     return '「$title」と一緒に追加';
   }
+=======
+  String get phoneYoursRootShell => '完全な root';
+
+  @override
+  String get phoneYoursDenyList => 'アプリルールで「操作しない」に設定されたアプリ（デフォルトで銀行・決済系を含む）';
+>>>>>>> theirs
 
   @override
   String pluginsApplyAfterInstall(String detail) {
@@ -22742,7 +22756,17 @@ class L10nJa extends L10n {
   String get pluginsImportLocalTooLarge => 'プラグインパッケージが大きすぎます（圧縮時上限 32 MB、展開後上限 128 MB）。';
 
   @override
+<<<<<<< ours
   String get pluginsImportLocalReadFailed => 'プラグインパッケージを読み書きできませんでした。ファイルを選び直してください。';
+=======
+  String get phoneUnlockRootShell => '完全な root';
+
+  @override
+  String get phoneUnlockRootShellHint => 'root でログを読み、ファイルの読み書きやコマンドの実行を行う';
+
+  @override
+  String get phoneUnlockBusy => 'タスク実行中は有効にできません。終了後にお試しください';
+>>>>>>> theirs
 
   @override
   String get pluginsImportLocalOnly => 'この端末にのみインポートできます';
@@ -22772,7 +22796,14 @@ class L10nJa extends L10n {
   String get pluginsSettingsChanged => '設定が直前に変更されました';
 
   @override
+<<<<<<< ours
   String get pluginsWriteFailed => '書き込めませんでした';
+=======
+  String get phoneUnlockConfirmRootShellTitle => 'AI に root 権限でコマンドを実行させますか？';
+
+  @override
+  String get phoneUnlockCanTitle => '有効にすると AI ができること';
+>>>>>>> theirs
 
   @override
   String get pluginsHostUnreachable => 'ホストに接続できませんでした';
@@ -22825,7 +22856,26 @@ class L10nJa extends L10n {
   String get pluginsOfficial => '公式';
 
   @override
+<<<<<<< ours
   String get pluginsNoThirdParty => 'サードパーティプラグインはまだありません';
+=======
+  String get phoneUnlockRootShellCan1 => 'root 権限で任意のシェルコマンドを実行でき、/data 配下のすべてのアプリのデータの読み書きも含む';
+
+  @override
+  String get phoneUnlockRootShellCan2 => 'システムログ、クラッシュレポート、ANR、tombstone を読んで問題を調査する';
+
+  @override
+  String get phoneUnlockRootShellCan3 => 'モジュールのインストール、システムプロパティの変更、再起動、パーティションの書き込み';
+
+  @override
+  String get phoneUnlockRootShellRisk1 => 'root は端末全体を変更できます。悪意ある指示によりアプリのデータが削除されたり、システム設定が壊れたり、起動できなくなったりする恐れがあります';
+
+  @override
+  String get phoneUnlockRootShellRisk2 => 'コマンドとその出力はモデルに送られ、他のアプリのパスワードやチャットなど機密情報が含まれる可能性があります';
+
+  @override
+  String get phoneUnlockDisclaimer1 => '有効にすると、AI はユーザーの確認なしで上記の操作を実行できます。';
+>>>>>>> theirs
 
   @override
   String get pluginsPluginsDescription => 'プラグインで DSH にツール・メモリ・モデルを追加できます';

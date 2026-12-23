@@ -22032,7 +22032,14 @@ class L10nRu extends L10n {
   String get phoneDisclosureNotNow => 'Не сейчас';
 
   @override
+<<<<<<< ours
   String get phoneDisclosureAgreeEnable => 'Принять и включить';
+=======
+  String get phoneToolShell => 'Команда root';
+
+  @override
+  String get phoneToolAction => 'Действие';
+>>>>>>> theirs
 
   @override
   String get phoneCheckUnknown => 'Не уверен';
@@ -24666,7 +24673,15 @@ class L10nRu extends L10n {
   String get pluginsGitHubTimeout => 'Превышено время ожидания GitHub';
 
   @override
+<<<<<<< ours
   String get pluginsGistNotFound => 'Gist не найден';
+=======
+  String get phoneYoursRootShell => 'Полный root';
+
+  @override
+  String get phoneYoursDenyList =>
+      'Приложения со статусом «Не трогать» в правилах приложений (по умолчанию банковские и платёжные)';
+>>>>>>> theirs
 
   @override
   String get pluginsGistNoProfile => 'В этом Gist нет настроек для импорта';
@@ -24694,7 +24709,17 @@ class L10nRu extends L10n {
   String get pluginsNoThirdParty => 'Сторонних плагинов пока нет';
 
   @override
+<<<<<<< ours
   String get pluginsPluginsDescription => 'Плагины добавляют в DSH инструменты, память и модели';
+=======
+  String get phoneUnlockRootShell => 'Полный root';
+
+  @override
+  String get phoneUnlockRootShellHint => 'Читать журналы, читать и записывать файлы, выполнять команды от имени root';
+
+  @override
+  String get phoneUnlockBusy => 'Выполняется задача — включить можно после завершения';
+>>>>>>> theirs
 
   @override
   String get pluginsBrowseMarket => 'Открыть каталог плагинов';
@@ -24726,7 +24751,14 @@ class L10nRu extends L10n {
   String get pluginsMarketInvalid => 'Некорректный формат каталога';
 
   @override
+<<<<<<< ours
   String get pluginsAll => 'Все';
+=======
+  String get phoneUnlockConfirmRootShellTitle => 'Разрешить ИИ выполнять команды от имени root?';
+
+  @override
+  String get phoneUnlockCanTitle => 'После включения ИИ сможет';
+>>>>>>> theirs
 
   @override
   String pluginsMarketCount(int count, String source) {
@@ -24809,9 +24841,29 @@ class L10nRu extends L10n {
   String get pluginsBuildScriptPackages => 'Эти пакеты запускают скрипты во время установки:';
 
   @override
+<<<<<<< ours
   String pluginsBuildScriptWarning(String host) {
     return 'Скрипты выполняются на $host с правами DSH и могут читать/записывать файлы и выходить в сеть.\n\nРазрешайте только для доверенных плагинов.';
   }
+=======
+  String get phoneUnlockRootShellCan1 => 'Выполнять любые команды оболочки от имени root, включая чтение и запись данных всех приложений в /data';
+
+  @override
+  String get phoneUnlockRootShellCan2 => 'Читать системные журналы, отчёты о сбоях, ANR и tombstone для диагностики проблем';
+
+  @override
+  String get phoneUnlockRootShellCan3 => 'Устанавливать модули, изменять системные свойства, перезагружать устройство или прошивать разделы';
+
+  @override
+  String get phoneUnlockRootShellRisk1 => 'root может изменить всё устройство: вредоносные инструкции могут удалить данные приложений, нарушить системные настройки или не дать телефону загрузиться';
+
+  @override
+  String get phoneUnlockRootShellRisk2 => 'Команды и их вывод передаются модели и могут содержать пароли других приложений, переписку и другие конфиденциальные данные';
+
+  @override
+  String get phoneUnlockDisclaimer1 =>
+      'После включения ИИ сможет выполнять перечисленные действия без вашего подтверждения.';
+>>>>>>> theirs
 
   @override
   String get pluginsThisDevice => 'этом устройстве';

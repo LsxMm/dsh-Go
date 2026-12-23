@@ -19853,8 +19853,15 @@ class L10nEs extends L10n {
   String get mediaUnavailableTitle => 'Modo de generación no disponible';
 
   @override
+<<<<<<< ours
   String get mediaUnavailableBody =>
       'El plugin de imágenes y video de este host no es compatible. Aún puedes describir lo que quieres en el chat.';
+=======
+  String get phoneToolShell => 'Comando root';
+
+  @override
+  String get phoneToolAction => 'Acción';
+>>>>>>> theirs
 
   @override
   String get mediaUnavailableAction => 'Gestionar plugins';
@@ -23989,7 +23996,14 @@ class L10nEs extends L10n {
   String get pluginsSettingsReadOnly => 'Los ajustes de este host son de solo lectura';
 
   @override
+<<<<<<< ours
   String get pluginsImportLocal => 'Importar desde archivo local';
+=======
+  String get phoneYoursRootShell => 'Root completo';
+
+  @override
+  String get phoneYoursDenyList => 'Apps marcadas como \"No tocar\" en Reglas de apps (banca y pagos por defecto)';
+>>>>>>> theirs
 
   @override
   String pluginsImportLocalConfirm(String name, String version) {
@@ -24018,7 +24032,17 @@ class L10nEs extends L10n {
   String get pluginsSafeModeInstallBlocked => 'No se pueden instalar plugins en modo seguro';
 
   @override
+<<<<<<< ours
   String get pluginsHostInstallBlocked => 'No se pueden instalar plugins en este host desde aquí';
+=======
+  String get phoneUnlockRootShell => 'Root completo';
+
+  @override
+  String get phoneUnlockRootShellHint => 'Leer registros, leer y escribir archivos y ejecutar comandos como root';
+
+  @override
+  String get phoneUnlockBusy => 'No se puede activar mientras hay una tarea en curso';
+>>>>>>> theirs
 
   @override
   String get pluginsInstallFailed => 'Error de instalación';
@@ -24049,9 +24073,16 @@ class L10nEs extends L10n {
   String get pluginsGistTokenInvalid => 'El token de GitHub no es válido o no tiene permiso gist';
 
   @override
+<<<<<<< ours
   String pluginsGistCreateHttpFailed(int status) {
     return 'No se pudo crear el Gist (HTTP $status)';
   }
+=======
+  String get phoneUnlockConfirmRootShellTitle => '¿Permitir que la IA ejecute comandos como root?';
+
+  @override
+  String get phoneUnlockCanTitle => 'Al activarlo, la IA podrá';
+>>>>>>> theirs
 
   @override
   String get pluginsGistCreateFailed => 'No se pudo crear el Gist';
@@ -24103,7 +24134,27 @@ class L10nEs extends L10n {
   String get pluginsIslandClosed => 'Interfaz del plugin cerrada';
 
   @override
+<<<<<<< ours
   String get pluginsReopen => 'Volver a abrir';
+=======
+  String get phoneUnlockRootShellCan1 => 'Ejecutar cualquier comando de shell como root, incluida la lectura y escritura de los datos de todas las apps en /data';
+
+  @override
+  String get phoneUnlockRootShellCan2 => 'Leer registros del sistema, informes de fallos, ANR y tombstones para diagnosticar problemas';
+
+  @override
+  String get phoneUnlockRootShellCan3 => 'Instalar módulos, cambiar propiedades del sistema, reiniciar o flashear particiones';
+
+  @override
+  String get phoneUnlockRootShellRisk1 => 'Root puede cambiar todo el dispositivo: instrucciones maliciosas podrían borrar datos de apps, romper ajustes del sistema o impedir que el teléfono arranque';
+
+  @override
+  String get phoneUnlockRootShellRisk2 => 'Los comandos y su salida se envían al modelo y pueden contener contraseñas de otras apps, chats y otros datos sensibles';
+
+  @override
+  String get phoneUnlockDisclaimer1 =>
+      'Al activarlo, la IA podrá realizar las acciones anteriores sin pedir confirmación.';
+>>>>>>> theirs
 
   @override
   String pluginsOpenBrowserHost(String host) {

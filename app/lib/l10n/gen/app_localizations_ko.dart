@@ -18861,7 +18861,14 @@ class L10nKo extends L10n {
   String get mediaSettingsTitle => '이미지 및 동영상';
 
   @override
+<<<<<<< ours
   String get searchKwMediaGeneration => '이미지 생성,그림 생성,텍스트 투 이미지,동영상 생성,비디오 생성,AI 그림,사진 생성,영상 생성,media,image,video';
+=======
+  String get phoneToolShell => 'root 명령';
+
+  @override
+  String get phoneToolAction => '작업';
+>>>>>>> theirs
 
   @override
   String get mediaSettingsDefaults => '기본값';
@@ -22766,7 +22773,14 @@ class L10nKo extends L10n {
   String get pluginsSettingUnavailable => '이 호스트에는 해당 설정이 없어요';
 
   @override
+<<<<<<< ours
   String get pluginsSettingsReadOnly => '이 호스트의 설정은 읽기 전용이에요';
+=======
+  String get phoneYoursRootShell => '전체 root';
+
+  @override
+  String get phoneYoursDenyList => '앱 규칙에서 \'접근 금지\'로 지정된 앱 (기본적으로 은행·결제 앱 포함)';
+>>>>>>> theirs
 
   @override
   String get pluginsImportLocal => '로컬 파일에서 가져오기';
@@ -22795,7 +22809,17 @@ class L10nKo extends L10n {
   String get pluginsReplaceContent => '기존 내용 덮어쓰기';
 
   @override
+<<<<<<< ours
   String get pluginsSafeModeInstallBlocked => '안전 모드에서는 플러그인을 설치할 수 없어요';
+=======
+  String get phoneUnlockRootShell => '전체 root';
+
+  @override
+  String get phoneUnlockRootShellHint => 'root 권한으로 로그를 읽고, 파일을 읽고 쓰며 명령 실행';
+
+  @override
+  String get phoneUnlockBusy => '작업이 진행 중이에요. 끝난 뒤에 켤 수 있어요.';
+>>>>>>> theirs
 
   @override
   String get pluginsHostInstallBlocked => '여기서는 이 호스트에 플러그인을 설치할 수 없어요';
@@ -22825,7 +22849,14 @@ class L10nKo extends L10n {
   String get pluginsProfileTitle => 'DSH Pro 설정';
 
   @override
+<<<<<<< ours
   String get pluginsGistTokenInvalid => 'GitHub 토큰이 유효하지 않거나 Gist 권한이 없어요';
+=======
+  String get phoneUnlockConfirmRootShellTitle => 'AI가 root 권한으로 명령을 실행하도록 허용할까요?';
+
+  @override
+  String get phoneUnlockCanTitle => '켜면 AI가 할 수 있는 일';
+>>>>>>> theirs
 
   @override
   String pluginsGistCreateHttpFailed(int status) {
@@ -22878,7 +22909,26 @@ class L10nKo extends L10n {
   String get pluginsLoading => '불러오는 중';
 
   @override
+<<<<<<< ours
   String get pluginsIslandClosed => '플러그인 인터페이스가 닫혔어요';
+=======
+  String get phoneUnlockRootShellCan1 => 'root 권한으로 임의의 셸 명령을 실행하며, /data 아래 모든 앱의 데이터 읽기·쓰기 포함';
+
+  @override
+  String get phoneUnlockRootShellCan2 => '시스템 로그, 충돌 보고서, ANR, tombstone을 읽어 문제를 진단';
+
+  @override
+  String get phoneUnlockRootShellCan3 => '모듈 설치, 시스템 속성 변경, 재부팅 또는 파티션 플래시';
+
+  @override
+  String get phoneUnlockRootShellRisk1 => 'root 권한은 기기 전체를 바꿀 수 있어요. 악의적인 지시로 앱 데이터가 삭제되거나 시스템 설정이 망가지거나 기기가 부팅되지 않을 수 있어요';
+
+  @override
+  String get phoneUnlockRootShellRisk2 => '명령과 출력은 모델로 전송되며 다른 앱의 비밀번호나 채팅 등 민감한 내용이 포함될 수 있어요';
+
+  @override
+  String get phoneUnlockDisclaimer1 => '켜면 AI가 별도 확인 없이 위 작업을 수행할 수 있어요.';
+>>>>>>> theirs
 
   @override
   String get pluginsReopen => '다시 열기';

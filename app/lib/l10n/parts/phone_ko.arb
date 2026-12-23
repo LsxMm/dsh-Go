@@ -75,6 +75,7 @@
   "phoneToolIntent": "시스템 작업",
   "phoneToolNotify": "알림 보내기",
   "phoneToolClipboard": "클립보드",
+  "phoneToolShell": "root 명령",
   "phoneToolAction": "작업",
   "phoneDecisionContinued": "계속 진행함",
   "phoneDecisionDone": "실행됨",
